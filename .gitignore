@@ -22,3 +22,10 @@ credentials.json
 token.json
 *.pem
 *.key
+# MFDL-Finance local development backups
+app_pre_*.py
+release_preparation_backups/
+# Python generated files
+# Local runtime and temporary files
+*.log
+Thumbs.db
