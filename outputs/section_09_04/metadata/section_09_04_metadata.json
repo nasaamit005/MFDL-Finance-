@@ -1,0 +1,58 @@
+{
+    "project": "MFDL-Finance",
+    "section": "9.4",
+    "section_name": "Expected Shortfall Modelling",
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+    ],
+    "horizons": [
+        1,
+        5,
+        21
+    ],
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "models": [
+        "Gaussian_ES",
+        "Historical_ES",
+        "StudentT_ES"
+    ],
+    "strategies": [
+        "Fixed",
+        "Rolling"
+    ],
+    "historical_es_method": "Exact empirical fractional-tail weighting",
+    "historical_window_source": "Section 9.3 recorded estimation boundaries",
+    "parametric_es_method": "Analytical Gaussian and Student-t ES",
+    "forecast_observations": 847872,
+    "common_sample_observations": 847872,
+    "ordering_violations": 0,
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "scipy_version": "1.16.3",
+    "input_sha256": {
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_02/tables/historical_var_forecasts.csv": "0c95f6f0c6d9d3d9ed9233ba2a4fddff97a2270dff932784a7abfa46b93e1aac",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_03/tables/parametric_var_forecasts.csv": "5e1619346e9919f9b2592496effed9ff0472b2d9179f354361dc320752fa1954"
+    },
+    "output_sha256": {
+        "historical_es_forecasts.csv": "5e2b63b3765ef16f59560bb316b4e8dc0147be50de2ef00b75f4501e0ed26fc7",
+        "parametric_es_forecasts.csv": "a4f7b222073943f3294cfa0717b7e4286229c179895d7680ade31998bf066f1c",
+        "integrated_var_es_forecasts.csv": "d2c575814a883a946a14c0f7c4b67e37999567da12a0517c0afac778cec9958e",
+        "es_model_diagnostics.csv": "79885f0b5fd83a8e5ff01e9d1cec32062b8a994fc1bd220391ecad29c627f9ac",
+        "common_sample_es_diagnostics.csv": "b291067244c647e4990162c3ba955b5c5b13605feddbee6edf97c25f15ee207c",
+        "aggregate_es_model_comparison.csv": "f3a5b026b25cbc8fc4ac2d7c3976fdd41345e7a2282cc5871bbb3d450ca0474b"
+    }
+}

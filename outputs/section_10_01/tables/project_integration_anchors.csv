@@ -1,0 +1,3 @@
+anchor_name,relative_path,exists,size_bytes,status
+chapter_9_24_systemic_risk_forecasts,outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv,True,25615,PASS
+chapter_9_01_integrated_financial_risk_panel,outputs/section_09_01/tables/integrated_financial_risk_panel.csv,True,25788001,PASS

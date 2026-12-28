@@ -1,0 +1,71 @@
+{
+    "section": "8.7",
+    "title": "Rolling and Expanding Window Forecasting",
+    "execution_timestamp_utc": "2026-12-21T17:21:32.618387+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "scipy_version": "1.16.3",
+    "random_seed": 42,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "number_of_markets": 8,
+    "rolling_window": 504,
+    "recalibration_interval": 21,
+    "minimum_training_observations": 252,
+    "forecast_horizon": 1,
+    "forecast_target": "Squared return",
+    "primary_loss": "QLIKE",
+    "model_specifications": {
+        "ReturnShock": [
+            "log_return_shock"
+        ],
+        "ReturnShock_W2": [
+            "log_return_shock",
+            "log_w2_distance"
+        ],
+        "Multiscale_W2": [
+            "log_return_shock",
+            "log_w2_distance",
+            "log_w2_mean_3",
+            "log_w2_mean_6"
+        ],
+        "Regime_Multiscale_W2": [
+            "log_return_shock",
+            "log_w2_distance",
+            "log_w2_mean_3",
+            "log_w2_mean_6",
+            "regime_1",
+            "regime_2"
+        ]
+    },
+    "strategies": [
+        "Fixed",
+        "Rolling",
+        "Expanding"
+    ],
+    "hyperparameter_selection": "Section 8.6 calibration only",
+    "optimization_method": "Analytically profiled regularized QLIKE",
+    "optimizer_primary": "BFGS",
+    "optimizer_fallbacks": [
+        "L-BFGS-B",
+        "SLSQP"
+    ],
+    "gradient_tolerance": 1e-06,
+    "number_of_forecasts": 142080,
+    "number_of_recalibrations": 4544,
+    "input_feature_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_06/tables/wasserstein_forecasting_feature_panel.csv",
+    "input_forecast_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_06/tables/wasserstein_one_step_forecasts.csv",
+    "input_selection_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_06/tables/calibration_selected_wasserstein_models.csv",
+    "elapsed_seconds": 95.40078246199982,
+    "all_checks_passed": true
+}

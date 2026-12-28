@@ -1,0 +1,19 @@
+{
+  "method": "Adjacent-block Wasserstein barycenter distance",
+  "block_lengths": [
+    3,
+    6,
+    12
+  ],
+  "primary_block_length": 6,
+  "threshold_quantile": 0.95,
+  "minimum_calibration_scores": 10,
+  "threshold_estimation": "Market-specific calibration quantile",
+  "threshold_comparison": "Strictly greater than threshold",
+  "partition_crossing_allowed": false,
+  "embedding_dimensions": 256,
+  "distance": "Euclidean distance in scaled quantile space",
+  "random_seed": 42,
+  "evaluation_threshold_refitting": false,
+  "statistical_significance_claimed": false
+}

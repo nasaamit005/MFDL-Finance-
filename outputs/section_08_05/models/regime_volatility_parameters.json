@@ -1,0 +1,367 @@
+{
+    "Australia": {
+        "pooled_second_moment": 7.188755206490643e-05,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 1764,
+                "second_moment": 6.691677471286659e-05,
+                "mean_return": 0.00013882193463530935,
+                "return_variance": 6.693544844889123e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 504,
+                "second_moment": 8.928527279704592e-05,
+                "mean_return": 0.0002483886011852505,
+                "return_variance": 8.94009587545189e-05
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 5,
+                "shock_weight": 0.5
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 5,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 5
+            }
+        ]
+    },
+    "Brazil": {
+        "pooled_second_moment": 0.00020313104282202436,
+        "regime_statistics": [
+            {
+                "origin_regime": 1,
+                "n": 1428,
+                "second_moment": 0.00019077349212574528,
+                "mean_return": 0.00022419841812065664,
+                "return_variance": 0.00019085688047269905
+            },
+            {
+                "origin_regime": 2,
+                "n": 777,
+                "second_moment": 0.0002258422170746454,
+                "mean_return": 0.00016974982809367747,
+                "return_variance": 0.00022610439872266066
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 5,
+                "shock_weight": 0.25
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 5,
+                "decay": 0.94,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 5
+            }
+        ]
+    },
+    "China": {
+        "pooled_second_moment": 0.0001848357313922569,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 483,
+                "second_moment": 9.272836323411932e-05,
+                "mean_return": 0.00046074765709364736,
+                "return_variance": 9.270801689456597e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 1323,
+                "second_moment": 0.00015529637563346162,
+                "mean_return": 0.00020869270693653388,
+                "return_variance": 0.00015537026082640417
+            },
+            {
+                "origin_regime": 2,
+                "n": 357,
+                "second_moment": 0.0004189209596535078,
+                "mean_return": -0.0010574884084461425,
+                "return_variance": 0.00041897628094737343
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 50,
+                "shock_weight": 0.1
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 100,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 50
+            }
+        ]
+    },
+    "Germany": {
+        "pooled_second_moment": 0.00014315097224184168,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 1008,
+                "second_moment": 9.820804234006293e-05,
+                "mean_return": -7.204937705371781e-05,
+                "return_variance": 9.830037143708808e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 840,
+                "second_moment": 0.000163860837692284,
+                "mean_return": 0.00048543863941536705,
+                "return_variance": 0.00016382021108045635
+            },
+            {
+                "origin_regime": 2,
+                "n": 420,
+                "second_moment": 0.00020959427310522606,
+                "mean_return": 0.0007257040117033131,
+                "return_variance": 0.00020956659487566113
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 5,
+                "shock_weight": 0.25
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 5,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 5
+            }
+        ]
+    },
+    "India": {
+        "pooled_second_moment": 9.359418374974808e-05,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 1218,
+                "second_moment": 7.903284364344639e-05,
+                "mean_return": 0.00018628875906497806,
+                "return_variance": 7.90630523357282e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 987,
+                "second_moment": 0.00011156349707241824,
+                "mean_return": 0.00047325925808385406,
+                "return_variance": 0.00011145244315552183
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 5,
+                "shock_weight": 0.5
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 5,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 5
+            }
+        ]
+    },
+    "Japan": {
+        "pooled_second_moment": 0.00017191517104441048,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 315,
+                "second_moment": 9.716532076716028e-05,
+                "mean_return": 0.00015458643773551148,
+                "return_variance": 9.745079139214962e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 1323,
+                "second_moment": 0.00018568721563410156,
+                "mean_return": 0.00042408856080450774,
+                "return_variance": 0.0001856476877978967
+            },
+            {
+                "origin_regime": 2,
+                "n": 546,
+                "second_moment": 0.00018166936123703418,
+                "mean_return": 0.00038370686380945847,
+                "return_variance": 0.0001818551984086532
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 100,
+                "shock_weight": 0.5
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 100,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 20
+            }
+        ]
+    },
+    "United Kingdom": {
+        "pooled_second_moment": 8.274889886022758e-05,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 1512,
+                "second_moment": 6.670622864370084e-05,
+                "mean_return": -2.2216161338738964e-05,
+                "return_variance": 6.674988183312034e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 756,
+                "second_moment": 0.0001148342392932811,
+                "mean_return": 0.00035964756675497243,
+                "return_variance": 0.00011485681993149973
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 100,
+                "shock_weight": 0.5
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 5,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 5
+            }
+        ]
+    },
+    "United States": {
+        "pooled_second_moment": 8.278317017049976e-05,
+        "regime_statistics": [
+            {
+                "origin_regime": 0,
+                "n": 1596,
+                "second_moment": 8.080354805652718e-05,
+                "mean_return": 0.00024562071494749557,
+                "return_variance": 8.07938412284523e-05
+            },
+            {
+                "origin_regime": 1,
+                "n": 651,
+                "second_moment": 8.763643728862604e-05,
+                "mean_return": 0.0007860988384743381,
+                "return_variance": 8.715236049847495e-05
+            }
+        ],
+        "selected_specifications": [
+            {
+                "family": "Pooled"
+            },
+            {
+                "family": "RegimeDynamic",
+                "shrinkage": 100,
+                "shock_weight": 0.25
+            },
+            {
+                "family": "RegimeEWMA",
+                "shrinkage": 100,
+                "decay": 0.9,
+                "ewma_weight": 0.75
+            },
+            {
+                "family": "RegimeMean",
+                "shrinkage": 0
+            },
+            {
+                "family": "RegimeShrinkage",
+                "shrinkage": 100
+            }
+        ]
+    }
+}

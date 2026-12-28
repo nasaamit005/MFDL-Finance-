@@ -1,0 +1,4 @@
+model,comparison_reference,brier_difference_model_minus_benchmark,bootstrap_95_percent_lower,bootstrap_95_percent_upper,bootstrap_replications,interpretation
+Logistic Regression,Historical Benchmark,0.05068905933342724,0.03147859716967072,0.07046208213674171,1000,Higher Brier score than benchmark
+Random Forest,Historical Benchmark,0.02722692463244522,0.015272710765347598,0.04063568244651743,1000,Higher Brier score than benchmark
+Gradient Boosting,Historical Benchmark,0.042218492795534135,0.024862659096056686,0.0579274820636536,1000,Higher Brier score than benchmark

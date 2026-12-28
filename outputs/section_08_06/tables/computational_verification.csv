@@ -1,0 +1,307 @@
+check,passed
+Historical Wasserstein embeddings located.,True
+Embedding matrix dimensionality validated.,True
+Embedding identifiers aligned.,True
+All Wasserstein embeddings are finite.,True
+Distributional observation keys are unique.,True
+Wasserstein distances are non-negative.,True
+Section 8.1 volatility panel located.,True
+Volatility panel schema validated.,True
+Market-date observations are unique.,True
+Historical returns are finite.,True
+Distributional features available at forecast origin.,True
+Forecast origins strictly precede targets.,True
+All markets retained after feature alignment.,True
+All transformed forecasting features are finite.,True
+Australia: sufficient calibration observations.,True
+Australia: evaluation observations available.,True
+Australia: chronological separation verified.,True
+Australia: validation sample available.,True
+Australia: internal validation split verified.,True
+Brazil: sufficient calibration observations.,True
+Brazil: evaluation observations available.,True
+Brazil: chronological separation verified.,True
+Brazil: validation sample available.,True
+Brazil: internal validation split verified.,True
+China: sufficient calibration observations.,True
+China: evaluation observations available.,True
+China: chronological separation verified.,True
+China: validation sample available.,True
+China: internal validation split verified.,True
+Germany: sufficient calibration observations.,True
+Germany: evaluation observations available.,True
+Germany: chronological separation verified.,True
+Germany: validation sample available.,True
+Germany: internal validation split verified.,True
+India: sufficient calibration observations.,True
+India: evaluation observations available.,True
+India: chronological separation verified.,True
+India: validation sample available.,True
+India: internal validation split verified.,True
+Japan: sufficient calibration observations.,True
+Japan: evaluation observations available.,True
+Japan: chronological separation verified.,True
+Japan: validation sample available.,True
+Japan: internal validation split verified.,True
+United Kingdom: sufficient calibration observations.,True
+United Kingdom: evaluation observations available.,True
+United Kingdom: chronological separation verified.,True
+United Kingdom: validation sample available.,True
+United Kingdom: internal validation split verified.,True
+United States: sufficient calibration observations.,True
+United States: evaluation observations available.,True
+United States: chronological separation verified.,True
+United States: validation sample available.,True
+United States: internal validation split verified.,True
+All forecasts are finite.,True
+All forecast second moments are positive.,True
+Forecast keys are unique.,True
+All forecasting model families evaluated.,True
+Exactly one model selected per market.,True
+Section 8.5 benchmark schema validated.,True
+Section 8.5 benchmark keys are unique.,True
+Australia/Multiscale_W2/Pooled: matched targets verified.,True
+Australia/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Australia/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Australia/Multiscale_W2/RegimeMean: matched targets verified.,True
+Australia/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Australia/Pooled/Pooled: matched targets verified.,True
+Australia/Pooled/RegimeDynamic: matched targets verified.,True
+Australia/Pooled/RegimeEWMA: matched targets verified.,True
+Australia/Pooled/RegimeMean: matched targets verified.,True
+Australia/Pooled/RegimeShrinkage: matched targets verified.,True
+Australia/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+Australia/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Australia/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Australia/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+Australia/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Australia/ReturnShock/Pooled: matched targets verified.,True
+Australia/ReturnShock/RegimeDynamic: matched targets verified.,True
+Australia/ReturnShock/RegimeEWMA: matched targets verified.,True
+Australia/ReturnShock/RegimeMean: matched targets verified.,True
+Australia/ReturnShock/RegimeShrinkage: matched targets verified.,True
+Australia/ReturnShock_W2/Pooled: matched targets verified.,True
+Australia/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+Australia/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+Australia/ReturnShock_W2/RegimeMean: matched targets verified.,True
+Australia/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+Australia/Wasserstein/Pooled: matched targets verified.,True
+Australia/Wasserstein/RegimeDynamic: matched targets verified.,True
+Australia/Wasserstein/RegimeEWMA: matched targets verified.,True
+Australia/Wasserstein/RegimeMean: matched targets verified.,True
+Australia/Wasserstein/RegimeShrinkage: matched targets verified.,True
+Brazil/Multiscale_W2/Pooled: matched targets verified.,True
+Brazil/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Brazil/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Brazil/Multiscale_W2/RegimeMean: matched targets verified.,True
+Brazil/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Brazil/Pooled/Pooled: matched targets verified.,True
+Brazil/Pooled/RegimeDynamic: matched targets verified.,True
+Brazil/Pooled/RegimeEWMA: matched targets verified.,True
+Brazil/Pooled/RegimeMean: matched targets verified.,True
+Brazil/Pooled/RegimeShrinkage: matched targets verified.,True
+Brazil/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+Brazil/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Brazil/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Brazil/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+Brazil/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Brazil/ReturnShock/Pooled: matched targets verified.,True
+Brazil/ReturnShock/RegimeDynamic: matched targets verified.,True
+Brazil/ReturnShock/RegimeEWMA: matched targets verified.,True
+Brazil/ReturnShock/RegimeMean: matched targets verified.,True
+Brazil/ReturnShock/RegimeShrinkage: matched targets verified.,True
+Brazil/ReturnShock_W2/Pooled: matched targets verified.,True
+Brazil/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+Brazil/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+Brazil/ReturnShock_W2/RegimeMean: matched targets verified.,True
+Brazil/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+Brazil/Wasserstein/Pooled: matched targets verified.,True
+Brazil/Wasserstein/RegimeDynamic: matched targets verified.,True
+Brazil/Wasserstein/RegimeEWMA: matched targets verified.,True
+Brazil/Wasserstein/RegimeMean: matched targets verified.,True
+Brazil/Wasserstein/RegimeShrinkage: matched targets verified.,True
+China/Multiscale_W2/Pooled: matched targets verified.,True
+China/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+China/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+China/Multiscale_W2/RegimeMean: matched targets verified.,True
+China/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+China/Pooled/Pooled: matched targets verified.,True
+China/Pooled/RegimeDynamic: matched targets verified.,True
+China/Pooled/RegimeEWMA: matched targets verified.,True
+China/Pooled/RegimeMean: matched targets verified.,True
+China/Pooled/RegimeShrinkage: matched targets verified.,True
+China/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+China/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+China/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+China/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+China/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+China/ReturnShock/Pooled: matched targets verified.,True
+China/ReturnShock/RegimeDynamic: matched targets verified.,True
+China/ReturnShock/RegimeEWMA: matched targets verified.,True
+China/ReturnShock/RegimeMean: matched targets verified.,True
+China/ReturnShock/RegimeShrinkage: matched targets verified.,True
+China/ReturnShock_W2/Pooled: matched targets verified.,True
+China/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+China/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+China/ReturnShock_W2/RegimeMean: matched targets verified.,True
+China/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+China/Wasserstein/Pooled: matched targets verified.,True
+China/Wasserstein/RegimeDynamic: matched targets verified.,True
+China/Wasserstein/RegimeEWMA: matched targets verified.,True
+China/Wasserstein/RegimeMean: matched targets verified.,True
+China/Wasserstein/RegimeShrinkage: matched targets verified.,True
+Germany/Multiscale_W2/Pooled: matched targets verified.,True
+Germany/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Germany/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Germany/Multiscale_W2/RegimeMean: matched targets verified.,True
+Germany/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Germany/Pooled/Pooled: matched targets verified.,True
+Germany/Pooled/RegimeDynamic: matched targets verified.,True
+Germany/Pooled/RegimeEWMA: matched targets verified.,True
+Germany/Pooled/RegimeMean: matched targets verified.,True
+Germany/Pooled/RegimeShrinkage: matched targets verified.,True
+Germany/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+Germany/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Germany/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Germany/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+Germany/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Germany/ReturnShock/Pooled: matched targets verified.,True
+Germany/ReturnShock/RegimeDynamic: matched targets verified.,True
+Germany/ReturnShock/RegimeEWMA: matched targets verified.,True
+Germany/ReturnShock/RegimeMean: matched targets verified.,True
+Germany/ReturnShock/RegimeShrinkage: matched targets verified.,True
+Germany/ReturnShock_W2/Pooled: matched targets verified.,True
+Germany/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+Germany/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+Germany/ReturnShock_W2/RegimeMean: matched targets verified.,True
+Germany/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+Germany/Wasserstein/Pooled: matched targets verified.,True
+Germany/Wasserstein/RegimeDynamic: matched targets verified.,True
+Germany/Wasserstein/RegimeEWMA: matched targets verified.,True
+Germany/Wasserstein/RegimeMean: matched targets verified.,True
+Germany/Wasserstein/RegimeShrinkage: matched targets verified.,True
+India/Multiscale_W2/Pooled: matched targets verified.,True
+India/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+India/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+India/Multiscale_W2/RegimeMean: matched targets verified.,True
+India/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+India/Pooled/Pooled: matched targets verified.,True
+India/Pooled/RegimeDynamic: matched targets verified.,True
+India/Pooled/RegimeEWMA: matched targets verified.,True
+India/Pooled/RegimeMean: matched targets verified.,True
+India/Pooled/RegimeShrinkage: matched targets verified.,True
+India/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+India/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+India/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+India/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+India/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+India/ReturnShock/Pooled: matched targets verified.,True
+India/ReturnShock/RegimeDynamic: matched targets verified.,True
+India/ReturnShock/RegimeEWMA: matched targets verified.,True
+India/ReturnShock/RegimeMean: matched targets verified.,True
+India/ReturnShock/RegimeShrinkage: matched targets verified.,True
+India/ReturnShock_W2/Pooled: matched targets verified.,True
+India/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+India/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+India/ReturnShock_W2/RegimeMean: matched targets verified.,True
+India/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+India/Wasserstein/Pooled: matched targets verified.,True
+India/Wasserstein/RegimeDynamic: matched targets verified.,True
+India/Wasserstein/RegimeEWMA: matched targets verified.,True
+India/Wasserstein/RegimeMean: matched targets verified.,True
+India/Wasserstein/RegimeShrinkage: matched targets verified.,True
+Japan/Multiscale_W2/Pooled: matched targets verified.,True
+Japan/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Japan/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Japan/Multiscale_W2/RegimeMean: matched targets verified.,True
+Japan/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Japan/Pooled/Pooled: matched targets verified.,True
+Japan/Pooled/RegimeDynamic: matched targets verified.,True
+Japan/Pooled/RegimeEWMA: matched targets verified.,True
+Japan/Pooled/RegimeMean: matched targets verified.,True
+Japan/Pooled/RegimeShrinkage: matched targets verified.,True
+Japan/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+Japan/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+Japan/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+Japan/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+Japan/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+Japan/ReturnShock/Pooled: matched targets verified.,True
+Japan/ReturnShock/RegimeDynamic: matched targets verified.,True
+Japan/ReturnShock/RegimeEWMA: matched targets verified.,True
+Japan/ReturnShock/RegimeMean: matched targets verified.,True
+Japan/ReturnShock/RegimeShrinkage: matched targets verified.,True
+Japan/ReturnShock_W2/Pooled: matched targets verified.,True
+Japan/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+Japan/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+Japan/ReturnShock_W2/RegimeMean: matched targets verified.,True
+Japan/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+Japan/Wasserstein/Pooled: matched targets verified.,True
+Japan/Wasserstein/RegimeDynamic: matched targets verified.,True
+Japan/Wasserstein/RegimeEWMA: matched targets verified.,True
+Japan/Wasserstein/RegimeMean: matched targets verified.,True
+Japan/Wasserstein/RegimeShrinkage: matched targets verified.,True
+United Kingdom/Multiscale_W2/Pooled: matched targets verified.,True
+United Kingdom/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+United Kingdom/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+United Kingdom/Multiscale_W2/RegimeMean: matched targets verified.,True
+United Kingdom/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+United Kingdom/Pooled/Pooled: matched targets verified.,True
+United Kingdom/Pooled/RegimeDynamic: matched targets verified.,True
+United Kingdom/Pooled/RegimeEWMA: matched targets verified.,True
+United Kingdom/Pooled/RegimeMean: matched targets verified.,True
+United Kingdom/Pooled/RegimeShrinkage: matched targets verified.,True
+United Kingdom/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+United Kingdom/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+United Kingdom/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+United Kingdom/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+United Kingdom/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+United Kingdom/ReturnShock/Pooled: matched targets verified.,True
+United Kingdom/ReturnShock/RegimeDynamic: matched targets verified.,True
+United Kingdom/ReturnShock/RegimeEWMA: matched targets verified.,True
+United Kingdom/ReturnShock/RegimeMean: matched targets verified.,True
+United Kingdom/ReturnShock/RegimeShrinkage: matched targets verified.,True
+United Kingdom/ReturnShock_W2/Pooled: matched targets verified.,True
+United Kingdom/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+United Kingdom/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+United Kingdom/ReturnShock_W2/RegimeMean: matched targets verified.,True
+United Kingdom/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+United Kingdom/Wasserstein/Pooled: matched targets verified.,True
+United Kingdom/Wasserstein/RegimeDynamic: matched targets verified.,True
+United Kingdom/Wasserstein/RegimeEWMA: matched targets verified.,True
+United Kingdom/Wasserstein/RegimeMean: matched targets verified.,True
+United Kingdom/Wasserstein/RegimeShrinkage: matched targets verified.,True
+United States/Multiscale_W2/Pooled: matched targets verified.,True
+United States/Multiscale_W2/RegimeDynamic: matched targets verified.,True
+United States/Multiscale_W2/RegimeEWMA: matched targets verified.,True
+United States/Multiscale_W2/RegimeMean: matched targets verified.,True
+United States/Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+United States/Pooled/Pooled: matched targets verified.,True
+United States/Pooled/RegimeDynamic: matched targets verified.,True
+United States/Pooled/RegimeEWMA: matched targets verified.,True
+United States/Pooled/RegimeMean: matched targets verified.,True
+United States/Pooled/RegimeShrinkage: matched targets verified.,True
+United States/Regime_Multiscale_W2/Pooled: matched targets verified.,True
+United States/Regime_Multiscale_W2/RegimeDynamic: matched targets verified.,True
+United States/Regime_Multiscale_W2/RegimeEWMA: matched targets verified.,True
+United States/Regime_Multiscale_W2/RegimeMean: matched targets verified.,True
+United States/Regime_Multiscale_W2/RegimeShrinkage: matched targets verified.,True
+United States/ReturnShock/Pooled: matched targets verified.,True
+United States/ReturnShock/RegimeDynamic: matched targets verified.,True
+United States/ReturnShock/RegimeEWMA: matched targets verified.,True
+United States/ReturnShock/RegimeMean: matched targets verified.,True
+United States/ReturnShock/RegimeShrinkage: matched targets verified.,True
+United States/ReturnShock_W2/Pooled: matched targets verified.,True
+United States/ReturnShock_W2/RegimeDynamic: matched targets verified.,True
+United States/ReturnShock_W2/RegimeEWMA: matched targets verified.,True
+United States/ReturnShock_W2/RegimeMean: matched targets verified.,True
+United States/ReturnShock_W2/RegimeShrinkage: matched targets verified.,True
+United States/Wasserstein/Pooled: matched targets verified.,True
+United States/Wasserstein/RegimeDynamic: matched targets verified.,True
+United States/Wasserstein/RegimeEWMA: matched targets verified.,True
+United States/Wasserstein/RegimeMean: matched targets verified.,True
+United States/Wasserstein/RegimeShrinkage: matched targets verified.,True
+All markets have forecasting outputs.,True
+Forecast chronology verified.,True
+All forecast losses are finite.,True
+All model families use common evaluation samples.,True
+Estimated coefficients are available.,True

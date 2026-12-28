@@ -1,0 +1,9 @@
+Country,Ticker,Selected_Price_Field,Adjusted_Close_Available,Close_AdjClose_Max_Absolute_Difference,Close_AdjClose_Differing_Observations
+United States,^GSPC,Close,True,0.0,0
+United Kingdom,^FTSE,Close,True,0.0,0
+Germany,^GDAXI,Close,True,0.0,0
+Japan,^N225,Close,True,0.0,0
+India,^NSEI,Close,True,0.0,0
+China,000001.SS,Close,True,0.0,0
+Australia,^AXJO,Close,True,0.0,0
+Brazil,^BVSP,Close,True,0.0,0

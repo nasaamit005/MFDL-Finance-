@@ -1,0 +1,8 @@
+Variable,Description,Data_Type,Origin,Unit
+Date,Financial observation date,Datetime,Provider / transformation,Calendar date
+Country,Country associated with financial index,String,Market universe configuration,Country name
+Ticker,Financial index provider identifier,String,Market universe configuration,Ticker symbol
+Price,Selected closing index level,Float,Provider Close field,Index points
+Simple_Return,Daily simple financial return,Float,Derived,Decimal return
+Log_Return,Daily logarithmic financial return,Float,Derived,Log-return units
+Volume,"Provider-reported volume, when meaningful",Numeric,Provider,Provider-defined

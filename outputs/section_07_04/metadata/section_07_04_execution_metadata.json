@@ -1,0 +1,36 @@
+{
+  "project": "MFDL-Finance",
+  "chapter": "07",
+  "section": "7.4",
+  "section_name": "Sequential and Online Distributional Change-Point Detection",
+  "execution_timestamp_utc": "2026-12-21T15:52:46.944793+00:00",
+  "python_version": "3.13.18",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "number_of_embeddings": 1425,
+  "quantile_dimensions": 256,
+  "number_of_markets": 8,
+  "evaluation_observations": 569,
+  "historical_alarm_count": 12,
+  "bootstrap_replications": 999,
+  "primary_drift": 0.25,
+  "primary_block_length": 12,
+  "monitoring_horizon": 126,
+  "alpha": 0.05,
+  "runtime_seconds": 12.803,
+  "input_artifacts": [
+    "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz",
+    "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_02/tables/all_change_scores.csv"
+  ],
+  "limitations": [
+    "Overlapping rolling return distributions",
+    "Serial dependence",
+    "Fixed historical reference barycenter",
+    "Empirical bootstrap control limits",
+    "No distribution-free false-alarm guarantee",
+    "Repeated alarms may reflect one persistent change",
+    "Historical ground-truth breakpoints unavailable",
+    "Synthetic results depend on simulation assumptions",
+    "Finite-horizon control limits"
+  ]
+}

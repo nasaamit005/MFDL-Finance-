@@ -1,0 +1,7 @@
+component,path,exists,file_count
+data,data,True,69
+notebooks,notebooks,True,0
+src,src,True,0
+outputs,outputs,True,1564
+docs,docs,True,5
+references,references,True,0

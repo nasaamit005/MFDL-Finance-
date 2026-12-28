@@ -1,0 +1,12 @@
+test,passed
+Expected forecast record count,True
+Forecast origin precedes target date,True
+Parameter estimation precedes target date,True
+No duplicate forecast records,True
+Finite VaR and ES forecasts,True
+Expected Shortfall >= Value at Risk,True
+Portfolio weights sum to one,True
+Valid exception indicators,True
+Coverage test p-values within unit interval,True
+Valid Student-t degrees of freedom,True
+Valid Archimedean parameters,True

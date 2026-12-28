@@ -1,0 +1,178 @@
+{
+    "model_family": "ARCH",
+    "innovation_distribution": "Gaussian",
+    "mean_specification": "Constant",
+    "candidate_orders": [
+        1,
+        2,
+        3,
+        5
+    ],
+    "selection_criterion": "Calibration BIC",
+    "return_scale": 100.0,
+    "forecast_horizon": 1,
+    "parameter_refitting": false,
+    "arch_lm_lags": 10,
+    "models": [
+        {
+            "market": "Australia",
+            "selected_arch_order": 5,
+            "calibration_end": "2020-01-07",
+            "evaluation_start": "2020-02-06",
+            "mean_original_units": 0.00037415811221417993,
+            "omega_original_units": 3.0388296320120077e-05,
+            "alpha_coefficients": [
+                0.12688298798028763,
+                0.1257927552558911,
+                0.08268405811086516,
+                0.1417270344107753,
+                0.13471913455249185
+            ],
+            "alpha_sum": 0.611805970310311,
+            "unconditional_variance": 7.828120474807817e-05,
+            "aic": 6103.438422179525,
+            "bic": 6144.262521443064,
+            "log_likelihood": -3044.7192110897627
+        },
+        {
+            "market": "Brazil",
+            "selected_arch_order": 5,
+            "calibration_end": "2019-12-10",
+            "evaluation_start": "2020-01-14",
+            "mean_original_units": 0.0003249046583047859,
+            "omega_original_units": 0.00012786622183808433,
+            "alpha_coefficients": [
+                0.04482126269611825,
+                0.14685881289988664,
+                0.037397558617729816,
+                0.0597876298245842,
+                0.06800960586762173
+            ],
+            "alpha_sum": 0.35687486990594064,
+            "unconditional_variance": 0.0001988201297924456,
+            "aic": 8555.623799718689,
+            "bic": 8596.270674326337,
+            "log_likelihood": -4270.8118998593445
+        },
+        {
+            "market": "China",
+            "selected_arch_order": 5,
+            "calibration_end": "2019-12-17",
+            "evaluation_start": "2020-01-16",
+            "mean_original_units": 0.00020059938465716878,
+            "omega_original_units": 7.830304069235107e-05,
+            "alpha_coefficients": [
+                0.017270273386968963,
+                0.20257947957409356,
+                0.12895652259546556,
+                0.12625671315343645,
+                0.11869170773431495
+            ],
+            "alpha_sum": 0.5937546964442795,
+            "unconditional_variance": 0.00019274817458070882,
+            "aic": 7883.956670471644,
+            "bic": 7924.482852434251,
+            "log_likelihood": -3934.978335235822
+        },
+        {
+            "market": "Germany",
+            "selected_arch_order": 5,
+            "calibration_end": "2019-12-12",
+            "evaluation_start": "2020-01-17",
+            "mean_original_units": 0.0007694954506891644,
+            "omega_original_units": 5.37249167144662e-05,
+            "alpha_coefficients": [
+                0.10140158836669926,
+                0.14648042316587678,
+                0.16543127333212992,
+                0.12318527010222169,
+                0.10255645312042791
+            ],
+            "alpha_sum": 0.6390550080873556,
+            "unconditional_variance": 0.00014884516454925258,
+            "aic": 7626.527009892965,
+            "bic": 7667.351109156503,
+            "log_likelihood": -3806.2635049464825
+        },
+        {
+            "market": "India",
+            "selected_arch_order": 5,
+            "calibration_end": "2020-01-22",
+            "evaluation_start": "2020-02-20",
+            "mean_original_units": 0.0006008196027968304,
+            "omega_original_units": 5.078041988580242e-05,
+            "alpha_coefficients": [
+                0.05696884688933129,
+                0.16125670898426006,
+                0.10496904022211934,
+                0.10810944266552665,
+                0.05753238230093707
+            ],
+            "alpha_sum": 0.48883642106217434,
+            "unconditional_variance": 9.934279744914883e-05,
+            "aic": 6706.158663879596,
+            "bic": 6746.805538487244,
+            "log_likelihood": -3346.079331939798
+        },
+        {
+            "market": "Japan",
+            "selected_arch_order": 5,
+            "calibration_end": "2019-12-16",
+            "evaluation_start": "2020-01-21",
+            "mean_original_units": 0.0007829489082827143,
+            "omega_original_units": 7.116537848423748e-05,
+            "alpha_coefficients": [
+                0.16700541128748245,
+                0.2206593939459273,
+                0.13918964323908284,
+                0.07358648822967623,
+                0.029424360062972436
+            ],
+            "alpha_sum": 0.6298652967651412,
+            "unconditional_variance": 0.0001922688628282484,
+            "aic": 7877.759756418409,
+            "bic": 7918.346544820218,
+            "log_likelihood": -3931.8798782092044
+        },
+        {
+            "market": "United Kingdom",
+            "selected_arch_order": 5,
+            "calibration_end": "2019-12-24",
+            "evaluation_start": "2020-01-27",
+            "mean_original_units": 0.0003560499770036337,
+            "omega_original_units": 3.17355145364243e-05,
+            "alpha_coefficients": [
+                0.16917425979831224,
+                0.14803639760266898,
+                0.11834086962964821,
+                0.11101723872986675,
+                0.09802668897930866
+            ],
+            "alpha_sum": 0.6445954547398048,
+            "unconditional_variance": 8.929405929007018e-05,
+            "aic": 6346.18592746476,
+            "bic": 6387.010026728299,
+            "log_likelihood": -3166.09296373238
+        },
+        {
+            "market": "United States",
+            "selected_arch_order": 5,
+            "calibration_end": "2019-12-09",
+            "evaluation_start": "2020-01-09",
+            "mean_original_units": 0.0007502276189409761,
+            "omega_original_units": 2.2569106651757874e-05,
+            "alpha_coefficients": [
+                0.15379757740970101,
+                0.19446078637436395,
+                0.17190103585219133,
+                0.19179720549228452,
+                0.08924002702648488
+            ],
+            "alpha_sum": 0.8011966321550257,
+            "unconditional_variance": 0.0001135247702109208,
+            "aic": 6059.314487755676,
+            "bic": 6100.080009271521,
+            "log_likelihood": -3022.657243877838
+        }
+    ]
+}

@@ -1,0 +1,721 @@
+market,sample,horizon_steps,approx_trading_days,from_regime,to_regime,probability
+Australia,calibration,1,21,0,0,0.964912280702
+Australia,calibration,1,21,0,1,0.0292397660819
+Australia,calibration,1,21,0,2,0.00584795321637
+Australia,calibration,1,21,1,0,0.0980392156863
+Australia,calibration,1,21,1,1,0.882352941176
+Australia,calibration,1,21,1,2,0.0196078431373
+Australia,calibration,1,21,2,0,0.333333333333
+Australia,calibration,1,21,2,1,0.333333333333
+Australia,calibration,1,21,2,2,0.333333333333
+Australia,calibration,2,42,0,0,0.935871670921
+Australia,calibration,2,42,0,1,0.0559629207177
+Australia,calibration,2,42,0,2,0.00816540836094
+Australia,calibration,2,42,1,0,0.18764038123
+Australia,calibration,2,42,1,1,0.787949304249
+Australia,calibration,2,42,1,2,0.0244103145214
+Australia,calibration,2,42,2,0,0.465428276574
+Australia,calibration,2,42,2,1,0.414975346864
+Australia,calibration,2,42,2,2,0.119596376562
+Australia,calibration,3,63,0,0,0.911242432075
+Australia,calibration,3,63,0,1,0.0794655192194
+Australia,calibration,3,63,0,2,0.00929204870599
+Australia,calibration,3,63,1,0,0.266443211501
+Australia,calibration,3,63,1,1,0.708872718464
+Australia,calibration,3,63,1,2,0.0246840700359
+Australia,calibration,3,63,2,0,0.529646776242
+Australia,calibration,3,63,2,1,0.41962919061
+Australia,calibration,3,63,2,2,0.0507240331482
+Australia,calibration,6,126,0,0,0.856457321799
+Australia,calibration,6,126,0,1,0.13264250651
+Australia,calibration,6,126,0,2,0.0109001716902
+Australia,calibration,6,126,1,0,0.444742521829
+Australia,calibration,6,126,1,1,0.534031735456
+Australia,calibration,6,126,1,2,0.0212257427145
+Australia,calibration,6,126,2,0,0.621309786343
+Australia,calibration,6,126,2,1,0.360837626146
+Australia,calibration,6,126,2,2,0.0178525875108
+Australia,calibration,12,252,0,0,0.799283290255
+Australia,calibration,12,252,0,1,0.188371145907
+Australia,calibration,12,252,0,2,0.0123455638381
+Australia,calibration,12,252,1,0,0.631597371571
+Australia,calibration,12,252,1,1,0.351840703936
+Australia,calibration,12,252,1,2,0.0165619244933
+Australia,calibration,12,252,2,0,0.703697138774
+Australia,calibration,12,252,2,1,0.281552716387
+Australia,calibration,12,252,2,2,0.0147501448391
+Australia,evaluation,1,21,0,0,0.945945945946
+Australia,evaluation,1,21,0,1,0.027027027027
+Australia,evaluation,1,21,0,2,0.027027027027
+Australia,evaluation,1,21,1,0,0.384615384615
+Australia,evaluation,1,21,1,1,0.538461538462
+Australia,evaluation,1,21,1,2,0.0769230769231
+Australia,evaluation,1,21,2,0,0.037037037037
+Australia,evaluation,1,21,2,1,0.111111111111
+Australia,evaluation,1,21,2,2,0.851851851852
+Australia,evaluation,2,42,0,0,0.906209744048
+Australia,evaluation,2,42,0,1,0.0431221242032
+Australia,evaluation,2,42,0,2,0.0506681317492
+Australia,evaluation,2,42,1,0,0.57377495839
+Australia,evaluation,2,42,1,1,0.308882847344
+Australia,evaluation,2,42,1,2,0.117342194265
+Australia,evaluation,2,42,2,0,0.109320146357
+Australia,evaluation,2,42,2,1,0.155480266591
+Australia,evaluation,2,42,2,2,0.735199587051
+Australia,evaluation,3,63,0,0,0.875687463417
+Australia,evaluation,3,63,0,1,0.0533415530013
+Australia,evaluation,3,63,0,2,0.0709709835821
+Australia,evaluation,3,63,1,0,0.665907198102
+Australia,evaluation,3,63,1,1,0.194866986078
+Australia,evaluation,3,63,1,2,0.13922581582
+Australia,evaluation,3,63,2,0,0.190440666127
+Australia,evaluation,3,63,2,1,0.168363585105
+Australia,evaluation,3,63,2,2,0.641195748768
+Australia,evaluation,6,126,0,0,0.815864819076
+Australia,evaluation,6,126,0,1,0.0690539661428
+Australia,evaluation,6,126,0,2,0.115081214782
+Australia,evaluation,6,126,1,0,0.739404170986
+Australia,evaluation,6,126,1,1,0.0969342238553
+Australia,evaluation,6,126,1,2,0.163661605159
+Australia,evaluation,6,126,2,0,0.400990772585
+Australia,evaluation,6,126,2,1,0.150920920297
+Australia,evaluation,6,126,2,2,0.448088307117
+Australia,evaluation,12,252,0,0,0.76284069882
+Australia,evaluation,12,252,0,1,0.0804005570495
+Australia,evaluation,12,252,0,2,0.156758744131
+Australia,evaluation,12,252,1,0,0.74055421311
+Australia,evaluation,12,252,1,1,0.0851549944115
+Australia,evaluation,12,252,1,2,0.174290792478
+Australia,evaluation,12,252,2,0,0.618425098541
+Australia,evaluation,12,252,2,1,0.109945305191
+Australia,evaluation,12,252,2,2,0.271629596269
+Brazil,calibration,1,21,0,0,0.333333333333
+Brazil,calibration,1,21,0,1,0.333333333333
+Brazil,calibration,1,21,0,2,0.333333333333
+Brazil,calibration,1,21,1,0,0.00719424460432
+Brazil,calibration,1,21,1,1,0.942446043165
+Brazil,calibration,1,21,1,2,0.0503597122302
+Brazil,calibration,1,21,2,0,0.012987012987
+Brazil,calibration,1,21,2,1,0.0909090909091
+Brazil,calibration,1,21,2,2,0.896103896104
+Brazil,calibration,2,42,0,0,0.117838196975
+Brazil,calibration,2,42,0,1,0.455562822469
+Brazil,calibration,2,42,0,2,0.426598980556
+Brazil,calibration,2,42,1,0,0.00983229113243
+Brazil,calibration,2,42,1,1,0.89518078147
+Brazil,calibration,2,42,1,2,0.0949869273973
+Brazil,calibration,2,42,2,0,0.0166207395022
+Brazil,calibration,2,42,2,1,0.171469907899
+Brazil,calibration,2,42,2,2,0.811909352599
+Brazil,calibration,3,63,0,0,0.0480970758698
+Brazil,calibration,3,63,0,1,0.507404503946
+Brazil,calibration,3,63,0,2,0.444498420184
+Brazil,calibration,3,63,1,0,0.0109511763442
+Brazil,calibration,3,63,1,1,0.85557219101
+Brazil,calibration,3,63,1,2,0.133476632646
+Brazil,calibration,3,63,2,0,0.0173181202669
+Brazil,calibration,3,63,2,1,0.240951323867
+Brazil,calibration,3,63,2,2,0.741730555866
+Brazil,calibration,6,126,0,0,0.015567882007
+Brazil,calibration,6,126,0,1,0.565628338893
+Brazil,calibration,6,126,0,2,0.4188037791
+Brazil,calibration,6,126,1,0,0.0122078058754
+Brazil,calibration,6,126,1,1,0.769721821571
+Brazil,calibration,6,126,1,2,0.218070372553
+Brazil,calibration,6,126,2,0,0.0163170303546
+Brazil,calibration,6,126,2,1,0.3936595037
+Brazil,calibration,6,126,2,2,0.590023465945
+Brazil,calibration,12,252,0,0,0.0139810738852
+Brazil,calibration,12,252,0,1,0.609048198413
+Brazil,calibration,12,252,0,2,0.376970727702
+Brazil,calibration,12,252,1,0,0.0131449251456
+Brazil,calibration,12,252,1,1,0.685222238193
+Brazil,calibration,12,252,1,2,0.301632836661
+Brazil,calibration,12,252,2,0,0.0146871712092
+Brazil,calibration,12,252,2,1,0.544506029817
+Brazil,calibration,12,252,2,2,0.440806798973
+Brazil,evaluation,1,21,0,0,0.955555555556
+Brazil,evaluation,1,21,0,1,0.0222222222222
+Brazil,evaluation,1,21,0,2,0.0222222222222
+Brazil,evaluation,1,21,1,0,0.041095890411
+Brazil,evaluation,1,21,1,1,0.917808219178
+Brazil,evaluation,1,21,1,2,0.041095890411
+Brazil,evaluation,1,21,2,0,0.0322580645161
+Brazil,evaluation,1,21,2,1,0.0967741935484
+Brazil,evaluation,1,21,2,2,0.870967741935
+Brazil,evaluation,2,42,0,0,0.91471650764
+Brazil,evaluation,2,42,0,1,0.0437808437396
+Brazil,evaluation,2,42,0,2,0.04150264862
+Brazil,evaluation,2,42,1,0,0.0783132262705
+Brazil,evaluation,2,42,1,1,0.847262190853
+Brazil,evaluation,2,42,1,2,0.0744245828768
+Brazil,evaluation,2,42,2,0,0.0628971280234
+Brazil,evaluation,2,42,2,1,0.173824196954
+Brazil,evaluation,2,42,2,2,0.763278675023
+Brazil,evaluation,3,63,0,0,0.877200448507
+Brazil,evaluation,3,63,0,1,0.0645258370802
+Brazil,evaluation,3,63,0,2,0.0582737144125
+Brazil,evaluation,3,63,1,0,0.112052425577
+Brazil,evaluation,3,63,1,1,0.786566875469
+Brazil,evaluation,3,63,1,2,0.101380698954
+Brazil,evaluation,3,63,2,0,0.0918670530027
+Brazil,evaluation,3,63,2,1,0.23480066884
+Brazil,evaluation,3,63,2,2,0.673332278157
+Brazil,evaluation,6,126,0,0,0.782064337829
+Brazil,evaluation,6,126,0,1,0.121038686406
+Brazil,evaluation,6,126,0,2,0.0968969757647
+Brazil,evaluation,6,126,1,0,0.195742710291
+Brazil,evaluation,6,126,1,1,0.649721982064
+Brazil,evaluation,6,126,1,2,0.154535307645
+Brazil,evaluation,6,126,2,0,0.168752856653
+Brazil,evaluation,6,126,2,1,0.348713096206
+Brazil,evaluation,6,126,2,2,0.482534047141
+Brazil,evaluation,12,252,0,0,0.651668710493
+Brazil,evaluation,12,252,0,1,0.207090779806
+Brazil,evaluation,12,252,0,2,0.141240509701
+Brazil,evaluation,12,252,1,0,0.306340009433
+Brazil,evaluation,12,252,1,1,0.499719580106
+Brazil,evaluation,12,252,1,2,0.193940410461
+Brazil,evaluation,12,252,2,0,0.281662636549
+Brazil,evaluation,12,252,2,1,0.415258129738
+Brazil,evaluation,12,252,2,2,0.303079233713
+China,calibration,1,21,0,0,0.877551020408
+China,calibration,1,21,0,1,0.102040816327
+China,calibration,1,21,0,2,0.0204081632653
+China,calibration,1,21,1,0,0.0387596899225
+China,calibration,1,21,1,1,0.937984496124
+China,calibration,1,21,1,2,0.0232558139535
+China,calibration,1,21,2,0,0.027027027027
+China,calibration,1,21,2,1,0.0810810810811
+China,calibration,1,21,2,2,0.891891891892
+China,calibration,2,42,0,0,0.7746024358
+China,calibration,2,42,0,1,0.186913442117
+China,calibration,2,42,0,2,0.038484122083
+China,calibration,2,42,1,0,0.0709981291763
+China,calibration,2,42,1,1,0.885655591906
+China,calibration,2,42,1,2,0.0433462789176
+China,calibration,2,42,2,0,0.0509654589748
+China,calibration,2,42,2,1,0.151126215686
+China,calibration,2,42,2,2,0.797908325339
+China,calibration,3,63,0,0,0.688037976413
+China,calibration,3,63,0,1,0.257483309924
+China,calibration,3,63,0,2,0.0544787136632
+China,calibration,3,63,1,0,0.0978037378779
+China,calibration,3,63,1,1,0.841490484328
+China,calibration,3,63,1,2,0.0607057777943
+China,calibration,3,63,2,0,0.0721474856621
+China,calibration,3,63,2,1,0.211649873932
+China,calibration,3,63,2,2,0.716202640406
+China,calibration,6,126,0,0,0.502509589351
+China,calibration,6,126,0,1,0.405358463573
+China,calibration,6,126,0,2,0.0921319470759
+China,calibration,6,126,1,0,0.153973369884
+China,calibration,6,126,1,1,0.746137435583
+China,calibration,6,126,1,2,0.0998891945329
+China,calibration,6,126,2,0,0.12201257856
+China,calibration,6,126,2,1,0.348262326885
+China,calibration,6,126,2,2,0.529725094555
+China,calibration,12,252,0,0,0.326171552468
+China,calibration,12,252,0,1,0.538235725841
+China,calibration,12,252,0,2,0.135592721691
+China,calibration,12,252,1,0,0.20444612842
+China,calibration,12,252,1,1,0.653923124744
+China,calibration,12,252,1,2,0.141630746835
+China,calibration,12,252,2,0,0.179568739537
+China,calibration,12,252,2,1,0.493793684913
+China,calibration,12,252,2,2,0.326637575551
+China,evaluation,1,21,0,0,0.898305084746
+China,evaluation,1,21,0,1,0.0847457627119
+China,evaluation,1,21,0,2,0.0169491525424
+China,evaluation,1,21,1,0,0.0843373493976
+China,evaluation,1,21,1,1,0.903614457831
+China,evaluation,1,21,1,2,0.0120481927711
+China,evaluation,1,21,2,0,0.333333333333
+China,evaluation,1,21,2,1,0.333333333333
+China,evaluation,1,21,2,2,0.333333333333
+China,evaluation,2,42,0,0,0.819748975794
+China,evaluation,2,42,0,1,0.158354763495
+China,evaluation,2,42,0,2,0.0218962607108
+China,evaluation,2,42,1,0,0.155985182306
+China,evaluation,2,42,1,1,0.827682385659
+China,evaluation,2,42,1,2,0.0163324320357
+China,evaluation,2,42,2,0,0.438658589159
+China,evaluation,2,42,2,1,0.440564517959
+China,evaluation,2,42,2,2,0.120776892882
+China,evaluation,3,63,0,0,0.757038647759
+China,evaluation,3,63,0,1,0.219860659517
+China,evaluation,3,63,0,2,0.0231006927242
+China,evaluation,3,63,1,0,0.215370964972
+China,evaluation,3,63,1,1,0.766568997432
+China,evaluation,3,63,1,2,0.0180600375968
+China,evaluation,3,63,2,0,0.471464249086
+China,evaluation,3,63,2,1,0.475533889038
+China,evaluation,3,63,2,2,0.0530018618762
+China,evaluation,6,126,0,0,0.631350267349
+China,evaluation,6,126,0,1,0.345966543967
+China,evaluation,6,126,0,2,0.0226831886842
+China,evaluation,6,126,1,0,0.336655510847
+China,evaluation,6,126,1,1,0.643567790137
+China,evaluation,6,126,1,2,0.0197766990159
+China,evaluation,6,126,2,0,0.484321333163
+China,evaluation,6,126,2,1,0.493390158811
+China,evaluation,6,126,2,2,0.0222885080255
+China,evaluation,12,252,0,0,0.52606065586
+China,evaluation,12,252,0,1,0.452270656257
+China,evaluation,12,252,0,2,0.0216686878827
+China,evaluation,12,252,1,0,0.438786467164
+China,evaluation,12,252,1,1,0.540408672766
+China,evaluation,12,252,1,2,0.0208048600707
+China,evaluation,12,252,2,0,0.482673719058
+China,evaluation,12,252,2,1,0.4960859225
+China,evaluation,12,252,2,2,0.0212403584421
+Germany,calibration,1,21,0,0,0.919191919192
+Germany,calibration,1,21,0,1,0.0707070707071
+Germany,calibration,1,21,0,2,0.010101010101
+Germany,calibration,1,21,1,0,0.10843373494
+Germany,calibration,1,21,1,1,0.831325301205
+Germany,calibration,1,21,1,2,0.0602409638554
+Germany,calibration,1,21,2,0,0.0232558139535
+Germany,calibration,1,21,2,1,0.116279069767
+Germany,calibration,1,21,2,2,0.860465116279
+Germany,calibration,2,42,0,0,0.852815723283
+Germany,calibration,2,42,0,1,0.124948480935
+Germany,calibration,2,42,0,2,0.0222357957824
+Germany,calibration,2,42,1,0,0.191216072932
+Germany,calibration,2,42,1,1,0.705773551426
+Germany,calibration,2,42,1,2,0.103010375643
+Germany,calibration,2,42,2,0,0.0539959467481
+Germany,calibration,2,42,2,1,0.198364166468
+Germany,calibration,2,42,2,2,0.747639886784
+Germany,calibration,3,63,0,0,0.797967063394
+Germany,calibration,3,63,0,1,0.166758492844
+Germany,calibration,3,63,0,2,0.0352744437624
+Germany,calibration,3,63,1,0,0.254689521393
+Germany,calibration,3,63,1,1,0.612225689267
+Germany,calibration,3,63,1,2,0.133084789341
+Germany,calibration,3,63,2,0,0.0885289794796
+Germany,calibration,3,63,2,1,0.255657916218
+Germany,calibration,3,63,2,2,0.655813104302
+Germany,calibration,6,126,0,0,0.6823458855
+Germany,calibration,6,126,0,1,0.244179808841
+Germany,calibration,6,126,0,2,0.0734743056592
+Germany,calibration,6,126,1,0,0.370943177831
+Germany,calibration,6,126,1,1,0.451316115252
+Germany,calibration,6,126,1,2,0.177740706917
+Germany,calibration,6,126,2,0,0.193815066956
+Germany,calibration,6,126,2,1,0.338947114839
+Germany,calibration,6,126,2,2,0.467237818206
+Germany,calibration,12,252,0,0,0.570413169183
+Germany,calibration,12,252,0,1,0.301721274551
+Germany,calibration,12,252,0,2,0.127865556265
+Germany,calibration,12,252,1,0,0.454973012157
+Germany,calibration,12,252,1,1,0.354507769938
+Germany,calibration,12,252,1,2,0.190519217905
+Germany,calibration,12,252,2,0,0.3485367624
+Germany,calibration,12,252,2,1,0.358666931569
+Germany,calibration,12,252,2,2,0.292796306032
+Germany,evaluation,1,21,0,0,0.854545454545
+Germany,evaluation,1,21,0,1,0.127272727273
+Germany,evaluation,1,21,0,2,0.0181818181818
+Germany,evaluation,1,21,1,0,0.0704225352113
+Germany,evaluation,1,21,1,1,0.887323943662
+Germany,evaluation,1,21,1,2,0.0422535211268
+Germany,evaluation,1,21,2,0,0.037037037037
+Germany,evaluation,1,21,2,1,0.111111111111
+Germany,evaluation,1,21,2,2,0.851851851852
+Germany,evaluation,2,42,0,0,0.739884202675
+Germany,evaluation,2,42,0,1,0.223712670883
+Germany,evaluation,2,42,0,2,0.0364031264415
+Germany,evaluation,2,42,1,0,0.124231804256
+Germany,evaluation,2,42,1,1,0.801001484794
+Germany,evaluation,2,42,1,2,0.07476671095
+Germany,evaluation,2,42,2,0,0.0710246263715
+Germany,evaluation,2,42,2,1,0.197955559771
+Germany,evaluation,2,42,2,2,0.731019813858
+Germany,evaluation,3,63,0,0,0.649367359671
+Germany,evaluation,3,63,0,1,0.296717481542
+Germany,evaluation,3,63,0,2,0.0539151587865
+Germany,evaluation,3,63,1,0,0.165339416346
+Germany,evaluation,3,63,1,1,0.734866529236
+Germany,evaluation,3,63,1,2,0.0997940544173
+Germany,evaluation,3,63,2,0,0.101709111925
+Germany,evaluation,3,63,2,1,0.26591462963
+Germany,evaluation,3,63,2,2,0.632376258445
+Germany,evaluation,6,126,0,0,0.476220725944
+Germany,evaluation,6,126,0,1,0.425063222862
+Germany,evaluation,6,126,0,2,0.098716051194
+Germany,evaluation,6,126,1,0,0.239018387929
+Germany,evaluation,6,126,1,1,0.615624610029
+Germany,evaluation,6,126,1,2,0.145357002042
+Germany,evaluation,6,126,2,0,0.174331174776
+Germany,evaluation,6,126,2,1,0.39374873104
+Germany,evaluation,6,126,2,2,0.431920094184
+Germany,evaluation,12,252,0,0,0.345593391289
+Germany,evaluation,12,252,0,1,0.502972617267
+Germany,evaluation,12,252,0,2,0.151433991444
+Germany,evaluation,12,252,1,0,0.286311369
+Germany,evaluation,12,252,1,1,0.537825721872
+Germany,evaluation,12,252,1,2,0.175862909128
+Germany,evaluation,12,252,2,0,0.252430442977
+Germany,evaluation,12,252,2,1,0.486571168988
+Germany,evaluation,12,252,2,2,0.260998388036
+India,calibration,1,21,0,0,0.949579831933
+India,calibration,1,21,0,1,0.0420168067227
+India,calibration,1,21,0,2,0.00840336134454
+India,calibration,1,21,1,0,0.0721649484536
+India,calibration,1,21,1,1,0.917525773196
+India,calibration,1,21,1,2,0.0103092783505
+India,calibration,1,21,2,0,0.333333333333
+India,calibration,1,21,2,1,0.333333333333
+India,calibration,1,21,2,2,0.333333333333
+India,calibration,2,42,0,0,0.907535118353
+India,calibration,2,42,0,1,0.0812509357897
+India,calibration,2,42,0,2,0.0112139458573
+India,calibration,2,42,1,0,0.138176005868
+India,calibration,2,42,1,1,0.848322111287
+India,calibration,2,42,1,2,0.0135018828448
+India,calibration,2,42,2,0,0.451692704573
+India,calibration,2,42,2,1,0.430958637751
+India,calibration,2,42,2,2,0.117348657676
+India,calibration,3,63,0,0,0.871378496704
+India,calibration,3,63,0,1,0.116419537298
+India,calibration,3,63,0,2,0.0122019659981
+India,calibration,3,63,1,0,0.196928897478
+India,calibration,3,63,1,1,0.788663743225
+India,calibration,3,63,1,2,0.0144073592975
+India,calibration,3,63,2,0,0.499134609598
+India,calibration,3,63,2,1,0.453510561609
+India,calibration,3,63,2,2,0.0473548287927
+India,calibration,6,126,0,0,0.788317279178
+India,calibration,6,126,0,1,0.19879506992
+India,calibration,6,126,0,2,0.0128876509021
+India,calibration,6,126,1,0,0.334101499734
+India,calibration,6,126,1,1,0.651450760609
+India,calibration,6,126,1,2,0.0144477396575
+India,calibration,6,126,2,0,0.547880934639
+India,calibration,6,126,2,1,0.43725227241
+India,calibration,6,126,2,2,0.0148667929511
+India,calibration,12,252,0,0,0.694922761872
+India,calibration,12,252,0,1,0.291853942781
+India,calibration,12,252,0,2,0.0132232953472
+India,calibration,12,252,1,0,0.488944302469
+India,calibration,12,252,1,1,0.497123131494
+India,calibration,12,252,1,2,0.0139325660375
+India,calibration,12,252,2,0,0.586135880099
+India,calibration,12,252,2,1,0.40026489315
+India,calibration,12,252,2,2,0.0135992267507
+India,evaluation,1,21,0,0,0.925925925926
+India,evaluation,1,21,0,1,0.0617283950617
+India,evaluation,1,21,0,2,0.0123456790123
+India,evaluation,1,21,1,0,0.128205128205
+India,evaluation,1,21,1,1,0.794871794872
+India,evaluation,1,21,1,2,0.0769230769231
+India,evaluation,1,21,2,0,0.037037037037
+India,evaluation,1,21,2,1,0.111111111111
+India,evaluation,1,21,2,2,0.851851851852
+India,evaluation,2,42,0,0,0.865709964475
+India,evaluation,2,42,0,1,0.107593823643
+India,evaluation,2,42,0,2,0.0266962118814
+India,evaluation,2,42,1,0,0.223464095259
+India,evaluation,2,42,1,1,0.648282075633
+India,evaluation,2,42,1,2,0.128253829109
+India,evaluation,2,42,2,0,0.0800886356442
+India,evaluation,2,42,2,1,0.185255530935
+India,evaluation,2,42,2,2,0.734655833421
+India,evaluation,3,63,0,0,0.816366128983
+India,evaluation,3,63,0,1,0.141928428177
+India,evaluation,3,63,0,2,0.0417054428404
+India,evaluation,3,63,1,0,0.294774427752
+India,evaluation,3,63,1,1,0.543345642452
+India,evaluation,3,63,1,2,0.161879929796
+India,evaluation,3,63,2,0,0.125116328521
+India,evaluation,3,63,2,1,0.233826565261
+India,evaluation,3,63,2,2,0.641057106218
+India,evaluation,6,126,0,0,0.713508559635
+India,evaluation,6,126,0,1,0.202733594946
+India,evaluation,6,126,0,2,0.0837578454192
+India,evaluation,6,126,1,0,0.42106208181
+India,evaluation,6,126,1,1,0.374913186338
+India,evaluation,6,126,1,2,0.204024731852
+India,evaluation,6,126,2,0,0.251273536258
+India,evaluation,6,126,2,1,0.294702390453
+India,evaluation,6,126,2,2,0.454024073289
+India,evaluation,12,252,0,0,0.615504024221
+India,evaluation,12,252,0,1,0.245343290642
+India,evaluation,12,252,0,2,0.139152685137
+India,evaluation,12,252,1,0,0.509559142103
+India,evaluation,12,252,1,1,0.286049903019
+India,evaluation,12,252,1,2,0.204390954878
+India,evaluation,12,252,2,0,0.41745805541
+India,evaluation,12,252,2,1,0.295231379268
+India,evaluation,12,252,2,2,0.287310565322
+Japan,calibration,1,21,0,0,0.878787878788
+Japan,calibration,1,21,0,1,0.0909090909091
+Japan,calibration,1,21,0,2,0.030303030303
+Japan,calibration,1,21,1,0,0.0232558139535
+Japan,calibration,1,21,1,1,0.922480620155
+Japan,calibration,1,21,1,2,0.0542635658915
+Japan,calibration,1,21,2,0,0.0181818181818
+Japan,calibration,1,21,2,1,0.127272727273
+Japan,calibration,1,21,2,2,0.854545454545
+Japan,calibration,2,42,0,0,0.774933264997
+Japan,calibration,2,42,0,1,0.167608431033
+Japan,calibration,2,42,0,2,0.0574583039699
+Japan,calibration,2,42,1,0,0.0428765753806
+Japan,calibration,2,42,1,1,0.859990931489
+Japan,calibration,2,42,1,2,0.0971324931303
+Japan,calibration,2,42,2,0,0.034474982382
+Japan,calibration,2,42,2,1,0.227819847524
+Japan,calibration,2,42,2,2,0.737705170094
+Japan,calibration,3,63,0,0,0.685944527074
+Japan,calibration,3,63,0,1,0.23237688309
+Japan,calibration,3,63,0,2,0.0816785898368
+Japan,calibration,3,63,1,0,0.0594452491625
+Japan,calibration,3,63,1,1,0.809585155604
+Japan,calibration,3,63,1,2,0.130969595233
+Japan,calibration,3,63,2,0,0.0490071539021
+Japan,calibration,3,63,2,1,0.307183232456
+Japan,calibration,3,63,2,2,0.643809613642
+Japan,calibration,6,126,0,0,0.48833643116
+Japan,calibration,6,126,0,1,0.372616819477
+Japan,calibration,6,126,0,2,0.139046749363
+Japan,calibration,6,126,1,0,0.0953205817267
+Japan,calibration,6,126,1,1,0.709473489507
+Japan,calibration,6,126,1,2,0.195205928766
+Japan,calibration,6,126,2,0,0.0834280496178
+Japan,calibration,6,126,2,1,0.457846632925
+Japan,calibration,6,126,2,2,0.458725317458
+Japan,calibration,12,252,0,0,0.285590921097
+Japan,calibration,12,252,0,1,0.509986208992
+Japan,calibration,12,252,0,2,0.204422869911
+Japan,calibration,12,252,1,0,0.130461588347
+Japan,calibration,12,252,1,1,0.628245061519
+Japan,calibration,12,252,1,2,0.241293350134
+Japan,calibration,12,252,2,0,0.122653721947
+Japan,calibration,12,252,2,1,0.565942584859
+Japan,calibration,12,252,2,2,0.311403693194
+Japan,evaluation,1,21,0,0,0.6
+Japan,evaluation,1,21,0,1,0.333333333333
+Japan,evaluation,1,21,0,2,0.0666666666667
+Japan,evaluation,1,21,1,0,0.032967032967
+Japan,evaluation,1,21,1,1,0.912087912088
+Japan,evaluation,1,21,1,2,0.0549450549451
+Japan,evaluation,1,21,2,0,0.0243902439024
+Japan,evaluation,1,21,2,1,0.121951219512
+Japan,evaluation,1,21,2,2,0.853658536585
+Japan,evaluation,2,42,0,0,0.372615027249
+Japan,evaluation,2,42,0,1,0.51215938533
+Japan,evaluation,2,42,0,2,0.115225587421
+Japan,evaluation,2,42,1,0,0.0511891753382
+Japan,evaluation,2,42,1,1,0.849593986823
+Japan,evaluation,2,42,1,2,0.0992168378392
+Japan,evaluation,2,42,2,0,0.0394754561322
+Japan,evaluation,2,42,2,1,0.223465014066
+Japan,evaluation,2,42,2,2,0.737059529802
+Japan,evaluation,3,63,0,0,0.243263771871
+Japan,evaluation,3,63,0,1,0.60539129441
+Japan,evaluation,3,63,0,2,0.151344933719
+Japan,evaluation,3,63,1,0,0.0611420210492
+Japan,evaluation,3,63,1,1,0.80406707838
+Japan,evaluation,3,63,1,2,0.134790900571
+Japan,evaluation,3,63,2,0,0.0490293138675
+Japan,evaluation,3,63,2,1,0.306863531994
+Japan,evaluation,3,63,2,2,0.644107154139
+Japan,evaluation,6,126,0,0,0.103612448228
+Japan,evaluation,6,126,0,1,0.680487220019
+Japan,evaluation,6,126,0,2,0.215900331752
+Japan,evaluation,6,126,1,0,0.0706446302621
+Japan,evaluation,6,126,1,1,0.72490112563
+Japan,evaluation,6,126,1,2,0.204454244107
+Japan,evaluation,6,126,2,0,0.0622694441806
+Japan,evaluation,6,126,2,1,0.474073779719
+Japan,evaluation,6,126,2,2,0.4636567761
+Japan,evaluation,12,252,0,0,0.0722523011409
+Japan,evaluation,12,252,0,1,0.66614558494
+Japan,evaluation,12,252,0,2,0.261602113919
+Japan,evaluation,12,252,1,0,0.0712612872333
+Japan,evaluation,12,252,1,1,0.67048080628
+Japan,evaluation,12,252,1,2,0.258257906486
+Japan,evaluation,12,252,2,0,0.0688143061849
+Japan,evaluation,12,252,2,1,0.605837697851
+Japan,evaluation,12,252,2,2,0.325347995964
+United Kingdom,calibration,1,21,0,0,0.959183673469
+United Kingdom,calibration,1,21,0,1,0.0340136054422
+United Kingdom,calibration,1,21,0,2,0.00680272108844
+United Kingdom,calibration,1,21,1,0,0.0933333333333
+United Kingdom,calibration,1,21,1,1,0.893333333333
+United Kingdom,calibration,1,21,1,2,0.0133333333333
+United Kingdom,calibration,1,21,2,0,0.333333333333
+United Kingdom,calibration,1,21,2,1,0.333333333333
+United Kingdom,calibration,1,21,2,2,0.333333333333
+United Kingdom,calibration,2,42,0,0,0.925475496321
+United Kingdom,calibration,2,42,0,1,0.0652783562405
+United Kingdom,calibration,2,42,0,2,0.00924614743857
+United Kingdom,calibration,2,42,1,0,0.177346031746
+United Kingdom,calibration,2,42,1,1,0.805663492063
+United Kingdom,calibration,2,42,1,2,0.0169904761905
+United Kingdom,calibration,2,42,2,0,0.461950113379
+United Kingdom,calibration,2,42,2,1,0.42022675737
+United Kingdom,calibration,2,42,2,2,0.117823129252
+United Kingdom,calibration,3,63,0,0,0.896875681996
+United Kingdom,calibration,3,63,0,1,0.0928761390993
+United Kingdom,calibration,3,63,0,2,0.010248178905
+United Kingdom,calibration,3,63,1,0,0.250966169528
+United Kingdom,calibration,3,63,1,1,0.731421722924
+United Kingdom,calibration,3,63,1,2,0.0176121075478
+United Kingdom,calibration,3,63,2,0,0.521590547149
+United Kingdom,calibration,3,63,2,1,0.430389535225
+United Kingdom,calibration,3,63,2,2,0.0480199176269
+United Kingdom,calibration,6,126,0,0,0.833040111068
+United Kingdom,calibration,6,126,0,1,0.15564068523
+United Kingdom,calibration,6,126,0,2,0.011319203702
+United Kingdom,calibration,6,126,1,0,0.417833871378
+United Kingdom,calibration,6,126,1,1,0.565866572417
+United Kingdom,calibration,6,126,1,2,0.016299556205
+United Kingdom,calibration,6,126,2,0,0.600861825866
+United Kingdom,calibration,6,126,2,1,0.383906841621
+United Kingdom,calibration,6,126,2,2,0.0152313325131
+United Kingdom,calibration,12,252,0,0,0.765789054105
+United Kingdom,calibration,12,252,0,1,0.222072314534
+United Kingdom,calibration,12,252,0,2,0.0121386313612
+United Kingdom,calibration,12,252,1,0,0.594304376359
+United Kingdom,calibration,12,252,1,1,0.391494438975
+United Kingdom,calibration,12,252,1,2,0.0142011846657
+United Kingdom,calibration,12,252,2,0,0.670103210303
+United Kingdom,calibration,12,252,2,1,0.316606007661
+United Kingdom,calibration,12,252,2,2,0.0132907820363
+United Kingdom,evaluation,1,21,0,0,0.936842105263
+United Kingdom,evaluation,1,21,0,1,0.0526315789474
+United Kingdom,evaluation,1,21,0,2,0.0105263157895
+United Kingdom,evaluation,1,21,1,0,0.161290322581
+United Kingdom,evaluation,1,21,1,1,0.741935483871
+United Kingdom,evaluation,1,21,1,2,0.0967741935484
+United Kingdom,evaluation,1,21,2,0,0.04
+United Kingdom,evaluation,1,21,2,1,0.12
+United Kingdom,evaluation,1,21,2,2,0.84
+United Kingdom,evaluation,2,42,0,0,0.886583147172
+United Kingdom,evaluation,2,42,0,1,0.0896198731123
+United Kingdom,evaluation,2,42,0,2,0.0237969797158
+United Kingdom,evaluation,2,42,1,0,0.274641546635
+United Kingdom,evaluation,2,42,1,1,0.570570129799
+United Kingdom,evaluation,2,42,1,2,0.154788323566
+United Kingdom,evaluation,2,42,2,0,0.0904285229202
+United Kingdom,evaluation,2,42,2,1,0.191937521222
+United Kingdom,evaluation,2,42,2,2,0.717633955857
+United Kingdom,evaluation,3,63,0,0,0.84599511952
+United Kingdom,evaluation,3,63,0,1,0.116010072392
+United Kingdom,evaluation,3,63,0,2,0.0379948080884
+United Kingdom,evaluation,3,63,1,0,0.355514737975
+United Kingdom,evaluation,3,63,1,1,0.456355642407
+United Kingdom,evaluation,3,63,1,2,0.188129619619
+United Kingdom,evaluation,3,63,2,0,0.144380270736
+United Kingdom,evaluation,3,63,2,1,0.233280728327
+United Kingdom,evaluation,3,63,2,2,0.622339000937
+United Kingdom,evaluation,6,126,0,0,0.762436733419
+United Kingdom,evaluation,6,126,0,1,0.159949262674
+United Kingdom,evaluation,6,126,0,2,0.0776140039074
+United Kingdom,evaluation,6,126,1,0,0.490167095291
+United Kingdom,evaluation,6,126,1,1,0.29339077753
+United Kingdom,evaluation,6,126,1,2,0.216442127179
+United Kingdom,evaluation,6,126,2,0,0.294933214848
+United Kingdom,evaluation,6,126,2,1,0.268388237702
+United Kingdom,evaluation,6,126,2,2,0.43667854745
+United Kingdom,evaluation,12,252,0,0,0.682602585635
+United Kingdom,evaluation,12,252,0,1,0.189709517617
+United Kingdom,evaluation,12,252,0,2,0.127687896749
+United Kingdom,evaluation,12,252,1,0,0.581367876568
+United Kingdom,evaluation,12,252,1,1,0.222570534896
+United Kingdom,evaluation,12,252,1,2,0.196061588536
+United Kingdom,evaluation,12,252,2,0,0.485214007645
+United Kingdom,evaluation,12,252,2,1,0.243116369785
+United Kingdom,evaluation,12,252,2,2,0.271669622571
+United States,calibration,1,21,0,0,0.935483870968
+United States,calibration,1,21,0,1,0.058064516129
+United States,calibration,1,21,0,2,0.00645161290323
+United States,calibration,1,21,1,0,0.169230769231
+United States,calibration,1,21,1,1,0.815384615385
+United States,calibration,1,21,1,2,0.0153846153846
+United States,calibration,1,21,2,0,0.333333333333
+United States,calibration,1,21,2,1,0.333333333333
+United States,calibration,1,21,2,2,0.333333333333
+United States,calibration,2,42,0,0,0.887106913205
+United States,calibration,2,42,0,1,0.1038138691
+United States,calibration,2,42,0,2,0.00907921769524
+United States,calibration,2,42,1,0,0.301429025896
+United States,calibration,2,42,1,1,0.679806578864
+United States,calibration,2,42,1,2,0.0187643952408
+United States,calibration,2,42,2,0,0.479349324511
+United States,calibration,2,42,2,1,0.402260821616
+United States,calibration,2,42,2,2,0.118389853874
+United States,calibration,3,63,0,0,0.85046911595
+United States,calibration,3,63,0,1,0.139184071296
+United States,calibration,3,63,0,2,0.0103468127539
+United States,calibration,3,63,1,0,0.40328098065
+United States,calibration,3,63,1,1,0.578060954792
+United States,calibration,3,63,1,2,0.0186580645582
+United States,calibration,3,63,2,0,0.555961754537
+United States,calibration,3,63,2,1,0.395293756526
+United States,calibration,3,63,2,2,0.0487444889366
+United States,calibration,6,126,0,0,0.78518043812
+United States,calibration,6,126,0,1,0.202918661696
+United States,calibration,6,126,0,2,0.0119009001832
+United States,calibration,6,126,1,0,0.586472178124
+United States,calibration,6,126,1,1,0.397660172647
+United States,calibration,6,126,1,2,0.0158676492285
+United States,calibration,6,126,2,0,0.659342827253
+United States,calibration,6,126,2,1,0.325153298944
+United States,calibration,6,126,2,2,0.0155038738029
+United States,calibration,12,252,0,0,0.743361243088
+United States,calibration,12,252,0,1,0.243890050692
+United States,calibration,12,252,0,2,0.0127487062202
+United States,calibration,12,252,1,0,0.704165330075
+United States,calibration,12,252,1,1,0.28229918091
+United States,calibration,12,252,1,2,0.013535489015
+United States,calibration,12,252,2,0,0.718618821417
+United States,calibration,12,252,2,1,0.268134616814
+United States,calibration,12,252,2,2,0.0132465617697
+United States,evaluation,1,21,0,0,0.868852459016
+United States,evaluation,1,21,0,1,0.114754098361
+United States,evaluation,1,21,0,2,0.016393442623
+United States,evaluation,1,21,1,0,0.0877192982456
+United States,evaluation,1,21,1,1,0.824561403509
+United States,evaluation,1,21,1,2,0.0877192982456
+United States,evaluation,1,21,2,0,0.030303030303
+United States,evaluation,1,21,2,1,0.151515151515
+United States,evaluation,1,21,2,2,0.818181818182
+United States,evaluation,2,42,0,0,0.765467515506
+United States,evaluation,2,42,0,1,0.196810035888
+United States,evaluation,2,42,0,2,0.0377224486052
+United States,evaluation,2,42,1,0,0.151203236213
+United States,evaluation,2,42,1,1,0.7032584599
+United States,evaluation,2,42,1,2,0.145538303887
+United States,evaluation,2,42,2,0,0.0644130535887
+United States,evaluation,2,42,2,1,0.252377885055
+United States,evaluation,2,42,2,2,0.683209061356
+United States,evaluation,3,63,0,0,0.683485475884
+United States,evaluation,3,63,0,1,0.255838016499
+United States,evaluation,3,63,0,2,0.0606765076171
+United States,evaluation,3,63,1,0,0.197472893816
+United States,evaluation,3,63,1,1,0.61928223193
+United States,evaluation,3,63,1,2,0.183244874254
+United States,evaluation,3,63,2,0,0.0988071558626
+United States,evaluation,3,63,2,1,0.319009249451
+United States,evaluation,3,63,2,2,0.582183594687
+United States,evaluation,6,126,0,0,0.523668742356
+United States,evaluation,6,126,0,1,0.35265387348
+United States,evaluation,6,126,0,2,0.123677384164
+United States,evaluation,6,126,1,0,0.275367214083
+United States,evaluation,6,126,1,1,0.492488366052
+United States,evaluation,6,126,1,2,0.232144419865
+United States,evaluation,6,126,2,0,0.188052840769
+United States,evaluation,6,126,2,1,0.408557338361
+United States,evaluation,6,126,2,2,0.403389820869
+United States,evaluation,12,252,0,0,0.394596149827
+United States,evaluation,12,252,0,1,0.408881043234
+United States,evaluation,12,252,0,2,0.196522806939
+United States,evaluation,12,252,1,0,0.323471769637
+United States,evaluation,12,252,1,1,0.434498411668
+United States,evaluation,12,252,1,2,0.242029818695
+United States,evaluation,12,252,2,0,0.286839292432
+United States,evaluation,12,252,2,1,0.432335170261
+United States,evaluation,12,252,2,2,0.280825537308

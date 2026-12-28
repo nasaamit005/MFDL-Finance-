@@ -1,0 +1,21 @@
+check_name,status,details,timestamp_utc
+PROJECT_ARTIFACT_INVENTORY,PASS,1540 project artifacts discovered.,2026-12-23T10:02:41.547747+00:00
+FORECAST_SOURCE_AVAILABLE,PASS,outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv,2026-12-23T10:02:41.547747+00:00
+RISK_PANEL_SOURCE_AVAILABLE,PASS,outputs/section_09_01/tables/integrated_financial_risk_panel.csv,2026-12-23T10:02:41.547747+00:00
+FORECAST_PERFORMANCE_EVALUATION,PASS,3 forecast models evaluated.,2026-12-23T10:02:41.547747+00:00
+CROSS_MARKET_PROFILE,PASS,8 markets evaluated.,2026-12-23T10:02:41.547747+00:00
+ROBUSTNESS_EVIDENCE_DISCOVERED,WARNING,0 robustness artifacts found.,2026-12-23T10:02:41.547747+00:00
+COMPUTATIONAL_EVIDENCE_DISCOVERED,WARNING,0 computational artifacts found.,2026-12-23T10:02:41.547747+00:00
+REPRODUCIBILITY_EVIDENCE_DISCOVERED,WARNING,0 reproducibility artifacts found.,2026-12-23T10:02:41.547747+00:00
+INTEGRATED_FIGURES_GENERATED,PASS,4 figures generated.,2026-12-23T10:02:41.547747+00:00
+EVIDENCE_REGISTER_SAVED,PASS,outputs/section_10_08/tables/integrated_results_evidence_register.csv,2026-12-23T10:02:41.547747+00:00
+FORECAST_TABLE_SAVED,PASS,outputs/section_10_08/tables/integrated_forecast_performance.csv,2026-12-23T10:02:41.547747+00:00
+MARKET_PROFILE_SAVED,PASS,outputs/section_10_08/tables/integrated_cross_market_profile.csv,2026-12-23T10:02:41.547747+00:00
+ROBUSTNESS_EVIDENCE_SAVED,PASS,outputs/section_10_08/tables/integrated_robustness_evidence.csv,2026-12-23T10:02:41.547747+00:00
+COMPUTATIONAL_EVIDENCE_SAVED,PASS,outputs/section_10_08/tables/integrated_computational_evidence.csv,2026-12-23T10:02:41.547747+00:00
+REPRODUCIBILITY_EVIDENCE_SAVED,PASS,outputs/section_10_08/tables/integrated_reproducibility_evidence.csv,2026-12-23T10:02:41.547747+00:00
+CHAPTER10_VALIDATION_TABLE_SAVED,PASS,outputs/section_10_08/tables/integrated_chapter10_validation_status.csv,2026-12-23T10:02:41.547747+00:00
+FINDINGS_REGISTER_SAVED,PASS,outputs/section_10_08/tables/integrated_findings_register.csv,2026-12-23T10:02:41.547747+00:00
+OUTPUT_DIRECTORIES_AVAILABLE,PASS,"Tables, figures and models directories exist.",2026-12-23T10:02:41.547747+00:00
+FORECAST_SAMPLE_COUNT_CONSISTENCY,PASS,Forecast event and non-event counts reconcile.,2026-12-23T10:02:41.547747+00:00
+MARKET_STATISTICS_CONSISTENCY,PASS,Market sample counts and volatility estimates are valid.,2026-12-23T10:02:41.547747+00:00

@@ -1,0 +1,8 @@
+check,passed
+Four benchmark methods,True
+All scores nonnegative,True
+Thresholds available,True
+Chronological separation,True
+Wasserstein moment lower bound,True
+Synthetic scenarios complete,True
+Detection rates within bounds,True

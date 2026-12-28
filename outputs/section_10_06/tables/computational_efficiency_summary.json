@@ -1,0 +1,89 @@
+{
+    "section": "10.6",
+    "title": "Computational Efficiency and Scalability Evaluation",
+    "execution_timestamp_utc": "2026-12-23T09:51:06.459684+00:00",
+    "overall_status": "PASS",
+    "validation_checks": 11,
+    "passed_checks": 11,
+    "failed_checks": 0,
+    "source_data": {
+        "risk_panel_observations": 31832,
+        "risk_panel_markets": 8,
+        "forecast_observations": 250,
+        "forecast_models": [
+            "Historical Benchmark",
+            "Logistic Regression",
+            "Random Forest",
+            "Gradient Boosting"
+        ],
+        "event_observations": 8
+    },
+    "benchmarking": {
+        "operations_evaluated": 5,
+        "repetitions_per_operation": 3,
+        "fastest_operation": {
+            "operation": "Forecast probability evaluation",
+            "workload_units": 1000.0,
+            "median_time_seconds": 0.0035590299994510133,
+            "mean_time_seconds": 0.0035027326660686717,
+            "standard_deviation_seconds": 0.0001510185392537318,
+            "minimum_time_seconds": 0.0033316519984509796,
+            "maximum_time_seconds": 0.003617516000304022,
+            "throughput_units_per_second": 280975.43436111853,
+            "python_allocation_peak_mb": 0.01335906982421875,
+            "median_rss_change_mb": 0.0,
+            "repetitions": 3
+        },
+        "slowest_operation": {
+            "operation": "Project output inventory",
+            "workload_units": NaN,
+            "median_time_seconds": 1.3352824049998162,
+            "mean_time_seconds": 2.006904033666918,
+            "standard_deviation_seconds": 1.1900321412498411,
+            "minimum_time_seconds": 1.304509768000571,
+            "maximum_time_seconds": 3.380919928000367,
+            "throughput_units_per_second": NaN,
+            "python_allocation_peak_mb": 0.5300397872924805,
+            "median_rss_change_mb": 0.0,
+            "repetitions": 3
+        }
+    },
+    "scalability": {
+        "Groupby aggregation": {
+            "measurements": 4,
+            "minimum_input_observations": 31832,
+            "maximum_input_observations": 254656,
+            "maximum_time_growth": 6.722192900131517,
+            "maximum_memory_growth": 7.968837626495232
+        },
+        "Rolling calculation": {
+            "measurements": 4,
+            "minimum_input_observations": 31832,
+            "maximum_input_observations": 254656,
+            "maximum_time_growth": 9.830632992208036,
+            "maximum_memory_growth": 8.209466814886323
+        }
+    },
+    "forecast_evaluation": {
+        "models_evaluated": 4,
+        "best_model_by_brier_score": {
+            "model": "Historical Benchmark",
+            "observations": 250,
+            "brier_score": 0.03256764492289291,
+            "log_loss": 0.1564646809048672,
+            "median_evaluation_time_seconds": 0.00026597899886837695,
+            "observations_per_second": 939923.8325718928,
+            "python_allocation_peak_mb": 0.0105743408203125,
+            "median_rss_change_mb": 0.0
+        }
+    },
+    "resource_measurement": {
+        "psutil_available": true,
+        "memory_measurement_note": "Python allocation peaks use tracemalloc. RSS changes are approximate and may be unavailable."
+    },
+    "output_directories": {
+        "tables": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_06/tables",
+        "figures": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_06/figures",
+        "models": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_06/models"
+    }
+}

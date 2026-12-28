@@ -1,0 +1,29 @@
+{
+    "project_name": "MFDL-Finance",
+    "execution_timestamp_utc": "2026-12-23T10:08:44.509266+00:00",
+    "project_root": "/content/drive/MyDrive/MFDL-Finance",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "python_executable": "/usr/bin/python3",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "operating_system": "Linux",
+    "architecture": "x86_64",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "installed_package_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "statsmodels": "0.15.0",
+        "scikit-learn": "1.6.1",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "plotly": "5.24.1",
+        "arch": "NOT INSTALLED",
+        "yfinance": "0.2.66",
+        "linearmodels": "NOT INSTALLED",
+        "ruptures": "NOT INSTALLED",
+        "pyarrow": "23.0.1",
+        "openpyxl": "3.1.5"
+    },
+    "execution_context": "Google Colab"
+}

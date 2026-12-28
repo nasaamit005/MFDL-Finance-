@@ -1,0 +1,13 @@
+strategy,candidate,reference,n_markets,mean_qlike_difference,markets_significant_improvement
+Expanding,Multiscale_W2,ReturnShock,8,-0.013607683373410178,0
+Expanding,Multiscale_W2,ReturnShock_W2,8,0.011359723266517982,0
+Expanding,Regime_Multiscale_W2,Multiscale_W2,8,0.019652101353741982,1
+Expanding,ReturnShock_W2,ReturnShock,8,-0.024967406639928157,0
+Fixed,Multiscale_W2,ReturnShock,8,-0.05327270504535109,0
+Fixed,Multiscale_W2,ReturnShock_W2,8,-0.0018572926412626731,0
+Fixed,Regime_Multiscale_W2,Multiscale_W2,8,0.027002665381236947,1
+Fixed,ReturnShock_W2,ReturnShock,8,-0.05141541240408841,0
+Rolling,Multiscale_W2,ReturnShock,8,0.16705070169032463,0
+Rolling,Multiscale_W2,ReturnShock_W2,8,0.10619471178318371,0
+Rolling,Regime_Multiscale_W2,Multiscale_W2,8,0.1648723507463999,0
+Rolling,ReturnShock_W2,ReturnShock,8,0.0608559899071409,0

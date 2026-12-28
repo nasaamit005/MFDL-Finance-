@@ -1,0 +1,7 @@
+market,previous_alarm_id,current_alarm_id,gap_in_monitoring_windows
+Australia,1,2,4
+Australia,2,3,4
+Brazil,1,2,4
+Brazil,2,3,4
+Brazil,3,4,55
+United Kingdom,1,2,6

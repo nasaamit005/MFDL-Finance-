@@ -1,0 +1,97 @@
+market,sample,method_a,method_b,n_observations,alarms_a,alarms_b,joint_alarms,union_alarms,jaccard_similarity,overall_agreement,a_only,b_only
+Australia,calibration,Wasserstein,Mean,108,6,6,2,10,0.2,0.9259259259259259,4,4
+Australia,calibration,Wasserstein,Volatility,108,6,6,3,9,0.3333333333333333,0.9444444444444444,3,3
+Australia,calibration,Wasserstein,Joint_Moments,108,6,6,5,7,0.7142857142857143,0.9814814814814815,1,1
+Australia,calibration,Mean,Volatility,108,6,6,0,12,0.0,0.8888888888888888,6,6
+Australia,calibration,Mean,Joint_Moments,108,6,6,3,9,0.3333333333333333,0.9444444444444444,3,3
+Australia,calibration,Volatility,Joint_Moments,108,6,6,3,9,0.3333333333333333,0.9444444444444444,3,3
+Australia,evaluation,Wasserstein,Mean,72,8,10,3,15,0.2,0.8333333333333334,5,7
+Australia,evaluation,Wasserstein,Volatility,72,8,6,6,8,0.75,0.9722222222222222,2,0
+Australia,evaluation,Wasserstein,Joint_Moments,72,8,6,6,8,0.75,0.9722222222222222,2,0
+Australia,evaluation,Mean,Volatility,72,10,6,3,13,0.23076923076923078,0.8611111111111112,7,3
+Australia,evaluation,Mean,Joint_Moments,72,10,6,3,13,0.23076923076923078,0.8611111111111112,7,3
+Australia,evaluation,Volatility,Joint_Moments,72,6,6,6,6,1.0,1.0,0,0
+Brazil,calibration,Wasserstein,Mean,105,6,6,3,9,0.3333333333333333,0.9428571428571428,3,3
+Brazil,calibration,Wasserstein,Volatility,105,6,6,3,9,0.3333333333333333,0.9428571428571428,3,3
+Brazil,calibration,Wasserstein,Joint_Moments,105,6,6,4,8,0.5,0.9619047619047619,2,2
+Brazil,calibration,Mean,Volatility,105,6,6,3,9,0.3333333333333333,0.9428571428571428,3,3
+Brazil,calibration,Mean,Joint_Moments,105,6,6,4,8,0.5,0.9619047619047619,2,2
+Brazil,calibration,Volatility,Joint_Moments,105,6,6,5,7,0.7142857142857143,0.9809523809523809,1,1
+Brazil,evaluation,Wasserstein,Mean,71,4,4,2,6,0.3333333333333333,0.9436619718309859,2,2
+Brazil,evaluation,Wasserstein,Volatility,71,4,5,4,5,0.8,0.9859154929577465,0,1
+Brazil,evaluation,Wasserstein,Joint_Moments,71,4,5,4,5,0.8,0.9859154929577465,0,1
+Brazil,evaluation,Mean,Volatility,71,4,5,2,7,0.2857142857142857,0.9295774647887324,2,3
+Brazil,evaluation,Mean,Joint_Moments,71,4,5,2,7,0.2857142857142857,0.9295774647887324,2,3
+Brazil,evaluation,Volatility,Joint_Moments,71,5,5,5,5,1.0,1.0,0,0
+China,calibration,Wasserstein,Mean,103,6,6,2,10,0.2,0.9223300970873787,4,4
+China,calibration,Wasserstein,Volatility,103,6,6,4,8,0.5,0.9611650485436893,2,2
+China,calibration,Wasserstein,Joint_Moments,103,6,6,4,8,0.5,0.9611650485436893,2,2
+China,calibration,Mean,Volatility,103,6,6,1,11,0.09090909090909091,0.9029126213592233,5,5
+China,calibration,Mean,Joint_Moments,103,6,6,1,11,0.09090909090909091,0.9029126213592233,5,5
+China,calibration,Volatility,Joint_Moments,103,6,6,6,6,1.0,1.0,0,0
+China,evaluation,Wasserstein,Mean,69,2,2,1,3,0.3333333333333333,0.9710144927536232,1,1
+China,evaluation,Wasserstein,Volatility,69,2,2,2,2,1.0,1.0,0,0
+China,evaluation,Wasserstein,Joint_Moments,69,2,2,2,2,1.0,1.0,0,0
+China,evaluation,Mean,Volatility,69,2,2,1,3,0.3333333333333333,0.9710144927536232,1,1
+China,evaluation,Mean,Joint_Moments,69,2,2,1,3,0.3333333333333333,0.9710144927536232,1,1
+China,evaluation,Volatility,Joint_Moments,69,2,2,2,2,1.0,1.0,0,0
+Germany,calibration,Wasserstein,Mean,108,6,6,2,10,0.2,0.9259259259259259,4,4
+Germany,calibration,Wasserstein,Volatility,108,6,6,5,7,0.7142857142857143,0.9814814814814815,1,1
+Germany,calibration,Wasserstein,Joint_Moments,108,6,6,6,6,1.0,1.0,0,0
+Germany,calibration,Mean,Volatility,108,6,6,2,10,0.2,0.9259259259259259,4,4
+Germany,calibration,Mean,Joint_Moments,108,6,6,2,10,0.2,0.9259259259259259,4,4
+Germany,calibration,Volatility,Joint_Moments,108,6,6,5,7,0.7142857142857143,0.9814814814814815,1,1
+Germany,evaluation,Wasserstein,Mean,73,7,3,3,7,0.42857142857142855,0.9452054794520548,4,0
+Germany,evaluation,Wasserstein,Volatility,73,7,8,7,8,0.875,0.9863013698630136,0,1
+Germany,evaluation,Wasserstein,Joint_Moments,73,7,8,7,8,0.875,0.9863013698630136,0,1
+Germany,evaluation,Mean,Volatility,73,3,8,3,8,0.375,0.9315068493150684,0,5
+Germany,evaluation,Mean,Joint_Moments,73,3,8,3,8,0.375,0.9315068493150684,0,5
+Germany,evaluation,Volatility,Joint_Moments,73,8,8,8,8,1.0,1.0,0,0
+India,calibration,Wasserstein,Mean,105,6,6,1,11,0.09090909090909091,0.9047619047619048,5,5
+India,calibration,Wasserstein,Volatility,105,6,6,5,7,0.7142857142857143,0.9809523809523809,1,1
+India,calibration,Wasserstein,Joint_Moments,105,6,6,5,7,0.7142857142857143,0.9809523809523809,1,1
+India,calibration,Mean,Volatility,105,6,6,0,12,0.0,0.8857142857142857,6,6
+India,calibration,Mean,Joint_Moments,105,6,6,0,12,0.0,0.8857142857142857,6,6
+India,calibration,Volatility,Joint_Moments,105,6,6,6,6,1.0,1.0,0,0
+India,evaluation,Wasserstein,Mean,70,10,7,5,12,0.4166666666666667,0.9,5,2
+India,evaluation,Wasserstein,Volatility,70,10,8,8,10,0.8,0.9714285714285714,2,0
+India,evaluation,Wasserstein,Joint_Moments,70,10,8,8,10,0.8,0.9714285714285714,2,0
+India,evaluation,Mean,Volatility,70,7,8,4,11,0.36363636363636365,0.9,3,4
+India,evaluation,Mean,Joint_Moments,70,7,8,4,11,0.36363636363636365,0.9,3,4
+India,evaluation,Volatility,Joint_Moments,70,8,8,8,8,1.0,1.0,0,0
+Japan,calibration,Wasserstein,Mean,104,6,6,1,11,0.09090909090909091,0.9038461538461539,5,5
+Japan,calibration,Wasserstein,Volatility,104,6,6,4,8,0.5,0.9615384615384616,2,2
+Japan,calibration,Wasserstein,Joint_Moments,104,6,6,4,8,0.5,0.9615384615384616,2,2
+Japan,calibration,Mean,Volatility,104,6,6,2,10,0.2,0.9230769230769231,4,4
+Japan,calibration,Mean,Joint_Moments,104,6,6,2,10,0.2,0.9230769230769231,4,4
+Japan,calibration,Volatility,Joint_Moments,104,6,6,6,6,1.0,1.0,0,0
+Japan,evaluation,Wasserstein,Mean,70,7,4,3,8,0.375,0.9285714285714286,4,1
+Japan,evaluation,Wasserstein,Volatility,70,7,7,7,7,1.0,1.0,0,0
+Japan,evaluation,Wasserstein,Joint_Moments,70,7,7,7,7,1.0,1.0,0,0
+Japan,evaluation,Mean,Volatility,70,4,7,3,8,0.375,0.9285714285714286,1,4
+Japan,evaluation,Mean,Joint_Moments,70,4,7,3,8,0.375,0.9285714285714286,1,4
+Japan,evaluation,Volatility,Joint_Moments,70,7,7,7,7,1.0,1.0,0,0
+United Kingdom,calibration,Wasserstein,Mean,108,6,6,1,11,0.09090909090909091,0.9074074074074074,5,5
+United Kingdom,calibration,Wasserstein,Volatility,108,6,6,5,7,0.7142857142857143,0.9814814814814815,1,1
+United Kingdom,calibration,Wasserstein,Joint_Moments,108,6,6,5,7,0.7142857142857143,0.9814814814814815,1,1
+United Kingdom,calibration,Mean,Volatility,108,6,6,1,11,0.09090909090909091,0.9074074074074074,5,5
+United Kingdom,calibration,Mean,Joint_Moments,108,6,6,1,11,0.09090909090909091,0.9074074074074074,5,5
+United Kingdom,calibration,Volatility,Joint_Moments,108,6,6,5,7,0.7142857142857143,0.9814814814814815,1,1
+United Kingdom,evaluation,Wasserstein,Mean,72,6,3,2,7,0.2857142857142857,0.9305555555555556,4,1
+United Kingdom,evaluation,Wasserstein,Volatility,72,6,6,6,6,1.0,1.0,0,0
+United Kingdom,evaluation,Wasserstein,Joint_Moments,72,6,6,6,6,1.0,1.0,0,0
+United Kingdom,evaluation,Mean,Volatility,72,3,6,2,7,0.2857142857142857,0.9305555555555556,1,4
+United Kingdom,evaluation,Mean,Joint_Moments,72,3,6,2,7,0.2857142857142857,0.9305555555555556,1,4
+United Kingdom,evaluation,Volatility,Joint_Moments,72,6,6,6,6,1.0,1.0,0,0
+United States,calibration,Wasserstein,Mean,107,6,6,1,11,0.09090909090909091,0.9065420560747663,5,5
+United States,calibration,Wasserstein,Volatility,107,6,6,5,7,0.7142857142857143,0.9813084112149533,1,1
+United States,calibration,Wasserstein,Joint_Moments,107,6,6,5,7,0.7142857142857143,0.9813084112149533,1,1
+United States,calibration,Mean,Volatility,107,6,6,1,11,0.09090909090909091,0.9065420560747663,5,5
+United States,calibration,Mean,Joint_Moments,107,6,6,1,11,0.09090909090909091,0.9065420560747663,5,5
+United States,calibration,Volatility,Joint_Moments,107,6,6,6,6,1.0,1.0,0,0
+United States,evaluation,Wasserstein,Mean,72,9,7,3,13,0.23076923076923078,0.8611111111111112,6,4
+United States,evaluation,Wasserstein,Volatility,72,9,7,7,9,0.7777777777777778,0.9722222222222222,2,0
+United States,evaluation,Wasserstein,Joint_Moments,72,9,7,7,9,0.7777777777777778,0.9722222222222222,2,0
+United States,evaluation,Mean,Volatility,72,7,7,3,11,0.2727272727272727,0.8888888888888888,4,4
+United States,evaluation,Mean,Joint_Moments,72,7,7,3,11,0.2727272727272727,0.8888888888888888,4,4
+United States,evaluation,Volatility,Joint_Moments,72,7,7,7,7,1.0,1.0,0,0

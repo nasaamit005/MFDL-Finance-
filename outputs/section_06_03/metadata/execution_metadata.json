@@ -1,0 +1,21 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.3",
+    "method": "Penalized Wasserstein segmentation",
+    "optimization": "Exact dynamic programming",
+    "minimum_segment_windows": 12,
+    "penalty_multiplier": 1.0,
+    "penalty_formula": "calibration_dispersion * log(n_cal)",
+    "penalty_calibration": "Section 6.2 calibration period",
+    "quantile_grid_size": 256,
+    "n_markets": 8,
+    "n_breakpoints": 59,
+    "segmentation_type": "Retrospective offline",
+    "statistical_significance": "Not established",
+    "input_sha256": {
+        "outputs/section_06_01/tables/rolling_distribution_statistics.csv": "9e5cfe7cf5be0d7345ac776ebc8adafc1f76578889d245b83eda1d14a3071f3a",
+        "outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+        "outputs/section_06_02/tables/threshold_calibration.csv": "da8d2d3ec0e1f6f1f10966273cbd2f10e075e319635016b84dc8ac828af95f98"
+    },
+    "runtime_seconds": 18.11
+}

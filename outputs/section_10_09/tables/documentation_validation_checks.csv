@@ -1,0 +1,18 @@
+check,status,detail
+Project root exists,PASS,/content/drive/MyDrive/MFDL-Finance
+Section output directories exist,PASS,"tables, figures and models directories"
+Documentation directory exists,PASS,/content/drive/MyDrive/MFDL-Finance/docs/section_10_09
+Project README generated,PASS,/content/drive/MyDrive/MFDL-Finance/docs/section_10_09/PROJECT_README.md
+Repository structure document generated,PASS,REPOSITORY_STRUCTURE.md
+Data and notebook documentation generated,PASS,DATA_AND_NOTEBOOK_CATALOGUE.md
+Source and output documentation generated,PASS,SOURCE_AND_OUTPUT_CATALOGUE.md
+Environment manifest generated,PASS,computational_environment.json
+Repository inventory generated,PASS,repository_file_inventory.csv
+Dataset catalogue generated,PASS,dataset_catalogue.csv
+Notebook catalogue generated,PASS,notebook_catalogue.csv
+Source and output catalogues generated,PASS,Source and generated output CSV catalogues
+Documentation readable: PROJECT_README.md,PASS,docs/section_10_09/PROJECT_README.md
+Documentation readable: REPOSITORY_STRUCTURE.md,PASS,docs/section_10_09/REPOSITORY_STRUCTURE.md
+Documentation readable: DATA_AND_NOTEBOOK_CATALOGUE.md,PASS,docs/section_10_09/DATA_AND_NOTEBOOK_CATALOGUE.md
+Documentation readable: SOURCE_AND_OUTPUT_CATALOGUE.md,PASS,docs/section_10_09/SOURCE_AND_OUTPUT_CATALOGUE.md
+Documentation readable: computational_environment.json,PASS,docs/section_10_09/computational_environment.json

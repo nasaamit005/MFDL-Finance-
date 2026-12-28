@@ -1,0 +1,32 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "section": "3.7",
+    "section_title": "Financial Data Cleaning and Missing-Value Treatment",
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_processed_returns.csv",
+    "output_file": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_cleaned_returns.csv",
+    "input_observations": 31832,
+    "cleaned_observations": 31832,
+    "markets": 8,
+    "cleaning_policy": {
+        "interpolation": false,
+        "forward_filling": false,
+        "automatic_extreme_return_removal": false,
+        "missing_or_nonfinite_return_removal": true,
+        "extreme_return_threshold": 0.1,
+        "iqr_multiplier": 1.5
+    },
+    "extreme_observations_flagged": 1581,
+    "extreme_observations_automatically_removed": 0,
+    "individual_cleaned_files": [
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/AXJO_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/BVSP_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/000001_SS_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/GDAXI_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/NSEI_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/N225_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/FTSE_cleaned_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/cleaned_returns/GSPC_cleaned_returns.csv"
+    ],
+    "status": "COMPLETED"
+}

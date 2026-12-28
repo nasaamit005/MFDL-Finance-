@@ -1,0 +1,17 @@
+Variable,Total_Union_Dates,Missing_Observations,Missing_Percentage
+Australia_Simple_Return,4166,131,3.1445031204992797
+Brazil_Simple_Return,4166,203,4.872779644743159
+China_Simple_Return,4166,286,6.86509841574652
+Germany_Simple_Return,4166,109,2.616418626980317
+India_Simple_Return,4166,239,5.736917906865099
+Japan_Simple_Return,4166,255,6.120979356697071
+United Kingdom_Simple_Return,4166,129,3.0964954392702833
+United States_Simple_Return,4166,144,3.456553048487758
+Australia_Log_Return,4166,131,3.1445031204992797
+Brazil_Log_Return,4166,203,4.872779644743159
+China_Log_Return,4166,286,6.86509841574652
+Germany_Log_Return,4166,109,2.616418626980317
+India_Log_Return,4166,239,5.736917906865099
+Japan_Log_Return,4166,255,6.120979356697071
+United Kingdom_Log_Return,4166,129,3.0964954392702833
+United States_Log_Return,4166,144,3.456553048487758

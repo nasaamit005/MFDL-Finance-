@@ -1,0 +1,8 @@
+{
+    "source_file": "outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv",
+    "source_observations": 250,
+    "valid_binary_observations": 250,
+    "events": 8,
+    "non_events": 242,
+    "event_rate": 0.032
+}

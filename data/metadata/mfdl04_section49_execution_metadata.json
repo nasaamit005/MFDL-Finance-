@@ -1,0 +1,46 @@
+{
+  "section": "MFDL_04_4.9",
+  "created_utc": "2026-12-20T18:33:15.408431+00:00",
+  "input": "data/processed/mfdl03_all_markets_cleaned_returns.csv",
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "observations": {
+    "Australia": 4035,
+    "Brazil": 3963,
+    "China": 3880,
+    "Germany": 4057,
+    "India": 3927,
+    "Japan": 3911,
+    "United Kingdom": 4037,
+    "United States": 4022
+  },
+  "distance_metric": "Empirical one-dimensional Wasserstein-1",
+  "readiness_checks": {
+    "eight_markets_available": true,
+    "finite_returns": true,
+    "positive_sample_sizes": true,
+    "symmetric_wasserstein_matrix": true,
+    "zero_distance_diagonal": true,
+    "nonnegative_distances": true,
+    "finite_distances": true
+  },
+  "outputs": [
+    "outputs/tables/mfdl04_section49_distributional_readiness_statistics.csv",
+    "outputs/tables/mfdl04_section49_wasserstein_distance_matrix.csv",
+    "outputs/tables/mfdl04_section49_distributional_similarity_ranking.csv",
+    "outputs/tables/mfdl04_section49_clustering_readiness.csv",
+    "outputs/figures/mfdl04_section49_wasserstein_distance.png",
+    "outputs/figures/mfdl04_section49_market_volatility.png",
+    "outputs/figures/interactive/mfdl04_section49_wasserstein_distance.html",
+    "outputs/figures/interactive/mfdl04_section49_market_volatility.html"
+  ],
+  "inventory": "outputs/tables/mfdl04_section49_output_inventory.csv"
+}

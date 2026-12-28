@@ -1,0 +1,6 @@
+model,selection_count,selection_frequency
+Gaussian,111,0.30494505494505497
+Gumbel,182,0.5
+StudentT,20,0.054945054945054944
+Survival_Clayton,46,0.12637362637362637
+Survival_Gumbel,5,0.013736263736263736

@@ -1,0 +1,32 @@
+{
+    "section": "7.9",
+    "section_name": "Robustness and Sensitivity Analysis of Distributional Regime Detection",
+    "primary_alpha": 0.05,
+    "alpha_grid": [
+        0.01,
+        0.025,
+        0.05,
+        0.075,
+        0.1
+    ],
+    "primary_block_length": 12,
+    "block_lengths": [
+        6,
+        12,
+        24
+    ],
+    "bootstrap_replications": 999,
+    "bootstrap_method": "Overlapping moving block bootstrap",
+    "confidence_level": 0.95,
+    "random_seed": 790,
+    "methods": [
+        "Wasserstein",
+        "Mean",
+        "Volatility",
+        "Joint_Moments"
+    ],
+    "calibration": "Historical calibration sample only",
+    "evaluation": "Fixed chronological evaluation sample",
+    "uncertainty_scope": "Calibration threshold uncertainty propagated to the fixed evaluation sample",
+    "ground_truth_available": false
+}

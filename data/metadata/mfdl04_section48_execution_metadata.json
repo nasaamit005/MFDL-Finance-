@@ -1,0 +1,38 @@
+{
+  "section": "MFDL_04_4.8",
+  "created_utc": "2026-12-20T18:27:10.878630+00:00",
+  "input_file": "data/processed/mfdl03_all_markets_cleaned_returns.csv",
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "common_date_observations": 3163,
+  "tail_quantile": 0.05,
+  "method": "Pearson, Spearman and empirical conditional lower-tail co-exceedance",
+  "interpolation_or_forward_filling": false,
+  "outputs": [
+    "outputs/tables/mfdl04_section48_pearson_correlation.csv",
+    "outputs/tables/mfdl04_section48_spearman_correlation.csv",
+    "outputs/tables/mfdl04_section48_lower_tail_coexceedance.csv",
+    "outputs/tables/mfdl04_section48_common_date_observation_counts.csv",
+    "outputs/figures/mfdl04_section48_pearson.png",
+    "outputs/figures/mfdl04_section48_spearman.png",
+    "outputs/figures/mfdl04_section48_coexceed.png",
+    "outputs/figures/interactive/mfdl04_section48_pearson.html",
+    "outputs/figures/interactive/mfdl04_section48_spearman.html",
+    "outputs/figures/interactive/mfdl04_section48_coexceed.html",
+    "outputs/tables/mfdl04_section48_output_inventory.csv"
+  ],
+  "validation": {
+    "finite_returns": true,
+    "unique_dates": true,
+    "all_matrices_finite": true,
+    "coexceedance_bounds": true
+  }
+}

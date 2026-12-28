@@ -1,0 +1,33 @@
+{
+    "project": "MFDL-Finance",
+    "section": "9.3",
+    "created_utc": "2026-12-22T13:44:22.744105+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "scipy_version": "1.16.3",
+    "random_seed": 42,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "parametric_forecast_observations": 565248,
+    "parameter_estimation_records": 3438,
+    "common_sample_observations": 847872,
+    "rolling_window": 504,
+    "recalibration_interval": 21,
+    "student_t_boundary_solutions": 199,
+    "verification_checks": 176,
+    "all_checks_passed": true,
+    "input_checksums": {
+        "outputs/section_09_01/tables/integrated_financial_risk_panel.csv": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86",
+        "outputs/section_09_02/tables/historical_var_forecasts.csv": "0c95f6f0c6d9d3d9ed9233ba2a4fddff97a2270dff932784a7abfa46b93e1aac"
+    }
+}

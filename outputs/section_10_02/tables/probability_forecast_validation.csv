@@ -1,0 +1,5 @@
+model,source_column,observations,positive_events,negative_events,brier_score,log_loss,roc_auc,probability_integrity,status
+historical_benchmark,Historical Benchmark,250,8,242,0.03256764492289291,0.1564646809048672,0.5,PASS,PASS
+logistic_regression,Logistic Regression,250,8,242,0.08325670425632015,0.3042157349973802,0.6606404958677685,PASS,PASS
+random_forest,Random Forest,250,8,242,0.05979456955533813,0.2478399233485671,0.7458677685950413,PASS,PASS
+gradient_boosting,Gradient Boosting,250,8,242,0.07478613771842704,0.2803627983737589,0.7954545454545454,PASS,PASS

@@ -1,0 +1,29 @@
+{
+    "section": "7.10",
+    "section_name": "Integrated Distributional Regime Detection Pipeline",
+    "number_of_regimes": 3,
+    "primary_alpha": 0.05,
+    "primary_bootstrap_block": 12,
+    "benchmark_methods": [
+        "Wasserstein",
+        "Mean",
+        "Volatility",
+        "Joint_Moments"
+    ],
+    "integration_keys": [
+        "market",
+        "window_end"
+    ],
+    "sample_partitions": [
+        "calibration",
+        "evaluation"
+    ],
+    "transition_convention": "Consecutive observations within the same market and sample",
+    "duration_unit": "Rolling-window observations",
+    "duration_censoring": "Boundary runs retained as observed durations",
+    "sequential_missingness": "Missing monitoring observations remain missing",
+    "offline_segmentation": "Retrospective artifacts inventoried separately",
+    "robustness_summary": "Method-level statistics linked to market-level benchmarks",
+    "ground_truth_available": false,
+    "evaluation_recalibration": false
+}

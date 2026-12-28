@@ -1,0 +1,25 @@
+model,conditioning_market,conditioning_scenarios,P_at_least_two_given_market_distress
+Static_Gaussian,Germany,2547,0.6862976050255202
+Static_Gaussian,United Kingdom,2519,0.6558157999206035
+Static_Gaussian,Australia,2551,0.5707565660525284
+Static_Gaussian,United States,2530,0.5260869565217391
+Static_Gaussian,Brazil,2584,0.4392414860681115
+Static_Gaussian,India,2600,0.4869230769230769
+Static_Gaussian,Japan,2630,0.5490494296577947
+Static_Gaussian,China,2538,0.3617021276595745
+Static_StudentT,Germany,2498,0.7465972778222578
+Static_StudentT,United Kingdom,2505,0.7029940119760479
+Static_StudentT,Australia,2582,0.6254841208365608
+Static_StudentT,United States,2552,0.6081504702194357
+Static_StudentT,Brazil,2606,0.5049884881043745
+Static_StudentT,India,2588,0.5602782071097373
+Static_StudentT,Japan,2550,0.6286274509803922
+Static_StudentT,China,2532,0.43759873617693523
+Dynamic_Gaussian,Germany,2553,0.654524089306698
+Dynamic_Gaussian,United Kingdom,2598,0.605080831408776
+Dynamic_Gaussian,Australia,2416,0.5678807947019867
+Dynamic_Gaussian,United States,2566,0.5323460639127046
+Dynamic_Gaussian,Brazil,2615,0.4378585086042065
+Dynamic_Gaussian,India,2492,0.4386035313001605
+Dynamic_Gaussian,Japan,2435,0.5963039014373717
+Dynamic_Gaussian,China,2546,0.4112333071484682

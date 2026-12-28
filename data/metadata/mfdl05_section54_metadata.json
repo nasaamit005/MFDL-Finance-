@@ -1,0 +1,31 @@
+{
+  "section": "5.4",
+  "algorithm": "Wasserstein-2 K-means++",
+  "timestamp_utc": "2026-12-21T09:21:27.754218+00:00",
+  "seed": 42,
+  "initialisations": 30,
+  "candidate_k": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "selected_k": 2,
+  "selection_criterion": "Maximum mean silhouette",
+  "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "total_dispersion": 3.0083288655341024e-05,
+  "best_objective": 1.085999375054043e-05,
+  "mean_silhouette": 0.45036850439437226,
+  "validation": "passed"
+}

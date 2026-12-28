@@ -1,0 +1,10 @@
+verification,passed
+required_artifacts_available,True
+market_count_valid,True
+unique_market_dates,True
+finite_daily_returns,True
+chronological_sample_separation,True
+causal_feature_alignment,True
+nonnegative_variance_targets,True
+forecast_targets_available,True
+integrated_panel_saved,True

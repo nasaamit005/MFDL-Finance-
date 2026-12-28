@@ -1,0 +1,13 @@
+check,passed
+Correct forecast count,True
+Correct systemic forecast count,True
+Finite VaR,True
+Finite ES,True
+ES >= VaR,True
+Valid systemic probabilities,True
+Valid dynamic parameters,True
+Valid Student-t degrees of freedom,True
+Valid tail dependence,True
+Portfolio weights sum to one,True
+Chronological forecast dates,True
+No duplicate forecasts,True

@@ -1,0 +1,34 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "section": "3.8",
+    "section_title": "Cross-Market Calendar Alignment and Panel Construction",
+    "number_of_markets": 8,
+    "union_calendar_observations": 4166,
+    "common_calendar_observations": 3163,
+    "native_calendar_observations": {
+        "Australia": 4035,
+        "Brazil": 3963,
+        "China": 3880,
+        "Germany": 4057,
+        "India": 3927,
+        "Japan": 3911,
+        "United Kingdom": 4037,
+        "United States": 4022
+    },
+    "alignment_policy": {
+        "native_market_calendars_preserved": true,
+        "union_calendar_missing_values_preserved": true,
+        "common_date_intersection_created": true,
+        "forward_filling": false,
+        "interpolation": false,
+        "artificial_zero_returns": false
+    },
+    "outputs": {
+        "union_panel": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_cross_market_union_calendar_panel.csv",
+        "common_date_panel": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_cross_market_common_date_panel.csv",
+        "calendar_coverage_report": "/content/drive/MyDrive/MFDL-Finance/outputs/tables/mfdl03_cross_market_calendar_coverage.csv",
+        "union_missingness_report": "/content/drive/MyDrive/MFDL-Finance/outputs/tables/mfdl03_union_panel_missingness.csv"
+    },
+    "status": "COMPLETED"
+}

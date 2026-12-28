@@ -1,0 +1,17 @@
+Country,Variable,Total_Observations,Missing_Observations,Missing_Percentage
+Australia,Simple_Return,4035,0,0.0
+Australia,Log_Return,4035,0,0.0
+Brazil,Simple_Return,3963,0,0.0
+Brazil,Log_Return,3963,0,0.0
+China,Simple_Return,3880,0,0.0
+China,Log_Return,3880,0,0.0
+Germany,Simple_Return,4057,0,0.0
+Germany,Log_Return,4057,0,0.0
+India,Simple_Return,3927,0,0.0
+India,Log_Return,3927,0,0.0
+Japan,Simple_Return,3911,0,0.0
+Japan,Log_Return,3911,0,0.0
+United Kingdom,Simple_Return,4037,0,0.0
+United Kingdom,Log_Return,4037,0,0.0
+United States,Simple_Return,4022,0,0.0
+United States,Log_Return,4022,0,0.0

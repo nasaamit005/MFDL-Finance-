@@ -1,0 +1,11 @@
+Package,Available,Version
+numpy,True,2.4.6
+pandas,True,2.2.3
+yfinance,True,0.2.66
+requests,True,2.34.2
+scipy,True,1.16.3
+scikit-learn,True,1.6.1
+statsmodels,True,0.15.0
+arch,False,Not installed
+matplotlib,True,3.10.0
+plotly,True,5.24.1

@@ -1,0 +1,13 @@
+candidate,reference,n_subperiods,subperiods_better,worst_difference,best_difference
+Multiscale_W2__Expanding,ReturnShock_W2__Expanding,4,1,0.0289171546562036,-0.010143632809505795
+Multiscale_W2__Expanding,ReturnShock__Expanding,4,2,0.00915662914245321,-0.03710902293377395
+Multiscale_W2__Fixed,ReturnShock_W2__Fixed,4,2,0.01889189214411187,-0.027420770601311296
+Multiscale_W2__Fixed,ReturnShock__Fixed,4,3,0.002322879825586136,-0.18956954362524742
+Multiscale_W2__Rolling,ReturnShock_W2__Rolling,4,0,0.3283121026191793,0.005052023116637495
+Multiscale_W2__Rolling,ReturnShock__Rolling,4,0,0.5483486329081702,0.0024340359743597797
+Regime_Multiscale_W2__Expanding,Multiscale_W2__Expanding,4,2,0.0972697226990482,-0.011105735469548699
+Regime_Multiscale_W2__Fixed,Multiscale_W2__Fixed,4,2,0.11408031362145263,-0.022510790422250918
+Regime_Multiscale_W2__Rolling,Multiscale_W2__Rolling,4,0,0.5079014305250689,0.015496168702519141
+ReturnShock_W2__Expanding,ReturnShock__Expanding,4,4,-0.007028233500508369,-0.047600753294006704
+ReturnShock_W2__Fixed,ReturnShock__Fixed,4,4,-0.01297246299101516,-0.16214877302393613
+ReturnShock_W2__Rolling,ReturnShock__Rolling,4,2,0.22003653028899084,-0.005322698077423641

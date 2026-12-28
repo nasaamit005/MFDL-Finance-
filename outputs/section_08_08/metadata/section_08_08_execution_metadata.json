@@ -1,0 +1,55 @@
+{
+    "section": "8.8",
+    "title": "Volatility Forecast Evaluation and Statistical Comparison",
+    "execution_timestamp_utc": "2026-12-21T17:33:41.225233+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "scipy_version": "1.16.3",
+    "random_seed": 42,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "models": [
+        "Multiscale_W2",
+        "Regime_Multiscale_W2",
+        "ReturnShock",
+        "ReturnShock_W2"
+    ],
+    "strategies": [
+        "Fixed",
+        "Rolling",
+        "Expanding"
+    ],
+    "primary_loss": "QLIKE",
+    "secondary_losses": [
+        "MSE",
+        "MAE"
+    ],
+    "benchmark": "ReturnShock__Fixed",
+    "hac_lags": 21,
+    "bootstrap_replications": 999,
+    "primary_block_length": 21,
+    "block_lengths": [
+        10,
+        21,
+        42
+    ],
+    "significance_level": 0.05,
+    "multiple_testing": "Benjamini-Hochberg",
+    "test_distribution": "Asymptotic standard normal",
+    "number_of_forecasts": 142080,
+    "number_of_dm_tests": 408,
+    "number_of_bootstrap_intervals": 408,
+    "input_forecast_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_07/tables/dynamic_volatility_forecasts.csv",
+    "elapsed_seconds": 9.304106179999962,
+    "all_checks_passed": true
+}

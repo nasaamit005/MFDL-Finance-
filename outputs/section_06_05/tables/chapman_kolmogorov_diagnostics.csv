@@ -1,0 +1,81 @@
+market,sample,horizon_steps,weighted_total_variation,n_observed_pairs
+Australia,calibration,1,0.0163972021557,108
+Australia,calibration,2,0.0225408225379,107
+Australia,calibration,3,0.0213695785543,106
+Australia,calibration,6,0.027644868561,103
+Australia,calibration,12,0.165882159083,97
+Australia,evaluation,1,0.0293142546664,71
+Australia,evaluation,2,0.048769293283,70
+Australia,evaluation,3,0.0676319734862,69
+Australia,evaluation,6,0.0929923072938,66
+Australia,evaluation,12,0.162577234007,60
+Brazil,calibration,1,0.0167411896086,105
+Brazil,calibration,2,0.0382907845705,104
+Brazil,calibration,3,0.0494000468574,103
+Brazil,calibration,6,0.0367665700102,100
+Brazil,calibration,12,0.0921298426282,94
+Brazil,evaluation,1,0.0373785325001,70
+Brazil,evaluation,2,0.0632694451743,69
+Brazil,evaluation,3,0.0937749844524,68
+Brazil,evaluation,6,0.155526787933,65
+Brazil,evaluation,12,0.245044295676,59
+China,calibration,1,0.0248654476955,103
+China,calibration,2,0.0363632916437,102
+China,calibration,3,0.0374318611168,101
+China,calibration,6,0.0609178550314,98
+China,calibration,12,0.117659742851,92
+China,evaluation,1,0.025042342851,68
+China,evaluation,2,0.0262609287644,67
+China,evaluation,3,0.0261746636928,66
+China,evaluation,6,0.0720524590857,63
+China,evaluation,12,0.256580671336,57
+Germany,calibration,1,0.0223747546761,108
+Germany,calibration,2,0.0352022232116,107
+Germany,calibration,3,0.0620289349321,106
+Germany,calibration,6,0.125561448901,103
+Germany,calibration,12,0.190838716848,97
+Germany,evaluation,1,0.0332025260429,72
+Germany,evaluation,2,0.0508625729359,71
+Germany,evaluation,3,0.0759935594302,70
+Germany,evaluation,6,0.103366989283,67
+Germany,evaluation,12,0.150342079765,61
+India,calibration,1,0.0171491276923,105
+India,calibration,2,0.0230707598404,104
+India,calibration,3,0.0207340607087,103
+India,calibration,6,0.0376109080677,100
+India,calibration,12,0.141515770992,94
+India,evaluation,1,0.034188034188,69
+India,evaluation,2,0.0679128527573,68
+India,evaluation,3,0.092681909048,67
+India,evaluation,6,0.131694321575,64
+India,evaluation,12,0.19053527953,58
+Japan,calibration,1,0.0238819320215,104
+Japan,calibration,2,0.028669056453,103
+Japan,calibration,3,0.0354037087673,102
+Japan,calibration,6,0.0475786113592,99
+Japan,calibration,12,0.246230630981,93
+Japan,evaluation,1,0.0296901401885,69
+Japan,evaluation,2,0.0351525174766,68
+Japan,evaluation,3,0.0458212908804,67
+Japan,evaluation,6,0.0807392968711,64
+Japan,evaluation,12,0.232597434512,58
+United Kingdom,calibration,1,0.016470143613,108
+United Kingdom,calibration,2,0.0213771406255,107
+United Kingdom,calibration,3,0.0178067946701,106
+United Kingdom,calibration,6,0.0370399606935,103
+United Kingdom,calibration,12,0.0418415594282,97
+United Kingdom,evaluation,1,0.0320868504747,71
+United Kingdom,evaluation,2,0.048240305611,70
+United Kingdom,evaluation,3,0.0771947947535,69
+United Kingdom,evaluation,6,0.123060908471,66
+United Kingdom,evaluation,12,0.149302084652,60
+United States,calibration,1,0.0151990909302,107
+United States,calibration,2,0.0126098257017,106
+United States,calibration,3,0.0159769670195,105
+United States,calibration,6,0.0406831667691,102
+United States,calibration,12,0.0380876500198,96
+United States,evaluation,1,0.0319351200149,71
+United States,evaluation,2,0.0364519107887,70
+United States,evaluation,3,0.0574577894351,69
+United States,evaluation,6,0.0741540355713,66
+United States,evaluation,12,0.282008997772,60

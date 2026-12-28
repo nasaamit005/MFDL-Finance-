@@ -1,0 +1,49 @@
+{
+    "section": "9.18",
+    "title": "Dynamic Copula\u2013GARCH Tail Risk",
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+    ],
+    "window": 750,
+    "oos_days": 250,
+    "refit_every": 20,
+    "monte_carlo_scenarios": 20000,
+    "confidence_levels": [
+        0.95,
+        0.975,
+        0.99
+    ],
+    "models": [
+        "Static_Gaussian",
+        "Static_StudentT",
+        "Dynamic_Gaussian",
+        "Dynamic_StudentT"
+    ],
+    "systemic_k": 4,
+    "dynamic_persistence_limit": 0.995,
+    "student_df_bounds": [
+        2.05,
+        50.0
+    ],
+    "marginal_distribution": "Empirical GARCH residuals",
+    "dependence_recursion": "DCC-style",
+    "stress_threshold": 0.9935457205109814,
+    "seed": 918
+}

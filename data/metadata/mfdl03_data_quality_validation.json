@@ -1,0 +1,11 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "section": "3.5",
+    "validation_timestamp_utc": "2026-12-20T12:32:55.228363+00:00",
+    "markets_tested": 8,
+    "markets_passed": 1,
+    "markets_with_warnings": 7,
+    "markets_failed": 0,
+    "validation_report": "dict_keys(['market_quality_summary.csv', 'column_missing_values.csv', 'ohlc_consistency_report.csv', 'date_integrity_report.csv'])"
+}

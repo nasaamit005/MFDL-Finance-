@@ -1,0 +1,226 @@
+{
+    "model_family": "GARCH",
+    "innovation_distribution": "Gaussian",
+    "mean_specification": "Constant",
+    "candidate_orders": [
+        [
+            1,
+            1
+        ],
+        [
+            1,
+            2
+        ],
+        [
+            2,
+            1
+        ],
+        [
+            2,
+            2
+        ]
+    ],
+    "order_convention": {
+        "p": "ARCH innovation lags",
+        "q": "GARCH variance lags"
+    },
+    "selection_criterion": "Calibration BIC",
+    "return_scale": 100.0,
+    "forecast_horizon": 1,
+    "parameter_refitting": false,
+    "diagnostic_lags": 10,
+    "models": [
+        {
+            "market": "Australia",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2020-01-07",
+            "evaluation_start": "2020-02-06",
+            "mean_original_units": 0.0003149155211557284,
+            "omega_original_units": 1.5798149240935408e-06,
+            "alpha_coefficients": [
+                0.08255133188972934
+            ],
+            "beta_coefficients": [
+                0.8966231058575266
+            ],
+            "alpha_sum": 0.08255133188972934,
+            "beta_sum": 0.8966231058575266,
+            "persistence": 0.9791744377472559,
+            "unconditional_variance": 7.58594128177919e-05,
+            "unconditional_volatility": 0.008709730926830743,
+            "half_life_trading_days": 32.93569058437574,
+            "aic": 6012.919026469462,
+            "bic": 6036.247083191483,
+            "log_likelihood": -3002.459513234731
+        },
+        {
+            "market": "Brazil",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2019-12-10",
+            "evaluation_start": "2020-01-14",
+            "mean_original_units": 0.00035364459368774135,
+            "omega_original_units": 7.84564174620236e-06,
+            "alpha_coefficients": [
+                0.06307340191879356
+            ],
+            "beta_coefficients": [
+                0.897561378294891
+            ],
+            "alpha_sum": 0.06307340191879356,
+            "beta_sum": 0.897561378294891,
+            "persistence": 0.9606347802136845,
+            "unconditional_variance": 0.00019930389792793032,
+            "unconditional_volatility": 0.014117503246960149,
+            "half_life_trading_days": 17.259218216748483,
+            "aic": 8514.394181837673,
+            "bic": 8537.620967327759,
+            "log_likelihood": -4253.197090918837
+        },
+        {
+            "market": "China",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2019-12-17",
+            "evaluation_start": "2020-01-16",
+            "mean_original_units": 6.101068639737443e-05,
+            "omega_original_units": 6.403774538210807e-07,
+            "alpha_coefficients": [
+                0.0507263586870831
+            ],
+            "beta_coefficients": [
+                0.9469985993740498
+            ],
+            "alpha_sum": 0.0507263586870831,
+            "beta_sum": 0.9469985993740498,
+            "persistence": 0.9977249580611329,
+            "unconditional_variance": 0.0002814794061071139,
+            "unconditional_volatility": 0.0167773480057819,
+            "half_life_trading_days": 304.3277576432365,
+            "aic": 7622.585280594304,
+            "bic": 7645.743098858651,
+            "log_likelihood": -3807.292640297152
+        },
+        {
+            "market": "Germany",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2019-12-12",
+            "evaluation_start": "2020-01-17",
+            "mean_original_units": 0.0006663015204447395,
+            "omega_original_units": 3.120432847359841e-06,
+            "alpha_coefficients": [
+                0.08788470103190497
+            ],
+            "beta_coefficients": [
+                0.8898506762125408
+            ],
+            "alpha_sum": 0.08788470103190497,
+            "beta_sum": 0.8898506762125408,
+            "persistence": 0.9777353772444457,
+            "unconditional_variance": 0.00014015206462824053,
+            "unconditional_volatility": 0.01183858372560842,
+            "half_life_trading_days": 30.78434793104816,
+            "aic": 7535.116516397141,
+            "bic": 7558.444573119163,
+            "log_likelihood": -3763.5582581985705
+        },
+        {
+            "market": "India",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2020-01-22",
+            "evaluation_start": "2020-02-20",
+            "mean_original_units": 0.0006218770925996748,
+            "omega_original_units": 1.6054183457055072e-06,
+            "alpha_coefficients": [
+                0.06534741462535797
+            ],
+            "beta_coefficients": [
+                0.9188276406474672
+            ],
+            "alpha_sum": 0.06534741462535797,
+            "beta_sum": 0.9188276406474672,
+            "persistence": 0.9841750552728252,
+            "unconditional_variance": 0.00010144859103037907,
+            "unconditional_volatility": 0.010072169132335848,
+            "half_life_trading_days": 43.453427708543686,
+            "aic": 6597.477661283384,
+            "bic": 6620.704446773469,
+            "log_likelihood": -3294.738830641692
+        },
+        {
+            "market": "Japan",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2019-12-16",
+            "evaluation_start": "2020-01-21",
+            "mean_original_units": 0.0007146188072677681,
+            "omega_original_units": 6.855203498049886e-06,
+            "alpha_coefficients": [
+                0.1308989085998534
+            ],
+            "beta_coefficients": [
+                0.8338377935071518
+            ],
+            "alpha_sum": 0.1308989085998534,
+            "beta_sum": 0.8338377935071518,
+            "persistence": 0.9647367021070052,
+            "unconditional_variance": 0.00019440052143879908,
+            "unconditional_volatility": 0.013942758745628466,
+            "half_life_trading_days": 19.307687330772644,
+            "aic": 7796.638714701145,
+            "bic": 7819.831165216464,
+            "log_likelihood": -3894.3193573505723
+        },
+        {
+            "market": "United Kingdom",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2019-12-24",
+            "evaluation_start": "2020-01-27",
+            "mean_original_units": 0.0003683557921743579,
+            "omega_original_units": 4.271815142203565e-06,
+            "alpha_coefficients": [
+                0.13999917399733092
+            ],
+            "beta_coefficients": [
+                0.811225963610296
+            ],
+            "alpha_sum": 0.13999917399733092,
+            "beta_sum": 0.811225963610296,
+            "persistence": 0.9512251376076268,
+            "unconditional_variance": 8.758231049097827e-05,
+            "unconditional_volatility": 0.00935854211354409,
+            "half_life_trading_days": 13.861694202098995,
+            "aic": 6298.297318654146,
+            "bic": 6321.6253753761675,
+            "log_likelihood": -3145.148659327073
+        },
+        {
+            "market": "United States",
+            "selected_arch_order": 1,
+            "selected_garch_order": 1,
+            "calibration_end": "2019-12-09",
+            "evaluation_start": "2020-01-09",
+            "mean_original_units": 0.0007737398022039735,
+            "omega_original_units": 3.7310241394966035e-06,
+            "alpha_coefficients": [
+                0.1706296727866772
+            ],
+            "beta_coefficients": [
+                0.7900005970584344
+            ],
+            "alpha_sum": 0.1706296727866772,
+            "beta_sum": 0.7900005970584344,
+            "persistence": 0.9606302698451116,
+            "unconditional_variance": 9.47688522328704e-05,
+            "unconditional_volatility": 0.009734929492958354,
+            "half_life_trading_days": 17.257200683252126,
+            "aic": 5999.048149923456,
+            "bic": 6022.342733646796,
+            "log_likelihood": -2995.524074961728
+        }
+    ]
+}

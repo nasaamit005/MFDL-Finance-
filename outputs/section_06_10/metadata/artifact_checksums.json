@@ -1,0 +1,15 @@
+{
+    "figures/ambiguity_radii.png": "d3ef78ca05f790efa8672dcf8a2a76a86694dd1f4f2c3432c7ea60843c6486f7",
+    "figures/cross_market_robust_es.html": "2b639f47ec5712a83b7d90747fd3c9e175a415db8fe819df5470e8c64125505c",
+    "figures/optimal_exposure_sensitivity.png": "3de5555931cf37aabe3333f788888d1c61dea387d7cf12370e8c45856c4d4e64",
+    "figures/robust_es_sensitivity.png": "5148c7f34191c62d600a6998b60a768b4b8fc8919fdacabf45098b8df296e17b",
+    "metadata/section_06_10_execution_metadata.json": "238efae775e18595a3e40d8aac07aca9537670b3392208640baa601c0d40a36f",
+    "models/distributionally_robust_model.json": "7fafcdacf37ec79a77c59abf643a1363419bed871559fdbcaf21f7f1ab468579",
+    "tables/calibration_wasserstein_distances.csv": "cdd675b873203a684b8a6b9a23af01bad88d06f228a2b09ec5e12242a508e3c6",
+    "tables/chronological_robust_evaluation.csv": "b7b7bdc4cdc4a5e860efe881cbb266fe113c4fe8f9e5b5f1f6b425521fb4890a",
+    "tables/computational_verification.csv": "c51ff523351d7ebdc86c5db5313fb79c621ad981d8c0ffac744c3f4579cc7aaf",
+    "tables/cross_market_robust_summary.csv": "998e92cfe276748b75dc42e5e1ab930c1522820e84f8c6bc35e0e9f16af2411c",
+    "tables/regime_ambiguity_radii.csv": "e213c2a9a541fca08ceeb979ce3311b6c4fc06090e6092899e89701c60d5b6ef",
+    "tables/regime_robust_summary.csv": "5a4ffea8f801e182cd0f492f4521827f6053d7e5b3148fbf9f812c91a2dc812c",
+    "tables/robust_regime_optimization.csv": "19a580b2e779c8f4efd293473c2993ee00babc01b9ed94d4a983d333940a23f2"
+}

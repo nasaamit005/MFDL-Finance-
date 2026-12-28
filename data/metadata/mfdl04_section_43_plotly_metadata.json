@@ -1,0 +1,17 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_04",
+    "section": "4.3",
+    "visualisation_library": "Plotly",
+    "execution_timestamp_utc": "2026-12-20T12:56:32.825205+00:00",
+    "number_of_markets": 8,
+    "charts_generated": 6,
+    "interactive_html_files": [
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_431_interactive_return_distributions.html",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_432_interactive_boxplots.html",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_433_interactive_mean_volatility.html",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_434_interactive_quantile_profiles.html",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_435_interactive_skewness_kurtosis.html",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_436_interactive_volatility_ranking.html"
+    ]
+}

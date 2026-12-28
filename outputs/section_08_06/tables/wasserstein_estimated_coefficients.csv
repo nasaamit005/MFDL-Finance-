@@ -1,0 +1,161 @@
+market,model,feature,coefficient,penalty
+Australia,Pooled,intercept,0.0,0.0
+Australia,ReturnShock,intercept,-0.01733223260959285,0.001
+Australia,ReturnShock,log_return_shock,0.16834147705223862,0.001
+Australia,Wasserstein,intercept,-0.017916494100117725,0.001
+Australia,Wasserstein,log_w2_distance,0.1825614887591203,0.001
+Australia,ReturnShock_W2,intercept,-0.03129990965018178,0.001
+Australia,ReturnShock_W2,log_return_shock,0.15064207361830426,0.001
+Australia,ReturnShock_W2,log_w2_distance,0.1620247973851416,0.001
+Australia,Multiscale_W2,intercept,-0.03896964473506781,0.1
+Australia,Multiscale_W2,log_return_shock,0.1267950169040152,0.1
+Australia,Multiscale_W2,log_w2_distance,0.04780418587182816,0.1
+Australia,Multiscale_W2,log_w2_mean_3,0.10707325390939501,0.1
+Australia,Multiscale_W2,log_w2_mean_6,0.05016487063251002,0.1
+Australia,Regime_Multiscale_W2,intercept,-0.04291323495063865,0.1
+Australia,Regime_Multiscale_W2,log_return_shock,0.1284809856955435,0.1
+Australia,Regime_Multiscale_W2,log_w2_distance,0.05325127027139531,0.1
+Australia,Regime_Multiscale_W2,log_w2_mean_3,0.11112695033149621,0.1
+Australia,Regime_Multiscale_W2,log_w2_mean_6,0.021165858086166382,0.1
+Australia,Regime_Multiscale_W2,regime_1,0.07748930532457125,0.1
+Australia,Regime_Multiscale_W2,regime_2,0.0,0.1
+Brazil,Pooled,intercept,0.0,0.0
+Brazil,ReturnShock,intercept,-0.001304421944421959,0.001
+Brazil,ReturnShock,log_return_shock,0.04803361817711083,0.001
+Brazil,Wasserstein,intercept,-0.006941793692383276,1.0
+Brazil,Wasserstein,log_w2_distance,0.05268477837968006,1.0
+Brazil,ReturnShock_W2,intercept,-0.007608779223207523,1.0
+Brazil,ReturnShock_W2,log_return_shock,0.016528835703365805,1.0
+Brazil,ReturnShock_W2,log_w2_distance,0.052422714044154835,1.0
+Brazil,Multiscale_W2,intercept,-0.011795743511353773,1.0
+Brazil,Multiscale_W2,log_return_shock,0.01563179057738616,1.0
+Brazil,Multiscale_W2,log_w2_distance,0.042500901327683034,1.0
+Brazil,Multiscale_W2,log_w2_mean_3,0.04667319841907681,1.0
+Brazil,Multiscale_W2,log_w2_mean_6,-0.005857041749986534,1.0
+Brazil,Regime_Multiscale_W2,intercept,-0.013783300805221596,1.0
+Brazil,Regime_Multiscale_W2,log_return_shock,0.015909720723637364,1.0
+Brazil,Regime_Multiscale_W2,log_w2_distance,0.042612341013719,1.0
+Brazil,Regime_Multiscale_W2,log_w2_mean_3,0.04788475263656092,1.0
+Brazil,Regime_Multiscale_W2,log_w2_mean_6,-0.006197565259000396,1.0
+Brazil,Regime_Multiscale_W2,regime_1,-0.017508521402541402,1.0
+Brazil,Regime_Multiscale_W2,regime_2,0.017508521402541388,1.0
+China,Pooled,intercept,0.0,0.0
+China,ReturnShock,intercept,-0.061796078065051024,1.0
+China,ReturnShock,log_return_shock,0.15731184896188025,1.0
+China,Wasserstein,intercept,-0.0653010881267241,1.0
+China,Wasserstein,log_w2_distance,0.15810670926398265,1.0
+China,ReturnShock_W2,intercept,-0.10733483696227741,1.0
+China,ReturnShock_W2,log_return_shock,0.13818940223627976,1.0
+China,ReturnShock_W2,log_w2_distance,0.1410233126912154,1.0
+China,Multiscale_W2,intercept,-0.12667659683479038,1.0
+China,Multiscale_W2,log_return_shock,0.12782960913061558,1.0
+China,Multiscale_W2,log_w2_distance,0.10169034379190818,1.0
+China,Multiscale_W2,log_w2_mean_3,0.05875742424589339,1.0
+China,Multiscale_W2,log_w2_mean_6,0.09075732912981228,1.0
+China,Regime_Multiscale_W2,intercept,-0.1412672229995789,1.0
+China,Regime_Multiscale_W2,log_return_shock,0.12325331306939695,1.0
+China,Regime_Multiscale_W2,log_w2_distance,0.08906006066994951,1.0
+China,Regime_Multiscale_W2,log_w2_mean_3,0.04482766626427816,1.0
+China,Regime_Multiscale_W2,log_w2_mean_6,0.07123404327757436,1.0
+China,Regime_Multiscale_W2,regime_1,0.01223207195199224,1.0
+China,Regime_Multiscale_W2,regime_2,0.09712783506369303,1.0
+Germany,Pooled,intercept,0.0,0.0
+Germany,ReturnShock,intercept,-0.0389030707426521,0.1
+Germany,ReturnShock,log_return_shock,0.2232262170654575,0.1
+Germany,Wasserstein,intercept,-0.026331031677935497,0.001
+Germany,Wasserstein,log_w2_distance,0.20223130066651035,0.001
+Germany,ReturnShock_W2,intercept,-0.058731583130703036,0.01
+Germany,ReturnShock_W2,log_return_shock,0.23265607740199698,0.01
+Germany,ReturnShock_W2,log_w2_distance,0.17369859350105807,0.01
+Germany,Multiscale_W2,intercept,-0.06021933073067891,0.1
+Germany,Multiscale_W2,log_return_shock,0.20070107889376548,0.1
+Germany,Multiscale_W2,log_w2_distance,0.09237893784641152,0.1
+Germany,Multiscale_W2,log_w2_mean_3,0.06219393923837494,0.1
+Germany,Multiscale_W2,log_w2_mean_6,0.04378763455307265,0.1
+Germany,Regime_Multiscale_W2,intercept,-0.08603847711805812,0.001
+Germany,Regime_Multiscale_W2,log_return_shock,0.19493260945606172,0.001
+Germany,Regime_Multiscale_W2,log_w2_distance,0.05953489888013703,0.001
+Germany,Regime_Multiscale_W2,log_w2_mean_3,0.1471158670444963,0.001
+Germany,Regime_Multiscale_W2,log_w2_mean_6,-0.1242988382121037,0.001
+Germany,Regime_Multiscale_W2,regime_1,0.19654786422429033,0.001
+Germany,Regime_Multiscale_W2,regime_2,0.25652407473247624,0.001
+India,Pooled,intercept,0.0,0.0
+India,ReturnShock,intercept,-0.005874006989269909,0.001
+India,ReturnShock,log_return_shock,0.1059001208776449,0.001
+India,Wasserstein,intercept,-0.0011883019204644274,0.001
+India,Wasserstein,log_w2_distance,0.049593001670046405,0.001
+India,ReturnShock_W2,intercept,-0.007073868401240915,0.001
+India,ReturnShock_W2,log_return_shock,0.10643100313836308,0.001
+India,ReturnShock_W2,log_w2_distance,0.049839580423203,0.001
+India,Multiscale_W2,intercept,-0.008769932641784833,0.001
+India,Multiscale_W2,log_return_shock,0.10778308178635854,0.001
+India,Multiscale_W2,log_w2_distance,0.06329693065451995,0.001
+India,Multiscale_W2,log_w2_mean_3,-0.0804684148045013,0.001
+India,Multiscale_W2,log_w2_mean_6,0.07638667268958545,0.001
+India,Regime_Multiscale_W2,intercept,-0.017220850112464988,0.001
+India,Regime_Multiscale_W2,log_return_shock,0.09730833246780231,0.001
+India,Regime_Multiscale_W2,log_w2_distance,0.038294357723799945,0.001
+India,Regime_Multiscale_W2,log_w2_mean_3,-0.08057093623991583,0.001
+India,Regime_Multiscale_W2,log_w2_mean_6,0.05685495194694228,0.001
+India,Regime_Multiscale_W2,regime_1,0.13430897457000668,0.001
+India,Regime_Multiscale_W2,regime_2,0.0,0.001
+Japan,Pooled,intercept,0.0,0.0
+Japan,ReturnShock,intercept,-0.02376912810092735,0.001
+Japan,ReturnShock,log_return_shock,0.19351314710477907,0.001
+Japan,Wasserstein,intercept,-0.006846526041820897,0.001
+Japan,Wasserstein,log_w2_distance,0.1235430975146889,0.001
+Japan,ReturnShock_W2,intercept,-0.028915483928296522,0.001
+Japan,ReturnShock_W2,log_return_shock,0.18882925108761436,0.001
+Japan,ReturnShock_W2,log_w2_distance,0.10624131013453192,0.001
+Japan,Multiscale_W2,intercept,-0.028618441184374198,0.1
+Japan,Multiscale_W2,log_return_shock,0.16569062093997858,0.1
+Japan,Multiscale_W2,log_w2_distance,0.09414702791472182,0.1
+Japan,Multiscale_W2,log_w2_mean_3,-0.0010267113506783586,0.1
+Japan,Multiscale_W2,log_w2_mean_6,-0.014962103983192672,0.1
+Japan,Regime_Multiscale_W2,intercept,-0.04196449546500646,0.1
+Japan,Regime_Multiscale_W2,log_return_shock,0.1598356519876893,0.1
+Japan,Regime_Multiscale_W2,log_w2_distance,0.08799161851905946,0.1
+Japan,Regime_Multiscale_W2,log_w2_mean_3,-0.0027411472795552103,0.1
+Japan,Regime_Multiscale_W2,log_w2_mean_6,-0.018295610239828355,0.1
+Japan,Regime_Multiscale_W2,regime_1,0.12430569707792456,0.1
+Japan,Regime_Multiscale_W2,regime_2,0.15819088056323624,0.1
+United Kingdom,Pooled,intercept,0.0,0.0
+United Kingdom,ReturnShock,intercept,-0.06975940055529901,0.1
+United Kingdom,ReturnShock,log_return_shock,0.3030743810849072,0.1
+United Kingdom,Wasserstein,intercept,-0.017922126074426392,0.001
+United Kingdom,Wasserstein,log_w2_distance,0.174894636833281,0.001
+United Kingdom,ReturnShock_W2,intercept,-0.08232759029921853,0.1
+United Kingdom,ReturnShock_W2,log_return_shock,0.2936885388972879,0.1
+United Kingdom,ReturnShock_W2,log_w2_distance,0.12995709786878049,0.1
+United Kingdom,Multiscale_W2,intercept,-0.08540144242882879,0.1
+United Kingdom,Multiscale_W2,log_return_shock,0.2897856515786241,0.1
+United Kingdom,Multiscale_W2,log_w2_distance,0.09064552729379631,0.1
+United Kingdom,Multiscale_W2,log_w2_mean_3,0.0033165595206841435,0.1
+United Kingdom,Multiscale_W2,log_w2_mean_6,0.08078437239434726,0.1
+United Kingdom,Regime_Multiscale_W2,intercept,-0.10512065714115962,0.1
+United Kingdom,Regime_Multiscale_W2,log_return_shock,0.2750991894214201,0.1
+United Kingdom,Regime_Multiscale_W2,log_w2_distance,0.07458505171515412,0.1
+United Kingdom,Regime_Multiscale_W2,log_w2_mean_3,0.0330726907610103,0.1
+United Kingdom,Regime_Multiscale_W2,log_w2_mean_6,0.013941194692461021,0.1
+United Kingdom,Regime_Multiscale_W2,regime_1,0.1799743701502882,0.1
+United Kingdom,Regime_Multiscale_W2,regime_2,0.0,0.1
+United States,Pooled,intercept,0.0,0.0
+United States,ReturnShock,intercept,-0.03655018631573411,0.001
+United States,ReturnShock,log_return_shock,0.23379552902463485,0.001
+United States,Wasserstein,intercept,-0.04149278867407586,1.0
+United States,Wasserstein,log_w2_distance,0.12469432533988364,1.0
+United States,ReturnShock_W2,intercept,-0.09559662675963511,0.1
+United States,ReturnShock_W2,log_return_shock,0.19481453212611086,0.1
+United States,ReturnShock_W2,log_w2_distance,0.2676877354605894,0.1
+United States,Multiscale_W2,intercept,-0.10173258655469271,0.001
+United States,Multiscale_W2,log_return_shock,0.2216334488901767,0.001
+United States,Multiscale_W2,log_w2_distance,0.2434660852288077,0.001
+United States,Multiscale_W2,log_w2_mean_3,0.17996234647956288,0.001
+United States,Multiscale_W2,log_w2_mean_6,-0.13728764102983226,0.001
+United States,Regime_Multiscale_W2,intercept,-0.10180014796533937,0.001
+United States,Regime_Multiscale_W2,log_return_shock,0.22167065560048782,0.001
+United States,Regime_Multiscale_W2,log_w2_distance,0.24189560880864772,0.001
+United States,Regime_Multiscale_W2,log_w2_mean_3,0.18349779903263316,0.001
+United States,Regime_Multiscale_W2,log_w2_mean_6,-0.14284709028382916,0.001
+United States,Regime_Multiscale_W2,regime_1,0.01221949567038396,0.001
+United States,Regime_Multiscale_W2,regime_2,0.0,0.001

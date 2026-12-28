@@ -1,0 +1,61 @@
+{
+    "section": "9.19",
+    "title": "Advanced Asymmetric Copula Modelling and Financial Contagion",
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "market_pairs": 28,
+    "window": 750,
+    "oos_days": 250,
+    "refit_every": 20,
+    "tail_levels": [
+        0.95,
+        0.975,
+        0.99
+    ],
+    "copula_models": [
+        "Gaussian",
+        "StudentT",
+        "Clayton",
+        "Gumbel",
+        "Survival_Clayton",
+        "Survival_Gumbel"
+    ],
+    "asymmetric_models": [
+        "Clayton",
+        "Gumbel",
+        "Survival_Clayton",
+        "Survival_Gumbel"
+    ],
+    "weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+    ],
+    "stress_threshold": 0.009935457205109813,
+    "marginal_model": "GARCH(1,1)",
+    "marginal_distribution": "Empirical standardised residuals",
+    "estimation": "Maximum pseudo-likelihood",
+    "model_selection": [
+        "AIC",
+        "BIC"
+    ],
+    "forecast_scores": [
+        "Brier",
+        "Negative logarithmic score"
+    ],
+    "multiple_testing": "Holm",
+    "seed": 919
+}

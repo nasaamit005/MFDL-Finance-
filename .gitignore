@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+
+# MFDL-Finance generated files excluded from ordinary Git upload
+outputs/section_09_03/tables/parametric_var_forecasts.csv
+outputs/section_09_04/tables/integrated_var_es_forecasts.csv
+outputs/section_09_04/tables/parametric_es_forecasts.csv
+outputs/section_09_05/tables/conditional_var_es_forecasts.csv
+
+# Python environments and temporary files
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.key

@@ -1,0 +1,433 @@
+market,sample,matrix_type,from_regime,to_regime,value
+Australia,calibration,transition_count,0,0,82
+Australia,calibration,transition_count,0,1,2
+Australia,calibration,transition_count,0,2,0
+Australia,calibration,transition_count,1,0,2
+Australia,calibration,transition_count,1,1,22
+Australia,calibration,transition_count,1,2,0
+Australia,calibration,transition_count,2,0,0
+Australia,calibration,transition_count,2,1,0
+Australia,calibration,transition_count,2,2,0
+Australia,calibration,empirical_probability,0,0,0.97619047619
+Australia,calibration,empirical_probability,0,1,0.0238095238095
+Australia,calibration,empirical_probability,0,2,0
+Australia,calibration,empirical_probability,1,0,0.0833333333333
+Australia,calibration,empirical_probability,1,1,0.916666666667
+Australia,calibration,empirical_probability,1,2,0
+Australia,calibration,empirical_probability,2,0,
+Australia,calibration,empirical_probability,2,1,
+Australia,calibration,empirical_probability,2,2,
+Australia,calibration,regularized_probability,0,0,0.964912280702
+Australia,calibration,regularized_probability,0,1,0.0292397660819
+Australia,calibration,regularized_probability,0,2,0.00584795321637
+Australia,calibration,regularized_probability,1,0,0.0980392156863
+Australia,calibration,regularized_probability,1,1,0.882352941176
+Australia,calibration,regularized_probability,1,2,0.0196078431373
+Australia,calibration,regularized_probability,2,0,0.333333333333
+Australia,calibration,regularized_probability,2,1,0.333333333333
+Australia,calibration,regularized_probability,2,2,0.333333333333
+Australia,evaluation,transition_count,0,0,52
+Australia,evaluation,transition_count,0,1,1
+Australia,evaluation,transition_count,0,2,1
+Australia,evaluation,transition_count,1,0,2
+Australia,evaluation,transition_count,1,1,3
+Australia,evaluation,transition_count,1,2,0
+Australia,evaluation,transition_count,2,0,0
+Australia,evaluation,transition_count,2,1,1
+Australia,evaluation,transition_count,2,2,11
+Australia,evaluation,empirical_probability,0,0,0.962962962963
+Australia,evaluation,empirical_probability,0,1,0.0185185185185
+Australia,evaluation,empirical_probability,0,2,0.0185185185185
+Australia,evaluation,empirical_probability,1,0,0.4
+Australia,evaluation,empirical_probability,1,1,0.6
+Australia,evaluation,empirical_probability,1,2,0
+Australia,evaluation,empirical_probability,2,0,0
+Australia,evaluation,empirical_probability,2,1,0.0833333333333
+Australia,evaluation,empirical_probability,2,2,0.916666666667
+Australia,evaluation,regularized_probability,0,0,0.945945945946
+Australia,evaluation,regularized_probability,0,1,0.027027027027
+Australia,evaluation,regularized_probability,0,2,0.027027027027
+Australia,evaluation,regularized_probability,1,0,0.384615384615
+Australia,evaluation,regularized_probability,1,1,0.538461538462
+Australia,evaluation,regularized_probability,1,2,0.0769230769231
+Australia,evaluation,regularized_probability,2,0,0.037037037037
+Australia,evaluation,regularized_probability,2,1,0.111111111111
+Australia,evaluation,regularized_probability,2,2,0.851851851852
+Brazil,calibration,transition_count,0,0,0
+Brazil,calibration,transition_count,0,1,0
+Brazil,calibration,transition_count,0,2,0
+Brazil,calibration,transition_count,1,0,0
+Brazil,calibration,transition_count,1,1,65
+Brazil,calibration,transition_count,1,2,3
+Brazil,calibration,transition_count,2,0,0
+Brazil,calibration,transition_count,2,1,3
+Brazil,calibration,transition_count,2,2,34
+Brazil,calibration,empirical_probability,0,0,
+Brazil,calibration,empirical_probability,0,1,
+Brazil,calibration,empirical_probability,0,2,
+Brazil,calibration,empirical_probability,1,0,0
+Brazil,calibration,empirical_probability,1,1,0.955882352941
+Brazil,calibration,empirical_probability,1,2,0.0441176470588
+Brazil,calibration,empirical_probability,2,0,0
+Brazil,calibration,empirical_probability,2,1,0.0810810810811
+Brazil,calibration,empirical_probability,2,2,0.918918918919
+Brazil,calibration,regularized_probability,0,0,0.333333333333
+Brazil,calibration,regularized_probability,0,1,0.333333333333
+Brazil,calibration,regularized_probability,0,2,0.333333333333
+Brazil,calibration,regularized_probability,1,0,0.00719424460432
+Brazil,calibration,regularized_probability,1,1,0.942446043165
+Brazil,calibration,regularized_probability,1,2,0.0503597122302
+Brazil,calibration,regularized_probability,2,0,0.012987012987
+Brazil,calibration,regularized_probability,2,1,0.0909090909091
+Brazil,calibration,regularized_probability,2,2,0.896103896104
+Brazil,evaluation,transition_count,0,0,21
+Brazil,evaluation,transition_count,0,1,0
+Brazil,evaluation,transition_count,0,2,0
+Brazil,evaluation,transition_count,1,0,1
+Brazil,evaluation,transition_count,1,1,33
+Brazil,evaluation,transition_count,1,2,1
+Brazil,evaluation,transition_count,2,0,0
+Brazil,evaluation,transition_count,2,1,1
+Brazil,evaluation,transition_count,2,2,13
+Brazil,evaluation,empirical_probability,0,0,1
+Brazil,evaluation,empirical_probability,0,1,0
+Brazil,evaluation,empirical_probability,0,2,0
+Brazil,evaluation,empirical_probability,1,0,0.0285714285714
+Brazil,evaluation,empirical_probability,1,1,0.942857142857
+Brazil,evaluation,empirical_probability,1,2,0.0285714285714
+Brazil,evaluation,empirical_probability,2,0,0
+Brazil,evaluation,empirical_probability,2,1,0.0714285714286
+Brazil,evaluation,empirical_probability,2,2,0.928571428571
+Brazil,evaluation,regularized_probability,0,0,0.955555555556
+Brazil,evaluation,regularized_probability,0,1,0.0222222222222
+Brazil,evaluation,regularized_probability,0,2,0.0222222222222
+Brazil,evaluation,regularized_probability,1,0,0.041095890411
+Brazil,evaluation,regularized_probability,1,1,0.917808219178
+Brazil,evaluation,regularized_probability,1,2,0.041095890411
+Brazil,evaluation,regularized_probability,2,0,0.0322580645161
+Brazil,evaluation,regularized_probability,2,1,0.0967741935484
+Brazil,evaluation,regularized_probability,2,2,0.870967741935
+China,calibration,transition_count,0,0,21
+China,calibration,transition_count,0,1,2
+China,calibration,transition_count,0,2,0
+China,calibration,transition_count,1,0,2
+China,calibration,transition_count,1,1,60
+China,calibration,transition_count,1,2,1
+China,calibration,transition_count,2,0,0
+China,calibration,transition_count,2,1,1
+China,calibration,transition_count,2,2,16
+China,calibration,empirical_probability,0,0,0.913043478261
+China,calibration,empirical_probability,0,1,0.0869565217391
+China,calibration,empirical_probability,0,2,0
+China,calibration,empirical_probability,1,0,0.031746031746
+China,calibration,empirical_probability,1,1,0.952380952381
+China,calibration,empirical_probability,1,2,0.015873015873
+China,calibration,empirical_probability,2,0,0
+China,calibration,empirical_probability,2,1,0.0588235294118
+China,calibration,empirical_probability,2,2,0.941176470588
+China,calibration,regularized_probability,0,0,0.877551020408
+China,calibration,regularized_probability,0,1,0.102040816327
+China,calibration,regularized_probability,0,2,0.0204081632653
+China,calibration,regularized_probability,1,0,0.0387596899225
+China,calibration,regularized_probability,1,1,0.937984496124
+China,calibration,regularized_probability,1,2,0.0232558139535
+China,calibration,regularized_probability,2,0,0.027027027027
+China,calibration,regularized_probability,2,1,0.0810810810811
+China,calibration,regularized_probability,2,2,0.891891891892
+China,evaluation,transition_count,0,0,26
+China,evaluation,transition_count,0,1,2
+China,evaluation,transition_count,0,2,0
+China,evaluation,transition_count,1,0,3
+China,evaluation,transition_count,1,1,37
+China,evaluation,transition_count,1,2,0
+China,evaluation,transition_count,2,0,0
+China,evaluation,transition_count,2,1,0
+China,evaluation,transition_count,2,2,0
+China,evaluation,empirical_probability,0,0,0.928571428571
+China,evaluation,empirical_probability,0,1,0.0714285714286
+China,evaluation,empirical_probability,0,2,0
+China,evaluation,empirical_probability,1,0,0.075
+China,evaluation,empirical_probability,1,1,0.925
+China,evaluation,empirical_probability,1,2,0
+China,evaluation,empirical_probability,2,0,
+China,evaluation,empirical_probability,2,1,
+China,evaluation,empirical_probability,2,2,
+China,evaluation,regularized_probability,0,0,0.898305084746
+China,evaluation,regularized_probability,0,1,0.0847457627119
+China,evaluation,regularized_probability,0,2,0.0169491525424
+China,evaluation,regularized_probability,1,0,0.0843373493976
+China,evaluation,regularized_probability,1,1,0.903614457831
+China,evaluation,regularized_probability,1,2,0.0120481927711
+China,evaluation,regularized_probability,2,0,0.333333333333
+China,evaluation,regularized_probability,2,1,0.333333333333
+China,evaluation,regularized_probability,2,2,0.333333333333
+Germany,calibration,transition_count,0,0,45
+Germany,calibration,transition_count,0,1,3
+Germany,calibration,transition_count,0,2,0
+Germany,calibration,transition_count,1,0,4
+Germany,calibration,transition_count,1,1,34
+Germany,calibration,transition_count,1,2,2
+Germany,calibration,transition_count,2,0,0
+Germany,calibration,transition_count,2,1,2
+Germany,calibration,transition_count,2,2,18
+Germany,calibration,empirical_probability,0,0,0.9375
+Germany,calibration,empirical_probability,0,1,0.0625
+Germany,calibration,empirical_probability,0,2,0
+Germany,calibration,empirical_probability,1,0,0.1
+Germany,calibration,empirical_probability,1,1,0.85
+Germany,calibration,empirical_probability,1,2,0.05
+Germany,calibration,empirical_probability,2,0,0
+Germany,calibration,empirical_probability,2,1,0.1
+Germany,calibration,empirical_probability,2,2,0.9
+Germany,calibration,regularized_probability,0,0,0.919191919192
+Germany,calibration,regularized_probability,0,1,0.0707070707071
+Germany,calibration,regularized_probability,0,2,0.010101010101
+Germany,calibration,regularized_probability,1,0,0.10843373494
+Germany,calibration,regularized_probability,1,1,0.831325301205
+Germany,calibration,regularized_probability,1,2,0.0602409638554
+Germany,calibration,regularized_probability,2,0,0.0232558139535
+Germany,calibration,regularized_probability,2,1,0.116279069767
+Germany,calibration,regularized_probability,2,2,0.860465116279
+Germany,evaluation,transition_count,0,0,23
+Germany,evaluation,transition_count,0,1,3
+Germany,evaluation,transition_count,0,2,0
+Germany,evaluation,transition_count,1,0,2
+Germany,evaluation,transition_count,1,1,31
+Germany,evaluation,transition_count,1,2,1
+Germany,evaluation,transition_count,2,0,0
+Germany,evaluation,transition_count,2,1,1
+Germany,evaluation,transition_count,2,2,11
+Germany,evaluation,empirical_probability,0,0,0.884615384615
+Germany,evaluation,empirical_probability,0,1,0.115384615385
+Germany,evaluation,empirical_probability,0,2,0
+Germany,evaluation,empirical_probability,1,0,0.0588235294118
+Germany,evaluation,empirical_probability,1,1,0.911764705882
+Germany,evaluation,empirical_probability,1,2,0.0294117647059
+Germany,evaluation,empirical_probability,2,0,0
+Germany,evaluation,empirical_probability,2,1,0.0833333333333
+Germany,evaluation,empirical_probability,2,2,0.916666666667
+Germany,evaluation,regularized_probability,0,0,0.854545454545
+Germany,evaluation,regularized_probability,0,1,0.127272727273
+Germany,evaluation,regularized_probability,0,2,0.0181818181818
+Germany,evaluation,regularized_probability,1,0,0.0704225352113
+Germany,evaluation,regularized_probability,1,1,0.887323943662
+Germany,evaluation,regularized_probability,1,2,0.0422535211268
+Germany,evaluation,regularized_probability,2,0,0.037037037037
+Germany,evaluation,regularized_probability,2,1,0.111111111111
+Germany,evaluation,regularized_probability,2,2,0.851851851852
+India,calibration,transition_count,0,0,56
+India,calibration,transition_count,0,1,2
+India,calibration,transition_count,0,2,0
+India,calibration,transition_count,1,0,3
+India,calibration,transition_count,1,1,44
+India,calibration,transition_count,1,2,0
+India,calibration,transition_count,2,0,0
+India,calibration,transition_count,2,1,0
+India,calibration,transition_count,2,2,0
+India,calibration,empirical_probability,0,0,0.965517241379
+India,calibration,empirical_probability,0,1,0.0344827586207
+India,calibration,empirical_probability,0,2,0
+India,calibration,empirical_probability,1,0,0.063829787234
+India,calibration,empirical_probability,1,1,0.936170212766
+India,calibration,empirical_probability,1,2,0
+India,calibration,empirical_probability,2,0,
+India,calibration,empirical_probability,2,1,
+India,calibration,empirical_probability,2,2,
+India,calibration,regularized_probability,0,0,0.949579831933
+India,calibration,regularized_probability,0,1,0.0420168067227
+India,calibration,regularized_probability,0,2,0.00840336134454
+India,calibration,regularized_probability,1,0,0.0721649484536
+India,calibration,regularized_probability,1,1,0.917525773196
+India,calibration,regularized_probability,1,2,0.0103092783505
+India,calibration,regularized_probability,2,0,0.333333333333
+India,calibration,regularized_probability,2,1,0.333333333333
+India,calibration,regularized_probability,2,2,0.333333333333
+India,evaluation,transition_count,0,0,37
+India,evaluation,transition_count,0,1,2
+India,evaluation,transition_count,0,2,0
+India,evaluation,transition_count,1,0,2
+India,evaluation,transition_count,1,1,15
+India,evaluation,transition_count,1,2,1
+India,evaluation,transition_count,2,0,0
+India,evaluation,transition_count,2,1,1
+India,evaluation,transition_count,2,2,11
+India,evaluation,empirical_probability,0,0,0.948717948718
+India,evaluation,empirical_probability,0,1,0.0512820512821
+India,evaluation,empirical_probability,0,2,0
+India,evaluation,empirical_probability,1,0,0.111111111111
+India,evaluation,empirical_probability,1,1,0.833333333333
+India,evaluation,empirical_probability,1,2,0.0555555555556
+India,evaluation,empirical_probability,2,0,0
+India,evaluation,empirical_probability,2,1,0.0833333333333
+India,evaluation,empirical_probability,2,2,0.916666666667
+India,evaluation,regularized_probability,0,0,0.925925925926
+India,evaluation,regularized_probability,0,1,0.0617283950617
+India,evaluation,regularized_probability,0,2,0.0123456790123
+India,evaluation,regularized_probability,1,0,0.128205128205
+India,evaluation,regularized_probability,1,1,0.794871794872
+India,evaluation,regularized_probability,1,2,0.0769230769231
+India,evaluation,regularized_probability,2,0,0.037037037037
+India,evaluation,regularized_probability,2,1,0.111111111111
+India,evaluation,regularized_probability,2,2,0.851851851852
+Japan,calibration,transition_count,0,0,14
+Japan,calibration,transition_count,0,1,1
+Japan,calibration,transition_count,0,2,0
+Japan,calibration,transition_count,1,0,1
+Japan,calibration,transition_count,1,1,59
+Japan,calibration,transition_count,1,2,3
+Japan,calibration,transition_count,2,0,0
+Japan,calibration,transition_count,2,1,3
+Japan,calibration,transition_count,2,2,23
+Japan,calibration,empirical_probability,0,0,0.933333333333
+Japan,calibration,empirical_probability,0,1,0.0666666666667
+Japan,calibration,empirical_probability,0,2,0
+Japan,calibration,empirical_probability,1,0,0.015873015873
+Japan,calibration,empirical_probability,1,1,0.936507936508
+Japan,calibration,empirical_probability,1,2,0.047619047619
+Japan,calibration,empirical_probability,2,0,0
+Japan,calibration,empirical_probability,2,1,0.115384615385
+Japan,calibration,empirical_probability,2,2,0.884615384615
+Japan,calibration,regularized_probability,0,0,0.878787878788
+Japan,calibration,regularized_probability,0,1,0.0909090909091
+Japan,calibration,regularized_probability,0,2,0.030303030303
+Japan,calibration,regularized_probability,1,0,0.0232558139535
+Japan,calibration,regularized_probability,1,1,0.922480620155
+Japan,calibration,regularized_probability,1,2,0.0542635658915
+Japan,calibration,regularized_probability,2,0,0.0181818181818
+Japan,calibration,regularized_probability,2,1,0.127272727273
+Japan,calibration,regularized_probability,2,2,0.854545454545
+Japan,evaluation,transition_count,0,0,4
+Japan,evaluation,transition_count,0,1,2
+Japan,evaluation,transition_count,0,2,0
+Japan,evaluation,transition_count,1,0,1
+Japan,evaluation,transition_count,1,1,41
+Japan,evaluation,transition_count,1,2,2
+Japan,evaluation,transition_count,2,0,0
+Japan,evaluation,transition_count,2,1,2
+Japan,evaluation,transition_count,2,2,17
+Japan,evaluation,empirical_probability,0,0,0.666666666667
+Japan,evaluation,empirical_probability,0,1,0.333333333333
+Japan,evaluation,empirical_probability,0,2,0
+Japan,evaluation,empirical_probability,1,0,0.0227272727273
+Japan,evaluation,empirical_probability,1,1,0.931818181818
+Japan,evaluation,empirical_probability,1,2,0.0454545454545
+Japan,evaluation,empirical_probability,2,0,0
+Japan,evaluation,empirical_probability,2,1,0.105263157895
+Japan,evaluation,empirical_probability,2,2,0.894736842105
+Japan,evaluation,regularized_probability,0,0,0.6
+Japan,evaluation,regularized_probability,0,1,0.333333333333
+Japan,evaluation,regularized_probability,0,2,0.0666666666667
+Japan,evaluation,regularized_probability,1,0,0.032967032967
+Japan,evaluation,regularized_probability,1,1,0.912087912088
+Japan,evaluation,regularized_probability,1,2,0.0549450549451
+Japan,evaluation,regularized_probability,2,0,0.0243902439024
+Japan,evaluation,regularized_probability,2,1,0.121951219512
+Japan,evaluation,regularized_probability,2,2,0.853658536585
+United Kingdom,calibration,transition_count,0,0,70
+United Kingdom,calibration,transition_count,0,1,2
+United Kingdom,calibration,transition_count,0,2,0
+United Kingdom,calibration,transition_count,1,0,3
+United Kingdom,calibration,transition_count,1,1,33
+United Kingdom,calibration,transition_count,1,2,0
+United Kingdom,calibration,transition_count,2,0,0
+United Kingdom,calibration,transition_count,2,1,0
+United Kingdom,calibration,transition_count,2,2,0
+United Kingdom,calibration,empirical_probability,0,0,0.972222222222
+United Kingdom,calibration,empirical_probability,0,1,0.0277777777778
+United Kingdom,calibration,empirical_probability,0,2,0
+United Kingdom,calibration,empirical_probability,1,0,0.0833333333333
+United Kingdom,calibration,empirical_probability,1,1,0.916666666667
+United Kingdom,calibration,empirical_probability,1,2,0
+United Kingdom,calibration,empirical_probability,2,0,
+United Kingdom,calibration,empirical_probability,2,1,
+United Kingdom,calibration,empirical_probability,2,2,
+United Kingdom,calibration,regularized_probability,0,0,0.959183673469
+United Kingdom,calibration,regularized_probability,0,1,0.0340136054422
+United Kingdom,calibration,regularized_probability,0,2,0.00680272108844
+United Kingdom,calibration,regularized_probability,1,0,0.0933333333333
+United Kingdom,calibration,regularized_probability,1,1,0.893333333333
+United Kingdom,calibration,regularized_probability,1,2,0.0133333333333
+United Kingdom,calibration,regularized_probability,2,0,0.333333333333
+United Kingdom,calibration,regularized_probability,2,1,0.333333333333
+United Kingdom,calibration,regularized_probability,2,2,0.333333333333
+United Kingdom,evaluation,transition_count,0,0,44
+United Kingdom,evaluation,transition_count,0,1,2
+United Kingdom,evaluation,transition_count,0,2,0
+United Kingdom,evaluation,transition_count,1,0,2
+United Kingdom,evaluation,transition_count,1,1,11
+United Kingdom,evaluation,transition_count,1,2,1
+United Kingdom,evaluation,transition_count,2,0,0
+United Kingdom,evaluation,transition_count,2,1,1
+United Kingdom,evaluation,transition_count,2,2,10
+United Kingdom,evaluation,empirical_probability,0,0,0.95652173913
+United Kingdom,evaluation,empirical_probability,0,1,0.0434782608696
+United Kingdom,evaluation,empirical_probability,0,2,0
+United Kingdom,evaluation,empirical_probability,1,0,0.142857142857
+United Kingdom,evaluation,empirical_probability,1,1,0.785714285714
+United Kingdom,evaluation,empirical_probability,1,2,0.0714285714286
+United Kingdom,evaluation,empirical_probability,2,0,0
+United Kingdom,evaluation,empirical_probability,2,1,0.0909090909091
+United Kingdom,evaluation,empirical_probability,2,2,0.909090909091
+United Kingdom,evaluation,regularized_probability,0,0,0.936842105263
+United Kingdom,evaluation,regularized_probability,0,1,0.0526315789474
+United Kingdom,evaluation,regularized_probability,0,2,0.0105263157895
+United Kingdom,evaluation,regularized_probability,1,0,0.161290322581
+United Kingdom,evaluation,regularized_probability,1,1,0.741935483871
+United Kingdom,evaluation,regularized_probability,1,2,0.0967741935484
+United Kingdom,evaluation,regularized_probability,2,0,0.04
+United Kingdom,evaluation,regularized_probability,2,1,0.12
+United Kingdom,evaluation,regularized_probability,2,2,0.84
+United States,calibration,transition_count,0,0,72
+United States,calibration,transition_count,0,1,4
+United States,calibration,transition_count,0,2,0
+United States,calibration,transition_count,1,0,5
+United States,calibration,transition_count,1,1,26
+United States,calibration,transition_count,1,2,0
+United States,calibration,transition_count,2,0,0
+United States,calibration,transition_count,2,1,0
+United States,calibration,transition_count,2,2,0
+United States,calibration,empirical_probability,0,0,0.947368421053
+United States,calibration,empirical_probability,0,1,0.0526315789474
+United States,calibration,empirical_probability,0,2,0
+United States,calibration,empirical_probability,1,0,0.161290322581
+United States,calibration,empirical_probability,1,1,0.838709677419
+United States,calibration,empirical_probability,1,2,0
+United States,calibration,empirical_probability,2,0,
+United States,calibration,empirical_probability,2,1,
+United States,calibration,empirical_probability,2,2,
+United States,calibration,regularized_probability,0,0,0.935483870968
+United States,calibration,regularized_probability,0,1,0.058064516129
+United States,calibration,regularized_probability,0,2,0.00645161290323
+United States,calibration,regularized_probability,1,0,0.169230769231
+United States,calibration,regularized_probability,1,1,0.815384615385
+United States,calibration,regularized_probability,1,2,0.0153846153846
+United States,calibration,regularized_probability,2,0,0.333333333333
+United States,calibration,regularized_probability,2,1,0.333333333333
+United States,calibration,regularized_probability,2,2,0.333333333333
+United States,evaluation,transition_count,0,0,26
+United States,evaluation,transition_count,0,1,3
+United States,evaluation,transition_count,0,2,0
+United States,evaluation,transition_count,1,0,2
+United States,evaluation,transition_count,1,1,23
+United States,evaluation,transition_count,1,2,2
+United States,evaluation,transition_count,2,0,0
+United States,evaluation,transition_count,2,1,2
+United States,evaluation,transition_count,2,2,13
+United States,evaluation,empirical_probability,0,0,0.896551724138
+United States,evaluation,empirical_probability,0,1,0.103448275862
+United States,evaluation,empirical_probability,0,2,0
+United States,evaluation,empirical_probability,1,0,0.0740740740741
+United States,evaluation,empirical_probability,1,1,0.851851851852
+United States,evaluation,empirical_probability,1,2,0.0740740740741
+United States,evaluation,empirical_probability,2,0,0
+United States,evaluation,empirical_probability,2,1,0.133333333333
+United States,evaluation,empirical_probability,2,2,0.866666666667
+United States,evaluation,regularized_probability,0,0,0.868852459016
+United States,evaluation,regularized_probability,0,1,0.114754098361
+United States,evaluation,regularized_probability,0,2,0.016393442623
+United States,evaluation,regularized_probability,1,0,0.0877192982456
+United States,evaluation,regularized_probability,1,1,0.824561403509
+United States,evaluation,regularized_probability,1,2,0.0877192982456
+United States,evaluation,regularized_probability,2,0,0.030303030303
+United States,evaluation,regularized_probability,2,1,0.151515151515
+United States,evaluation,regularized_probability,2,2,0.818181818182

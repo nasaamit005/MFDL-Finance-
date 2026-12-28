@@ -1,0 +1,41 @@
+{
+    "section": "9.5",
+    "name": "Conditional Volatility-Based Risk Forecasting",
+    "horizon": 1,
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+    ],
+    "conditional_mean": "Zero",
+    "variance_proxy": "Chapter 08 forecast second moment",
+    "student_t_calibration": "Lagged-volatility standardized calibration returns",
+    "evaluation_sample": "forecast_sample == evaluation",
+    "aggregation": "Equal market weights",
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "forecast_count": 1136640,
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "input_sha256": {
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_07/tables/dynamic_volatility_forecasts.csv": "24cf2200fe17ec0f9ac8e709cbb71331eb8abbc23f7e472da651a2ba93a55b26",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86"
+    },
+    "output_sha256": {
+        "conditional_var_es_forecasts.csv": "749ea5726fe3578629f2885c202cf765f67d29da75fe47b5c9d918974d952817",
+        "student_t_calibration_parameters.csv": "0552a6efae05fe09301fb574ce24324cf137ee43a119777f7672e5f2ff483549",
+        "conditional_risk_diagnostics.csv": "81e1136a7f03d22f8a76adfc756658c0400218d0c1f26099e78193450afcf9b9",
+        "aggregate_conditional_risk_comparison.csv": "e0926262e7cef60e892aa35e3b368f6d3b30bbf4b2a0eea28bcdf9a31f768a8a"
+    }
+}

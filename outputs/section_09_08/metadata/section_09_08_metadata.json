@@ -1,0 +1,41 @@
+{
+    "section": "9.8",
+    "title": "Distributionally Robust Financial Risk",
+    "execution_timestamp_utc": "2026-12-22T14:31:09.632317+00:00",
+    "input_files": {
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_07/tables/regime_conditioned_risk_forecasts.csv": "078bc77041b0d6f66a8af81e74e6b98117703d6b3fd62085b0018085c90b2627"
+    },
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "ambiguity_parameters": [
+        0.0,
+        0.01,
+        0.025,
+        0.05,
+        0.1
+    ],
+    "minimum_history": 252,
+    "wasserstein_order": 1,
+    "transportation_cost": "Absolute distance",
+    "support": "Unrestricted real-valued losses",
+    "ambiguity_radius": "Kappa multiplied by historical loss standard deviation",
+    "risk_measure": "Worst-case Expected Shortfall",
+    "empirical_es_estimator": "Rockafellar-Uryasev empirical representation",
+    "robust_es_formula": "Empirical ES + epsilon / (1 - alpha)",
+    "forecast_timing": "Historical losses available at forecast origin",
+    "radius_calibration": "Sensitivity scenarios; not a statistical confidence guarantee",
+    "markets": 8,
+    "forecast_rows": 118480,
+    "skipped_forecasts": 0,
+    "output_sha256": {
+        "distributionally_robust_risk_forecasts.csv": "cc2f151f883059e6c7db4909404c9e6f1920a4ee7a303731f8f3b07505e84cd6",
+        "robust_risk_market_summary.csv": "fdf0a4af89f29de7bc3ecaf4b6c80a09aa6ab0eb7e66264bb510ce79a8bbdf03",
+        "ambiguity_sensitivity_summary.csv": "62d1c9a6439d8d8f765dd39a0ebd7fed9d64d2b68c2ef990093772c64737f1ad",
+        "robustness_premium_summary.csv": "a8d28e63d813913e2e96502fd6a69dc8c526712b431e16de3407fc9f2f74d957",
+        "baseline_vs_robust_risk_comparison.csv": "c388e78cd8c6d922e9f1c67f11469ced41884efc191e1cfddb56fd3e49362310"
+    },
+    "validation_status": "PASS"
+}

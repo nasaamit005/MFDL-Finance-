@@ -1,0 +1,48 @@
+{
+    "section": "9.6",
+    "name": "Wasserstein Distance-Based Financial Risk Analysis",
+    "input": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_05/tables/conditional_var_es_forecasts.csv",
+    "quantile_grid_size": 20000,
+    "integration_method": "Midpoint quantile integration",
+    "empirical_quantile_method": "Empirical inverse CDF",
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+    ],
+    "distance_metrics": [
+        "Wasserstein-1",
+        "Wasserstein-2",
+        "Upper-tail Wasserstein-1",
+        "Upper-tail Wasserstein-2"
+    ],
+    "aggregation": "Equal market weights",
+    "evaluation": "Out-of-sample standardised realised losses",
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "distribution_comparisons": 192,
+    "tail_comparisons": 768,
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "input_sha256": "749ea5726fe3578629f2885c202cf765f67d29da75fe47b5c9d918974d952817",
+    "output_sha256": {
+        "wasserstein_distances.csv": "f69fbc4c64d846eba576eddf13e0976d685fa7ed1744f995711bbea3bd291d71",
+        "tail_wasserstein_distances.csv": "c70d605ffb5600197b12b648309aaf65129a25d2358ac5ccf791d66f5b768d0e",
+        "aggregate_wasserstein_comparison.csv": "ee2c71474581e3862adc4ee7adc53d14824d41202c44711ab6889375676a4b95",
+        "aggregate_tail_wasserstein.csv": "2a062233a5be4ba52737fbe9fd4039d241e0ed8ce3d0ce4e6af0058081c41352",
+        "best_models_w1.csv": "e6ed53c4e25832e84afac76ec0ef2f5cff5f3abf0db958e204adb58f4dcc1368",
+        "best_models_w2.csv": "f05adb25d16cc4ce1d98bb07ab400aa5fe165358dc90ec18570178489ab33512",
+        "gaussian_student_t_comparison.csv": "a79f5a4c80c76e26883f6970067ed36d11d74a7f763a456127a99fe19d3be875"
+    }
+}

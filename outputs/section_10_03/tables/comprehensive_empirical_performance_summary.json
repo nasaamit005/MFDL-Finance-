@@ -1,0 +1,63 @@
+{
+    "section": "10.3",
+    "title": "Comprehensive Empirical Performance Evaluation",
+    "execution_timestamp_utc": "2026-12-23T06:26:45.803249+00:00",
+    "overall_status": "PASS",
+    "forecast_evaluation": {
+        "observations": 250,
+        "positive_events": 8,
+        "negative_events": 242,
+        "event_rate": 0.032,
+        "models_evaluated": 4,
+        "classification_threshold": 0.5,
+        "best_model_by_brier_score": "Historical Benchmark",
+        "best_brier_score": 0.03256764492289291,
+        "best_model_by_log_loss": "Historical Benchmark",
+        "best_log_loss": 0.1564646809048672,
+        "best_model_by_roc_auc": "Gradient Boosting",
+        "best_roc_auc": 0.7954545454545454,
+        "best_model_by_average_precision": "Gradient Boosting",
+        "best_average_precision": 0.22308853717015975,
+        "best_model_by_balanced_accuracy": "Random Forest",
+        "best_balanced_accuracy": 0.618801652892562,
+        "historical_benchmark_brier_score": 0.03256764492289291
+    },
+    "market_loss_evaluation": {
+        "market_groups": 8,
+        "total_loss_observations": 31832,
+        "highest_mean_loss_market": "China",
+        "highest_volatility_market": "Brazil",
+        "highest_var_95_market": "Brazil",
+        "highest_var_99_market": "China"
+    },
+    "bootstrap_evaluation": {
+        "replications": 1000,
+        "comparisons": 3,
+        "method": "Paired observation-level bootstrap",
+        "confidence_interval": "95%"
+    },
+    "validation": {
+        "total_checks": 13,
+        "failed_checks": 0,
+        "warnings": 0
+    },
+    "limitations": [
+        "The forecast sample contains a relatively small number of positive events; rare-event metrics should be interpreted with appropriate caution.",
+        "Classification metrics use a fixed probability threshold of 0.50 and are not threshold-optimized.",
+        "The paired bootstrap resamples observations independently and does not explicitly preserve time-series dependence.",
+        "VaR and Expected Shortfall are calculated empirically from the upper tail of the supplied loss observations. They are not automatically equivalent to a separately backtested out-of-sample risk forecasting system.",
+        "The composite model ranking is descriptive and should not replace metric-specific evaluation."
+    ],
+    "generated_files": [
+        "empirical_forecast_performance_metrics.csv",
+        "empirical_classification_performance.csv",
+        "empirical_roc_curve_coordinates.csv",
+        "empirical_precision_recall_curve_coordinates.csv",
+        "empirical_probability_calibration.csv",
+        "empirical_brier_bootstrap_comparison.csv",
+        "empirical_market_loss_statistics.csv",
+        "empirical_cross_market_summary.csv",
+        "empirical_model_ranking.csv",
+        "empirical_performance_validation_checks.csv"
+    ]
+}

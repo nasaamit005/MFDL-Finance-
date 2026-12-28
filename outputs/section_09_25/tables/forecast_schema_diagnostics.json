@@ -1,0 +1,26 @@
+{
+    "format": "wide",
+    "available_columns": [
+        "forecast_origin",
+        "target_date",
+        "actual_event",
+        "historical_benchmark",
+        "logistic_regression",
+        "random_forest",
+        "gradient_boosting"
+    ],
+    "model_columns": [
+        "historical_benchmark",
+        "logistic_regression",
+        "random_forest",
+        "gradient_boosting"
+    ],
+    "missing_columns": [],
+    "actual_column": "actual_event",
+    "date_column": "target_date",
+    "origin_column": "forecast_origin",
+    "input_rows": 250,
+    "valid_common_rows": 250,
+    "excluded_rows": 0,
+    "duplicate_target_dates": 0
+}

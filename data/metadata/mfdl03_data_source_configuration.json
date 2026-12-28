@@ -1,0 +1,102 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "section": "3.2",
+    "configuration_created_utc": "2026-12-20T12:30:46.211683+00:00",
+    "primary_frequency": "daily",
+    "target_start_date": "2010-01-01",
+    "target_end_date_exclusive": "2026-01-01",
+    "candidate_provider": "Yahoo Finance",
+    "python_interface": "yfinance",
+    "provider_status": "Candidate source; availability, terms and data quality require verification.",
+    "markets": [
+        {
+            "country": "United States",
+            "market": "S&P 500",
+            "ticker": "^GSPC",
+            "currency": "USD",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "United Kingdom",
+            "market": "FTSE 100",
+            "ticker": "^FTSE",
+            "currency": "GBP",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Germany",
+            "market": "DAX",
+            "ticker": "^GDAXI",
+            "currency": "EUR",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Japan",
+            "market": "Nikkei 225",
+            "ticker": "^N225",
+            "currency": "JPY",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "India",
+            "market": "NIFTY 50",
+            "ticker": "^NSEI",
+            "currency": "INR",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "China",
+            "market": "Shanghai Composite",
+            "ticker": "000001.SS",
+            "currency": "CNY",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Australia",
+            "market": "S&P/ASX 200",
+            "ticker": "^AXJO",
+            "currency": "AUD",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Brazil",
+            "market": "IBOVESPA",
+            "ticker": "^BVSP",
+            "currency": "BRL",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        }
+    ]
+}

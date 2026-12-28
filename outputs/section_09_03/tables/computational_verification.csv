@@ -1,0 +1,177 @@
+check,status
+Eight financial markets loaded,PASS
+Unique market-date observations,PASS
+Historical benchmark markets aligned,PASS
+Gaussian quantile unit test,PASS
+Student-t quantile unit test,PASS
+Student-t heavy-tail quantile test,PASS
+Student-t finite variance constraint,PASS
+Quantile loss nonnegative,PASS
+Australia: calibration boundary h=1,PASS
+Australia: evaluation boundary h=1,PASS
+Australia: sufficient calibration h=1,PASS
+Australia: evaluation available h=1,PASS
+Australia: unique historical ends h=1,PASS
+Australia: rolling sample available h=1,PASS
+Australia: calibration boundary h=5,PASS
+Australia: evaluation boundary h=5,PASS
+Australia: sufficient calibration h=5,PASS
+Australia: evaluation available h=5,PASS
+Australia: unique historical ends h=5,PASS
+Australia: rolling sample available h=5,PASS
+Australia: calibration boundary h=21,PASS
+Australia: evaluation boundary h=21,PASS
+Australia: sufficient calibration h=21,PASS
+Australia: evaluation available h=21,PASS
+Australia: unique historical ends h=21,PASS
+Australia: rolling sample available h=21,PASS
+Brazil: calibration boundary h=1,PASS
+Brazil: evaluation boundary h=1,PASS
+Brazil: sufficient calibration h=1,PASS
+Brazil: evaluation available h=1,PASS
+Brazil: unique historical ends h=1,PASS
+Brazil: rolling sample available h=1,PASS
+Brazil: calibration boundary h=5,PASS
+Brazil: evaluation boundary h=5,PASS
+Brazil: sufficient calibration h=5,PASS
+Brazil: evaluation available h=5,PASS
+Brazil: unique historical ends h=5,PASS
+Brazil: rolling sample available h=5,PASS
+Brazil: calibration boundary h=21,PASS
+Brazil: evaluation boundary h=21,PASS
+Brazil: sufficient calibration h=21,PASS
+Brazil: evaluation available h=21,PASS
+Brazil: unique historical ends h=21,PASS
+Brazil: rolling sample available h=21,PASS
+China: calibration boundary h=1,PASS
+China: evaluation boundary h=1,PASS
+China: sufficient calibration h=1,PASS
+China: evaluation available h=1,PASS
+China: unique historical ends h=1,PASS
+China: rolling sample available h=1,PASS
+China: calibration boundary h=5,PASS
+China: evaluation boundary h=5,PASS
+China: sufficient calibration h=5,PASS
+China: evaluation available h=5,PASS
+China: unique historical ends h=5,PASS
+China: rolling sample available h=5,PASS
+China: calibration boundary h=21,PASS
+China: evaluation boundary h=21,PASS
+China: sufficient calibration h=21,PASS
+China: evaluation available h=21,PASS
+China: unique historical ends h=21,PASS
+China: rolling sample available h=21,PASS
+Germany: calibration boundary h=1,PASS
+Germany: evaluation boundary h=1,PASS
+Germany: sufficient calibration h=1,PASS
+Germany: evaluation available h=1,PASS
+Germany: unique historical ends h=1,PASS
+Germany: rolling sample available h=1,PASS
+Germany: calibration boundary h=5,PASS
+Germany: evaluation boundary h=5,PASS
+Germany: sufficient calibration h=5,PASS
+Germany: evaluation available h=5,PASS
+Germany: unique historical ends h=5,PASS
+Germany: rolling sample available h=5,PASS
+Germany: calibration boundary h=21,PASS
+Germany: evaluation boundary h=21,PASS
+Germany: sufficient calibration h=21,PASS
+Germany: evaluation available h=21,PASS
+Germany: unique historical ends h=21,PASS
+Germany: rolling sample available h=21,PASS
+India: calibration boundary h=1,PASS
+India: evaluation boundary h=1,PASS
+India: sufficient calibration h=1,PASS
+India: evaluation available h=1,PASS
+India: unique historical ends h=1,PASS
+India: rolling sample available h=1,PASS
+India: calibration boundary h=5,PASS
+India: evaluation boundary h=5,PASS
+India: sufficient calibration h=5,PASS
+India: evaluation available h=5,PASS
+India: unique historical ends h=5,PASS
+India: rolling sample available h=5,PASS
+India: calibration boundary h=21,PASS
+India: evaluation boundary h=21,PASS
+India: sufficient calibration h=21,PASS
+India: evaluation available h=21,PASS
+India: unique historical ends h=21,PASS
+India: rolling sample available h=21,PASS
+Japan: calibration boundary h=1,PASS
+Japan: evaluation boundary h=1,PASS
+Japan: sufficient calibration h=1,PASS
+Japan: evaluation available h=1,PASS
+Japan: unique historical ends h=1,PASS
+Japan: rolling sample available h=1,PASS
+Japan: calibration boundary h=5,PASS
+Japan: evaluation boundary h=5,PASS
+Japan: sufficient calibration h=5,PASS
+Japan: evaluation available h=5,PASS
+Japan: unique historical ends h=5,PASS
+Japan: rolling sample available h=5,PASS
+Japan: calibration boundary h=21,PASS
+Japan: evaluation boundary h=21,PASS
+Japan: sufficient calibration h=21,PASS
+Japan: evaluation available h=21,PASS
+Japan: unique historical ends h=21,PASS
+Japan: rolling sample available h=21,PASS
+United Kingdom: calibration boundary h=1,PASS
+United Kingdom: evaluation boundary h=1,PASS
+United Kingdom: sufficient calibration h=1,PASS
+United Kingdom: evaluation available h=1,PASS
+United Kingdom: unique historical ends h=1,PASS
+United Kingdom: rolling sample available h=1,PASS
+United Kingdom: calibration boundary h=5,PASS
+United Kingdom: evaluation boundary h=5,PASS
+United Kingdom: sufficient calibration h=5,PASS
+United Kingdom: evaluation available h=5,PASS
+United Kingdom: unique historical ends h=5,PASS
+United Kingdom: rolling sample available h=5,PASS
+United Kingdom: calibration boundary h=21,PASS
+United Kingdom: evaluation boundary h=21,PASS
+United Kingdom: sufficient calibration h=21,PASS
+United Kingdom: evaluation available h=21,PASS
+United Kingdom: unique historical ends h=21,PASS
+United Kingdom: rolling sample available h=21,PASS
+United States: calibration boundary h=1,PASS
+United States: evaluation boundary h=1,PASS
+United States: sufficient calibration h=1,PASS
+United States: evaluation available h=1,PASS
+United States: unique historical ends h=1,PASS
+United States: rolling sample available h=1,PASS
+United States: calibration boundary h=5,PASS
+United States: evaluation boundary h=5,PASS
+United States: sufficient calibration h=5,PASS
+United States: evaluation available h=5,PASS
+United States: unique historical ends h=5,PASS
+United States: rolling sample available h=5,PASS
+United States: calibration boundary h=21,PASS
+United States: evaluation boundary h=21,PASS
+United States: sufficient calibration h=21,PASS
+United States: evaluation available h=21,PASS
+United States: unique historical ends h=21,PASS
+United States: rolling sample available h=21,PASS
+Unique parametric VaR forecasts,PASS
+Finite parametric VaR forecasts,PASS
+Positive fitted scales,PASS
+All optimisations converged,PASS
+Forecast target chronology,PASS
+No parameter estimation look-ahead,PASS
+No forecast origin leakage,PASS
+Student-t degrees of freedom valid,PASS
+Finite Student-t fitted variance,PASS
+All confidence levels available,PASS
+Parametric VaR confidence monotonicity,PASS
+Nonnegative quantile loss,PASS
+Unique combined model forecasts,PASS
+Common three-model comparison available,PASS
+Matched realized losses consistent,PASS
+Both parametric models implemented,PASS
+Both estimation strategies implemented,PASS
+All forecasting horizons implemented,PASS
+All confidence levels implemented,PASS
+All eight markets evaluated,PASS
+All three model families compared,PASS
+Valid exceedance indicators,PASS
+Finite goodness-of-fit statistics,PASS
+All markets in aggregate comparison,PASS

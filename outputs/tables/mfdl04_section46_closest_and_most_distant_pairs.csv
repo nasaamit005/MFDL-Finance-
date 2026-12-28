@@ -1,0 +1,9 @@
+sample_type,metric,closest_market_a,closest_market_b,minimum_distance,most_distant_market_a,most_distant_market_b,maximum_distance
+raw_returns,wasserstein_1,Australia,United Kingdom,0.00035500956194851196,Australia,Brazil,0.003860485646053741
+raw_returns,wasserstein_2_approx,Australia,United Kingdom,0.0007287799669011294,Australia,Brazil,0.004798788620198183
+raw_returns,ks_statistic,Australia,United Kingdom,0.01803515744542658,Australia,Brazil,0.11222000530933439
+raw_returns,energy_distance,Australia,United Kingdom,0.002068255500564031,Australia,Brazil,0.02300982015825242
+standardised_returns,wasserstein_1,Germany,United Kingdom,0.019006148538997365,Brazil,United States,0.09248997758367261
+standardised_returns,wasserstein_2_approx,Germany,United Kingdom,0.033899242043860495,Brazil,China,0.15216768911449954
+standardised_returns,ks_statistic,Germany,United Kingdom,0.010313278535391357,Brazil,United States,0.05831245083657346
+standardised_returns,energy_distance,Germany,United Kingdom,0.012426918873287165,Brazil,United States,0.07027485657779729

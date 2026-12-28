@@ -1,0 +1,13 @@
+check,status,detail
+Forecast dataset availability,PASS,Loaded 250 source observations.
+Common evaluation sample,PASS,250 complete observations used.
+Binary outcome validity,PASS,Events=8; non-events=242.
+Probability range validity,PASS,"All evaluated model probabilities are within [0, 1]."
+All four models evaluated,PASS,4 models evaluated.
+Brier and log-loss metrics,PASS,All models have valid Brier and logarithmic loss scores.
+Discrimination metrics,PASS,ROC-AUC and average precision calculated where defined.
+Pairwise comparisons,PASS,6 pairwise comparisons generated.
+Statistical comparison outputs,PASS,Pairwise statistical tests and Holm adjustment generated.
+Bootstrap uncertainty outputs,PASS,Paired bootstrap confidence intervals generated.
+Model rankings,PASS,Individual and composite metric rankings generated.
+Benchmarking figures,PASS,All six figures generated.

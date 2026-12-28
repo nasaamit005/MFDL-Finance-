@@ -1,0 +1,16 @@
+parameter,value
+Python version,3.13.18
+Operating system,Linux-6.6.159+-x86_64-with-glibc2.39
+Processor,x86_64
+Logical CPU count,2
+System memory total (GB),12.671405792236328
+System memory available (GB),9.693294525146484
+NumPy version,2.4.6
+Pandas version,2.2.3
+Matplotlib version,3.10.0
+psutil available,True
+Benchmark repetitions,3
+Scaling factors,"1, 2, 4, 8"
+Random seed,42
+Forecast observations,250
+Risk panel observations,31832

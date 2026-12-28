@@ -1,0 +1,18 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.2",
+    "method": "Wasserstein distributional change detection",
+    "calibration_fraction": 0.6,
+    "nominal_tail_probability": 0.05,
+    "threshold_quantile": 0.95,
+    "threshold_method": "Historical empirical quantile",
+    "threshold_fixed_during_evaluation": true,
+    "n_markets": 8,
+    "n_evaluation_windows": 569,
+    "n_candidate_changes": 53,
+    "input_statistics_sha256": "9e5cfe7cf5be0d7345ac776ebc8adafc1f76578889d245b83eda1d14a3071f3a",
+    "input_embeddings_sha256": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+    "interpretation": "Candidate distributional changes; not confirmed structural breaks.",
+    "dependence_warning": "Overlapping windows induce serial dependence.",
+    "runtime_seconds": 9.722
+}

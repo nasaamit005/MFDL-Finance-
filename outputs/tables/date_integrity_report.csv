@@ -1,0 +1,9 @@
+country,market,ticker,invalid_dates,duplicate_dates,chronological_order,observations_outside_requested_period,first_date,last_date
+United States,S&P 500,^GSPC,0,0,True,0,2010-01-04,2025-12-31
+United Kingdom,FTSE 100,^FTSE,0,0,True,0,2010-01-04,2025-12-31
+Germany,DAX,^GDAXI,0,0,True,0,2010-01-04,2025-12-30
+Japan,Nikkei 225,^N225,0,0,True,0,2010-01-04,2025-12-30
+India,NIFTY 50,^NSEI,0,0,True,0,2010-01-04,2025-12-31
+China,Shanghai Composite,000001.SS,0,0,True,0,2010-01-04,2025-12-31
+Australia,S&P/ASX 200,^AXJO,0,0,True,0,2010-01-04,2025-12-31
+Brazil,IBOVESPA,^BVSP,0,0,True,0,2010-01-04,2025-12-30

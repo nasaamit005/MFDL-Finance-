@@ -1,0 +1,21 @@
+{
+    "bootstrap/bootstrap_maximum_scores.npz": "2ab47540ef703af272c5bc221f588cbdee5996fabbfee2d105e94f75b3f29be3",
+    "figures/Australia_bootstrap_distribution.png": "a926e90238dc56e9222d2ec7e17edcce028c2d403571e58e7966f62ee1853b61",
+    "figures/Brazil_bootstrap_distribution.png": "ec5ca1bae5fd68d4d3c6554fd299a9de33c151b0d351fbeccefc7b9aa808d73d",
+    "figures/China_bootstrap_distribution.png": "a714462c40f03665aeff51325ab8401f4f9860010e6d0f0d612be289bdacb1d5",
+    "figures/Germany_bootstrap_distribution.png": "0df689976d59d0cfaaf86a233d3a879a1c6ffb649ba65ca50367f2f4242b9433",
+    "figures/India_bootstrap_distribution.png": "3afeadeb0589e5f976557d4a9e87b0dfd6c81001d763a5eff4ac19830128719f",
+    "figures/Japan_bootstrap_distribution.png": "38296e32230c2e8e5f9fafc0aee753a8c6008e41d9f4e0bc762eb7e6e04f7bd4",
+    "figures/United_Kingdom_bootstrap_distribution.png": "91859f8ac997546c8c9599c8b44452368dedc9b754e2014b756d7b044ec4362f",
+    "figures/United_States_bootstrap_distribution.png": "f72d135322622947b3f3f6741cb7d84f7abf4d17f7a1d6d0cc644bf0e651cc33",
+    "figures/bootstrap_threshold_dashboard.html": "519570d42b0e4eb2c15f4070611351b481a1908e9466152203071896c5e8f21a",
+    "figures/threshold_comparison.png": "934cdb576bf9b452eb21f2cebc9b487cc6eb3159cb7df286ac45414879ee5035",
+    "metadata/execution_metadata.json": "fc6249139605fdaa72dcc425562a8ff58da54915912c274291ffa551872e5fa3",
+    "tables/block_length_sensitivity.csv": "4b8961e578ea84f1439a12afa622629c8f32cf5b3f790bddeb209ce846b3b7c6",
+    "tables/bootstrap_calibration.csv": "664db65fbd7d0b6079ecf8151cc7f568fd5afa8bffa19cd10cf5e8aa65a1ad37",
+    "tables/evaluation_horizon_exceedances.csv": "7e3651377005b9b18c380a0c61ef4b12dbbfa95bc67f91bee52d121db7ff15cc",
+    "tables/primary_evaluation.csv": "17b23623d7250e7f7807dfef3f44ae8a0cf2a8f95a309d46bab007fac83dbc30",
+    "tables/primary_thresholds.csv": "7c9ee8f33cd4146c6f676acf286acf1fcc5e252711377d8cae45bc82db9a1e43",
+    "tables/score_autocorrelation.csv": "377977ddef2be2fa9d3be4732973a463df49664b4147332aa231e26a6c92b472",
+    "tables/sensitivity_summary.csv": "107ec5d15aded0d0b955ebf6c2d68541c69e415af3019fdd90ea9fea88b6ef2e"
+}

@@ -1,0 +1,21 @@
+{
+    "project": "MFDL-Finance",
+    "chapter": 10,
+    "section": "10.2",
+    "title": "Mathematical and Statistical Model Validation",
+    "execution_timestamp_utc": "2026-12-23T06:21:18.788582+00:00",
+    "overall_status": "PASS",
+    "validation_checks": 9,
+    "passed_checks": 8,
+    "warning_checks": 0,
+    "failed_checks": 0,
+    "numerical_files_inspected": 736,
+    "forecast_models_evaluated": 4,
+    "market_diagnostics_generated": 8,
+    "risk_measure_pairs_evaluated": 0,
+    "best_probability_model_by_brier_score": "historical_benchmark",
+    "best_brier_score": 0.03256764492289291,
+    "significance_level": 0.05,
+    "forecast_source": "outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv",
+    "interpretation_note": "Statistical test outcomes are diagnostic evidence. ADF, Ljung-Box, ARCH-LM and Jarque-Bera results must be interpreted according to their null hypotheses. Brier score and log loss evaluate probabilistic forecasts. ROC-AUC is undefined when only one outcome class is present. VaR/ES coherence assumes comparable confidence levels, units and loss-positive sign conventions."
+}

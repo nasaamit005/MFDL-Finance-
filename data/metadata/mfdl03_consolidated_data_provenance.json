@@ -1,0 +1,654 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "notebook_title": "Financial Data Collection and Preparation",
+    "documentation_section": "3.9",
+    "documentation_title": "Data Documentation, Provenance and Reproducibility",
+    "documentation_timestamp_utc": "2026-12-20T12:39:07.150475+00:00",
+    "project_root": "/content/drive/MyDrive/MFDL-Finance",
+    "data_provider": "Yahoo Finance",
+    "retrieval_library": "yfinance",
+    "retrieval_interface_status": "Community-maintained interface",
+    "market_universe": [
+        {
+            "country": "United States",
+            "market": "S&P 500",
+            "ticker": "^GSPC",
+            "currency": "USD",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "United Kingdom",
+            "market": "FTSE 100",
+            "ticker": "^FTSE",
+            "currency": "GBP",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Germany",
+            "market": "DAX",
+            "ticker": "^GDAXI",
+            "currency": "EUR",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Japan",
+            "market": "Nikkei 225",
+            "ticker": "^N225",
+            "currency": "JPY",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "India",
+            "market": "NIFTY 50",
+            "ticker": "^NSEI",
+            "currency": "INR",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "China",
+            "market": "Shanghai Composite",
+            "ticker": "000001.SS",
+            "currency": "CNY",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Australia",
+            "market": "S&P/ASX 200",
+            "ticker": "^AXJO",
+            "currency": "AUD",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        },
+        {
+            "country": "Brazil",
+            "market": "IBOVESPA",
+            "ticker": "^BVSP",
+            "currency": "BRL",
+            "data_provider": "Yahoo Finance",
+            "frequency": "1d",
+            "start_date": "2010-01-01",
+            "end_date": "2026-01-01",
+            "status": "candidate"
+        }
+    ],
+    "dataset_statistics": {
+        "cleaned_return_observations": 31832,
+        "markets": 8,
+        "union_calendar_observations": 4166,
+        "common_date_observations": 3163,
+        "first_cleaned_return_date": "2010-01-06",
+        "last_cleaned_return_date": "2025-12-31"
+    },
+    "computational_environment": {
+        "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+        "python_implementation": "CPython",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "packages": {
+            "numpy": "2.4.6",
+            "pandas": "2.2.3",
+            "scipy": "1.16.3",
+            "scikit-learn": "1.6.1",
+            "statsmodels": "0.15.0",
+            "yfinance": "0.2.66",
+            "requests": "2.34.2"
+        },
+        "environment_capture_utc": "2026-12-20T12:39:07.018465+00:00"
+    },
+    "source_configuration": {
+        "project": "MFDL-Finance",
+        "notebook": "MFDL_03",
+        "section": "3.2",
+        "configuration_created_utc": "2026-12-20T12:30:46.211683+00:00",
+        "primary_frequency": "daily",
+        "target_start_date": "2010-01-01",
+        "target_end_date_exclusive": "2026-01-01",
+        "candidate_provider": "Yahoo Finance",
+        "python_interface": "yfinance",
+        "provider_status": "Candidate source; availability, terms and data quality require verification.",
+        "markets": [
+            {
+                "country": "United States",
+                "market": "S&P 500",
+                "ticker": "^GSPC",
+                "currency": "USD",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "United Kingdom",
+                "market": "FTSE 100",
+                "ticker": "^FTSE",
+                "currency": "GBP",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "Germany",
+                "market": "DAX",
+                "ticker": "^GDAXI",
+                "currency": "EUR",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "Japan",
+                "market": "Nikkei 225",
+                "ticker": "^N225",
+                "currency": "JPY",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "India",
+                "market": "NIFTY 50",
+                "ticker": "^NSEI",
+                "currency": "INR",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "China",
+                "market": "Shanghai Composite",
+                "ticker": "000001.SS",
+                "currency": "CNY",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "Australia",
+                "market": "S&P/ASX 200",
+                "ticker": "^AXJO",
+                "currency": "AUD",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            },
+            {
+                "country": "Brazil",
+                "market": "IBOVESPA",
+                "ticker": "^BVSP",
+                "currency": "BRL",
+                "data_provider": "Yahoo Finance",
+                "frequency": "1d",
+                "start_date": "2010-01-01",
+                "end_date": "2026-01-01",
+                "status": "candidate"
+            }
+        ]
+    },
+    "previous_package_metadata": {
+        "project": "MFDL-Finance",
+        "notebook": "MFDL_03",
+        "section": "3.3",
+        "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+        "verified_at_utc": "2026-12-20T12:31:42.606969+00:00",
+        "packages": {
+            "numpy": "2.4.6",
+            "pandas": "2.2.3",
+            "yfinance": "0.2.66",
+            "requests": "2.34.2",
+            "scipy": "1.16.3",
+            "scikit-learn": "1.6.1",
+            "statsmodels": "0.15.0",
+            "arch": null,
+            "matplotlib": "3.10.0",
+            "plotly": "5.24.1"
+        }
+    },
+    "previous_environment_verification": {
+        "project": "MFDL-Finance",
+        "notebook": "MFDL_03",
+        "verification_status": "successful",
+        "python_version": "3.13.18",
+        "project_root": "/content/drive/MyDrive/MFDL-Finance",
+        "verification_timestamp_utc": "2026-12-20T12:29:39.478552+00:00"
+    },
+    "transformation_history": [
+        {
+            "Sequence": 1,
+            "Section": "3.4",
+            "Transformation": "Historical data acquisition",
+            "Input": "External provider data",
+            "Output": "data/raw/",
+            "Policy": "Preserve original downloaded observations"
+        },
+        {
+            "Sequence": 2,
+            "Section": "3.5",
+            "Transformation": "Raw data integrity validation",
+            "Input": "data/raw/",
+            "Output": "Quality diagnostic reports",
+            "Policy": "No modification of raw files"
+        },
+        {
+            "Sequence": 3,
+            "Section": "3.6",
+            "Transformation": "Price selection and return calculation",
+            "Input": "Raw closing price",
+            "Output": "Processed prices and returns",
+            "Policy": "Close selected; no price interpolation"
+        },
+        {
+            "Sequence": 4,
+            "Section": "3.7",
+            "Transformation": "Conservative return cleaning",
+            "Input": "Processed return datasets",
+            "Output": "Cleaned return datasets",
+            "Policy": "Preserve genuine extreme observations"
+        },
+        {
+            "Sequence": 5,
+            "Section": "3.8",
+            "Transformation": "Cross-market calendar alignment",
+            "Input": "Cleaned native market calendars",
+            "Output": "Union and common-date panels",
+            "Policy": "No artificial returns or forward filling"
+        }
+    ],
+    "data_dictionary": [
+        {
+            "Variable": "Date",
+            "Description": "Financial observation date",
+            "Data_Type": "Datetime",
+            "Origin": "Provider / transformation",
+            "Unit": "Calendar date"
+        },
+        {
+            "Variable": "Country",
+            "Description": "Country associated with financial index",
+            "Data_Type": "String",
+            "Origin": "Market universe configuration",
+            "Unit": "Country name"
+        },
+        {
+            "Variable": "Ticker",
+            "Description": "Financial index provider identifier",
+            "Data_Type": "String",
+            "Origin": "Market universe configuration",
+            "Unit": "Ticker symbol"
+        },
+        {
+            "Variable": "Price",
+            "Description": "Selected closing index level",
+            "Data_Type": "Float",
+            "Origin": "Provider Close field",
+            "Unit": "Index points"
+        },
+        {
+            "Variable": "Simple_Return",
+            "Description": "Daily simple financial return",
+            "Data_Type": "Float",
+            "Origin": "Derived",
+            "Unit": "Decimal return"
+        },
+        {
+            "Variable": "Log_Return",
+            "Description": "Daily logarithmic financial return",
+            "Data_Type": "Float",
+            "Origin": "Derived",
+            "Unit": "Log-return units"
+        },
+        {
+            "Variable": "Volume",
+            "Description": "Provider-reported volume, when meaningful",
+            "Data_Type": "Numeric",
+            "Origin": "Provider",
+            "Unit": "Provider-defined"
+        }
+    ],
+    "file_inventory": [
+        {
+            "Category": "Raw data",
+            "File_Name": "000001_SS_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/000001_SS_daily_2010_2025.csv",
+            "File_Size_Bytes": 398836,
+            "SHA256": "f7c221e938d097f44549564eecd457b4c379a31f1960bc7b09b8bdea5e1197ac",
+            "Last_Modified_UTC": "2026-12-19T17:56:48+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "AXJO_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/AXJO_daily_2010_2025.csv",
+            "File_Size_Bytes": 358930,
+            "SHA256": "304dc06f7ec599e7a2c7eb481207dcc12a4a57da953499ee6285b64c6d36a582",
+            "Last_Modified_UTC": "2026-12-19T17:56:49+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "BVSP_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/BVSP_daily_2010_2025.csv",
+            "File_Size_Bytes": 241817,
+            "SHA256": "fcfca9b33e6056d4ec34247cb2f03372d7685d594a3e638802b956b783ab0bed",
+            "Last_Modified_UTC": "2026-12-19T17:56:51+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "FTSE_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/FTSE_daily_2010_2025.csv",
+            "File_Size_Bytes": 379256,
+            "SHA256": "7b65443a542f09528ec882b379e2617843836c088a5ec0f813d26a5e62ac5021",
+            "Last_Modified_UTC": "2026-12-19T17:56:43+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "GDAXI_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/GDAXI_daily_2010_2025.csv",
+            "File_Size_Bytes": 399256,
+            "SHA256": "a26713d2fe2a4047400a35028522f09936f44059f808f3bded3f54afb803ab0c",
+            "Last_Modified_UTC": "2026-12-19T17:56:44+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "GSPC_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/GSPC_daily_2010_2025.csv",
+            "File_Size_Bytes": 427569,
+            "SHA256": "27b063be48a9bf7ea6ebbd703a6ec518a9a9d3d2b63289dc022168a1325b64f2",
+            "Last_Modified_UTC": "2026-12-19T17:56:41+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "N225_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/N225_daily_2010_2025.csv",
+            "File_Size_Bytes": 372593,
+            "SHA256": "6f2260bf9c51d9f827abca42cec01f2e21ae48a814ae545486a7756ca7d993b0",
+            "Last_Modified_UTC": "2026-12-19T17:56:45+00:00"
+        },
+        {
+            "Category": "Raw data",
+            "File_Name": "NSEI_daily_2010_2025.csv",
+            "Relative_Path": "data/raw/NSEI_daily_2010_2025.csv",
+            "File_Size_Bytes": 351759,
+            "SHA256": "7c5019b91d2917b9a788659d39df73aa89775b414271f8cc7c7ffffcdb16afb7",
+            "Last_Modified_UTC": "2026-12-19T17:56:47+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "000001_SS_processed_prices.csv",
+            "Relative_Path": "data/processed/000001_SS_processed_prices.csv",
+            "File_Size_Bytes": 170654,
+            "SHA256": "199ecceef7e69891f9e6c64f26756ab40bb9c082cc2f245cec572a0526b4746d",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "000001_SS_processed_returns.csv",
+            "Relative_Path": "data/processed/000001_SS_processed_returns.csv",
+            "File_Size_Bytes": 272796,
+            "SHA256": "58a8db6472ba6a4a7410d42dc4adaa24d852fb61e2abbe0aecf0537861590953",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_AXJO_processed_prices.csv",
+            "Relative_Path": "data/processed/_AXJO_processed_prices.csv",
+            "File_Size_Bytes": 167881,
+            "SHA256": "7c9d0606081dab8b0893d3c334e32c69cb3bbadaba05ba36a40a8eda0202edec",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_AXJO_processed_returns.csv",
+            "Relative_Path": "data/processed/_AXJO_processed_returns.csv",
+            "File_Size_Bytes": 284158,
+            "SHA256": "b1d0fb657685ef11a202edac8feada6417efefd813b39561ed546ae6512cf3f6",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_BVSP_processed_prices.csv",
+            "Relative_Path": "data/processed/_BVSP_processed_prices.csv",
+            "File_Size_Bytes": 128346,
+            "SHA256": "7b38fdc98b10d3deeddb31bcd1b15df63685a8a523e2e92767fc620950a28aef",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_BVSP_processed_returns.csv",
+            "Relative_Path": "data/processed/_BVSP_processed_returns.csv",
+            "File_Size_Bytes": 265836,
+            "SHA256": "a988a9e13f80d2953ca3c712ee3a39f6678e94c12d83f9be4208d47848cf07b3",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_FTSE_processed_prices.csv",
+            "Relative_Path": "data/processed/_FTSE_processed_prices.csv",
+            "File_Size_Bytes": 187934,
+            "SHA256": "2b105b69ccf630068f4fb20fcfd1e46ccbeffbaaaa7879386162d4152838bf5d",
+            "Last_Modified_UTC": "2026-12-20T12:34:57+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_FTSE_processed_returns.csv",
+            "Relative_Path": "data/processed/_FTSE_processed_returns.csv",
+            "File_Size_Bytes": 304440,
+            "SHA256": "0bd8d48f0bb612e705bb5ca2c38ce5dd9c87ae5c39f8992336901e8613abeb27",
+            "Last_Modified_UTC": "2026-12-20T12:34:57+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_GDAXI_processed_prices.csv",
+            "Relative_Path": "data/processed/_GDAXI_processed_prices.csv",
+            "File_Size_Bytes": 168753,
+            "SHA256": "e0b3d8ab3adb965649c7d0e3d33cc7307c1a5b34d980a2a485558d749ba26c20",
+            "Last_Modified_UTC": "2026-12-20T12:34:57+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_GDAXI_processed_returns.csv",
+            "Relative_Path": "data/processed/_GDAXI_processed_returns.csv",
+            "File_Size_Bytes": 281034,
+            "SHA256": "bd90b331a5983a266082e5ca862044ec1ac21d52176dff59ba910d19a9e699fe",
+            "Last_Modified_UTC": "2026-12-20T12:34:57+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_GSPC_processed_prices.csv",
+            "Relative_Path": "data/processed/_GSPC_processed_prices.csv",
+            "File_Size_Bytes": 192588,
+            "SHA256": "bef30d7fdc4853eb4261dfdd17d8abf95175ab10034d097c76c27c76bb536ff5",
+            "Last_Modified_UTC": "2026-12-20T12:34:57+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_GSPC_processed_returns.csv",
+            "Relative_Path": "data/processed/_GSPC_processed_returns.csv",
+            "File_Size_Bytes": 299290,
+            "SHA256": "844398498ebb64eb6560886fd553e9014076a1855372542e9ae776c449f734be",
+            "Last_Modified_UTC": "2026-12-20T12:34:57+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_N225_processed_prices.csv",
+            "Relative_Path": "data/processed/_N225_processed_prices.csv",
+            "File_Size_Bytes": 148475,
+            "SHA256": "86157f3d1b50fa4926e28cbcd3db2d1bf1a4c3ee25e094fe8c7798e075c36daa",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_N225_processed_returns.csv",
+            "Relative_Path": "data/processed/_N225_processed_returns.csv",
+            "File_Size_Bytes": 258635,
+            "SHA256": "eb7128e976d44d532549d211bbe89aced2393e13392e4ef2a481c4cd1d2b9fc0",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_NSEI_processed_prices.csv",
+            "Relative_Path": "data/processed/_NSEI_processed_prices.csv",
+            "File_Size_Bytes": 147178,
+            "SHA256": "4373d028437a22463975a1babcbb41a06a4723ab3673534b6c5856519bf54470",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "_NSEI_processed_returns.csv",
+            "Relative_Path": "data/processed/_NSEI_processed_returns.csv",
+            "File_Size_Bytes": 260419,
+            "SHA256": "05a9119676d837b376b6c53145e119d24f97c07d593836703f7ae609e34f680d",
+            "Last_Modified_UTC": "2026-12-20T12:34:58+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "000001_SS_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/000001_SS_cleaned_returns.csv",
+            "File_Size_Bytes": 255363,
+            "SHA256": "63bbfae4a6f185cd3890aa6f3709ba68a0f87cb4322298f561b1250d875e3370",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "AXJO_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/AXJO_cleaned_returns.csv",
+            "File_Size_Bytes": 265380,
+            "SHA256": "e674be75adb0d8982171af849be64707e1289a02dfc51633b78eeec347b07ad0",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "BVSP_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/BVSP_cleaned_returns.csv",
+            "File_Size_Bytes": 248749,
+            "SHA256": "feaf545e8b21e3152b77613f5f1bf8f9f19eba6ca7e9505b580954c1dc7e839c",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "FTSE_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/FTSE_cleaned_returns.csv",
+            "File_Size_Bytes": 285617,
+            "SHA256": "b9b2f6254b2e230e4a6c0cc366fa32a7d836f69760ff11857166e78b0766e8e8",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "GDAXI_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/GDAXI_cleaned_returns.csv",
+            "File_Size_Bytes": 262854,
+            "SHA256": "9751ecfceea6c541d5dab445c9ca678b8347f5dbafb7830d9302d8e8aa40195e",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "GSPC_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/GSPC_cleaned_returns.csv",
+            "File_Size_Bytes": 280714,
+            "SHA256": "e589c2a1e6630f0be4e3fe1b85c5bc0724f6267d493b5b56893833947385ce42",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "N225_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/N225_cleaned_returns.csv",
+            "File_Size_Bytes": 241548,
+            "SHA256": "eb7663ea76eb65d7ad87b6e69b487247655253e614d4e0670a53e6c4f6c5d96f",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "NSEI_cleaned_returns.csv",
+            "Relative_Path": "data/processed/cleaned_returns/NSEI_cleaned_returns.csv",
+            "File_Size_Bytes": 242553,
+            "SHA256": "311dd4aec5ac7341fa97a6706b2f0a3856c23ab9bc383d7046e0fa1e1c2ee73c",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "mfdl03_all_markets_cleaned_returns.csv",
+            "Relative_Path": "data/processed/mfdl03_all_markets_cleaned_returns.csv",
+            "File_Size_Bytes": 2082463,
+            "SHA256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+            "Last_Modified_UTC": "2026-12-20T12:36:50+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "mfdl03_all_markets_processed_prices.csv",
+            "Relative_Path": "data/processed/mfdl03_all_markets_processed_prices.csv",
+            "File_Size_Bytes": 1311627,
+            "SHA256": "99a567b4aaff3fab26f0812c905bb83d7ff3fa9786716fb0284ffdbccd60e331",
+            "Last_Modified_UTC": "2026-12-20T12:34:59+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "mfdl03_all_markets_processed_returns.csv",
+            "Relative_Path": "data/processed/mfdl03_all_markets_processed_returns.csv",
+            "File_Size_Bytes": 2226293,
+            "SHA256": "371e9b20adf6ccf6515fb038f7d9514ddd8169b8e8c76bd007815e7337b107af",
+            "Last_Modified_UTC": "2026-12-20T12:34:59+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "mfdl03_cross_market_common_date_panel.csv",
+            "Relative_Path": "data/processed/mfdl03_cross_market_common_date_panel.csv",
+            "File_Size_Bytes": 1016214,
+            "SHA256": "be70320403d088c759e368d2f7beec8554669597f2971b97d08ba1807d19bc6b",
+            "Last_Modified_UTC": "2026-12-20T12:37:48+00:00"
+        },
+        {
+            "Category": "Processed data",
+            "File_Name": "mfdl03_cross_market_union_calendar_panel.csv",
+            "Relative_Path": "data/processed/mfdl03_cross_market_union_calendar_panel.csv",
+            "File_Size_Bytes": 1283138,
+            "SHA256": "256e5a4bcacb6c0e0677370c2b9b1713b8797f61abba313954f56a84c6041db1",
+            "Last_Modified_UTC": "2026-12-20T12:37:48+00:00"
+        }
+    ],
+    "governance_principles": {
+        "raw_data_preserved": true,
+        "transformations_documented": true,
+        "checksums_recorded": true,
+        "missing_values_artificially_filled": false,
+        "extreme_returns_automatically_removed": false,
+        "provider_terms_must_be_respected": true
+    },
+    "status": "COMPLETED"
+}

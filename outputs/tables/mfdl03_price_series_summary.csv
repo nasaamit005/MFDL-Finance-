@@ -1,0 +1,9 @@
+Country,Ticker,Raw_File,Price_Observations,Invalid_Prices,First_Date,Last_Date,Selected_Price_Field,Price_Status
+United States,^GSPC,GSPC_daily_2010_2025.csv,4023,0,2010-01-05,2025-12-31,Close,PASS
+United Kingdom,^FTSE,FTSE_daily_2010_2025.csv,4038,0,2010-01-05,2025-12-31,Close,PASS
+Germany,^GDAXI,GDAXI_daily_2010_2025.csv,4058,0,2010-01-05,2025-12-30,Close,PASS
+Japan,^N225,N225_daily_2010_2025.csv,3912,0,2010-01-05,2025-12-30,Close,PASS
+India,^NSEI,NSEI_daily_2010_2025.csv,3928,0,2010-01-05,2025-12-31,Close,PASS
+China,000001.SS,000001_SS_daily_2010_2025.csv,3881,0,2010-01-05,2025-12-31,Close,PASS
+Australia,^AXJO,AXJO_daily_2010_2025.csv,4036,0,2010-01-05,2025-12-31,Close,PASS
+Brazil,^BVSP,BVSP_daily_2010_2025.csv,3964,0,2010-01-05,2025-12-30,Close,PASS

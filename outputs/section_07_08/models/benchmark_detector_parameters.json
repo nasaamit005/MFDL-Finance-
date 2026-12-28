@@ -1,0 +1,48 @@
+{
+    "section": "7.8",
+    "section_name": "Benchmark Comparison of Regime Detection Methods",
+    "methods": [
+        "Wasserstein",
+        "Mean",
+        "Volatility",
+        "Joint_Moments"
+    ],
+    "alpha": 0.05,
+    "threshold_quantile": 0.95,
+    "tail_probability": 0.1,
+    "synthetic_scenarios": {
+        "Unperturbed": {
+            "type": "none",
+            "magnitude": 0.0
+        },
+        "Location_0.5": {
+            "type": "location",
+            "magnitude": 0.5
+        },
+        "Location_1.0": {
+            "type": "location",
+            "magnitude": 1.0
+        },
+        "Scale_1.5": {
+            "type": "scale",
+            "magnitude": 1.5
+        },
+        "Scale_2.0": {
+            "type": "scale",
+            "magnitude": 2.0
+        },
+        "Lower_Tail_0.5": {
+            "type": "tail",
+            "magnitude": 0.5
+        },
+        "Lower_Tail_1.0": {
+            "type": "tail",
+            "magnitude": 1.0
+        }
+    },
+    "calibration": "Market-specific historical calibration sample",
+    "evaluation": "Fixed-threshold chronological evaluation",
+    "moment_estimation": "Equally weighted empirical quantile grid",
+    "ground_truth_available": false,
+    "interpretation": "Alarm rates and synthetic sensitivity are not real-world detection accuracy."
+}

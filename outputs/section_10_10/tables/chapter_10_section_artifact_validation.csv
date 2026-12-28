@@ -1,0 +1,10 @@
+section,output_directory,directory_exists,file_count,nonempty_file_count,artifact_status,validation_status
+10_01,outputs/section_10_01,True,10,10,ARTIFACTS AVAILABLE,PASS
+10_02,outputs/section_10_02,True,8,8,ARTIFACTS AVAILABLE,PASS
+10_03,outputs/section_10_03,True,18,18,ARTIFACTS AVAILABLE,PASS
+10_04,outputs/section_10_04,True,14,14,ARTIFACTS AVAILABLE,PASS
+10_05,outputs/section_10_05,True,13,13,ARTIFACTS AVAILABLE,PASS
+10_06,outputs/section_10_06,True,10,10,ARTIFACTS AVAILABLE,PASS
+10_07,outputs/section_10_07,True,7,7,ARTIFACTS AVAILABLE,PASS
+10_08,outputs/section_10_08,True,16,16,ARTIFACTS AVAILABLE,PASS
+10_09,outputs/section_10_09,True,8,8,ARTIFACTS AVAILABLE,PASS

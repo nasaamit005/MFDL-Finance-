@@ -1,0 +1,1 @@
+sample,market_i,market_j,n_months,n_joint,n_only_i,n_only_j,n_neither,probability_i,probability_j,joint_probability,jaccard,phi,lift,permutation_p,null_abs_phi_q95,n_circular_shifts,adjusted_p,significant,positive_significant

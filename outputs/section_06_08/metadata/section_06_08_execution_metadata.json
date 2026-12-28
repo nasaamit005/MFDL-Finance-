@@ -1,0 +1,60 @@
+{
+  "project": "MFDL-Finance",
+  "section": "6.8",
+  "section_name": "Distributional Regime Forecasting and Predictive Modelling",
+  "execution_timestamp_utc": "2026-12-21T10:03:49.520211+00:00",
+  "forecast_horizon": "One rolling-window step",
+  "forecast_protocol": "Fixed calibration parameters; sequential one-step forecasts",
+  "number_of_regimes": 3,
+  "number_of_markets": 8,
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "smoothing_alpha": 0.5,
+  "persistence_probability": 0.9,
+  "bootstrap_repetitions": 1999,
+  "bootstrap_block_length": 12,
+  "bootstrap_sensitivity_blocks": [
+    6,
+    12,
+    24
+  ],
+  "random_seed": 6808,
+  "models": [
+    "Market_Markov",
+    "Pooled_Markov",
+    "Persistence",
+    "Unconditional"
+  ],
+  "metrics": [
+    "Multiclass Brier score",
+    "Logarithmic loss",
+    "Classification accuracy",
+    "Brier skill score"
+  ],
+  "aggregation": "Equal-market-weighted",
+  "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_05/tables/regime_state_assignments.csv",
+  "input_sha256": "ba7fc647f6f49422e5b944608859a58fd0a11c06b6f505589f13b3d091e16efd",
+  "source_metadata_sha256": "77f855812b0befddcf3315625ade4dcc2331ef7d7b25445d5db61dacd85b27e2",
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "plotly_version": "5.24.1",
+  "forecast_records": 2276,
+  "elapsed_seconds": 14.536874508999972,
+  "limitations": [
+    "Overlapping rolling windows",
+    "First-order Markov assumption",
+    "Conditional bootstrap uncertainty",
+    "No cross-market dependence adjustment",
+    "No evaluation-based model refitting"
+  ]
+}

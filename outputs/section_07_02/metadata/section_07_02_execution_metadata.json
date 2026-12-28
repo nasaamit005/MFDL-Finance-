@@ -1,0 +1,38 @@
+{
+  "project": "MFDL-Finance",
+  "chapter": "07",
+  "section": "7.2",
+  "section_name": "Wasserstein-Based Structural Change Detection",
+  "execution_timestamp_utc": "2026-12-21T10:34:14.403140+00:00",
+  "python_version": "3.13.18",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "number_of_embeddings": 1425,
+  "quantile_dimensions": 256,
+  "number_of_markets": 8,
+  "number_of_detection_rows": 3627,
+  "number_of_threshold_specifications": 24,
+  "number_of_evaluation_events": 214,
+  "block_lengths": [
+    3,
+    6,
+    12
+  ],
+  "primary_block": 6,
+  "threshold_quantile": 0.95,
+  "skipped_specifications": [],
+  "runtime_seconds": 16.031,
+  "input_artifacts": [
+    "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz",
+    "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_01/tables/rolling_distribution_statistics.csv",
+    "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_02/tables/all_change_scores.csv",
+    "/content/drive/MyDrive/MFDL-Finance/outputs/section_07_01/tables/integrated_regime_detection_panel.csv"
+  ],
+  "limitations": [
+    "Overlapping rolling return distributions",
+    "Serial dependence in detection statistics",
+    "Threshold exceedances are not confirmed breaks",
+    "No formal false-alarm probability guarantee",
+    "Block aggregation introduces detection latency"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_04",
+    "section": "4.6",
+    "title": "Empirical Distribution Comparison Across Financial Markets",
+    "execution_timestamp_utc": "2026-12-20T18:19:09.322861+00:00",
+    "input_file": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_cleaned_returns.csv",
+    "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+    "observations": 31832,
+    "number_of_markets": 8,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "date_start": "2010-01-06",
+    "date_end": "2025-12-31",
+    "quantile_grid_points": 1001,
+    "distance_metrics": [
+        "wasserstein_1",
+        "wasserstein_2_approx",
+        "ks_statistic",
+        "energy_distance"
+    ],
+    "wasserstein_2_method": "Numerical approximation using a common empirical quantile grid.",
+    "standardisation": "Market-specific sample mean and sample standard deviation.",
+    "validation": {
+        "finite_raw_returns": true,
+        "finite_standardised_returns": true,
+        "pairwise_raw_distances_finite": true,
+        "pairwise_standardised_distances_finite": true,
+        "distance_matrices_symmetric": true,
+        "distance_matrix_diagonals_zero": true,
+        "all_expected_outputs_exist": true
+    },
+    "outputs": [
+        "outputs/tables/mfdl04_section46_empirical_quantile_profiles.csv",
+        "outputs/tables/mfdl04_section46_pairwise_distributional_distances.csv",
+        "outputs/tables/mfdl04_section46_standardised_distributional_distances.csv",
+        "outputs/tables/mfdl04_section46_market_similarity_summary.csv",
+        "outputs/tables/mfdl04_section46_closest_and_most_distant_pairs.csv",
+        "outputs/figures/mfdl04_461_empirical_cdf_comparison.png",
+        "outputs/figures/mfdl04_462_raw_quantile_profiles.png",
+        "outputs/figures/mfdl04_463_standardised_quantile_profiles.png",
+        "outputs/figures/mfdl04_464_wasserstein1_distance_heatmap.png",
+        "outputs/figures/mfdl04_465_standardised_wasserstein2_heatmap.png",
+        "outputs/figures/interactive/mfdl04_466_interactive_empirical_cdfs.html",
+        "outputs/figures/interactive/mfdl04_467_interactive_raw_quantiles.html",
+        "outputs/figures/interactive/mfdl04_468_interactive_standardised_quantiles.html",
+        "outputs/figures/interactive/mfdl04_469_interactive_wasserstein1_heatmap.html",
+        "outputs/figures/interactive/mfdl04_470_interactive_standardised_wasserstein2_heatmap.html"
+    ],
+    "status": "COMPLETED"
+}

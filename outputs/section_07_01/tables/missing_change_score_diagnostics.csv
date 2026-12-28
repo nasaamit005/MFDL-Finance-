@@ -1,0 +1,9 @@
+market,window_end,sample,regime,threshold,score_merge_status,is_first_window
+Australia,2011-01-05,calibration,0,,both,True
+Brazil,2011-01-11,calibration,1,,both,True
+China,2011-01-20,calibration,1,,both,True
+Germany,2010-12-28,calibration,1,,both,True
+India,2011-01-06,calibration,1,,both,True
+Japan,2011-01-19,calibration,1,,both,True
+United Kingdom,2011-01-04,calibration,1,,both,True
+United States,2011-01-04,calibration,1,,both,True

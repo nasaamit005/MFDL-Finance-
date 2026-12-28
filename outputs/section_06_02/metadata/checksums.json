@@ -1,0 +1,17 @@
+{
+    "figures/Australia_change_detection.png": "a60d9401a285725a1d34d4ff74d42cfe90fb0d2bc8eb2e1e8c0c2b41366681cf",
+    "figures/Brazil_change_detection.png": "726707569a47fffb54fda33160b8af5a140552c1a8f7e07f97106f9c1e87c86a",
+    "figures/China_change_detection.png": "bd6dd6ab9b7acf073fdf87aae1d9d3c15dbbfa170de938cfe1eddf3887ecb75a",
+    "figures/Germany_change_detection.png": "4a381dde354f1d74398619fbb1cf746141d4f382312813d5de4d0c3913834fef",
+    "figures/India_change_detection.png": "4c33e0ffb72480b3373fa77bb1688f4567d8bf42165c7cddabcf532d7ce531c0",
+    "figures/Japan_change_detection.png": "7598b4ff95bdaf1c09f96ea5b90f789d8cd73c600cca7b9d1a62f545b1db2dd9",
+    "figures/United_Kingdom_change_detection.png": "4017790cc7002bc8fa0f2fe7c733bf1a14e7b524269a7a2e246e963bdcf56217",
+    "figures/United_States_change_detection.png": "ac8684db0ad5b007a72aabd278d2ff6a9e7888d048f7c0ab7bb04a5f24a9b372",
+    "figures/interactive_detection_dashboard.html": "25dd1d365587151ee7d0a12b6c5c69cca97643eaa102f839a57f2a6984e4b7be",
+    "metadata/execution_metadata.json": "cecc7307d775e8e79976eb5368b79671ac501780359c7f605f2b3fdb499d5eb7",
+    "tables/all_change_scores.csv": "072d644f16947d1177489f94ad3681ea76491fc817ff5e906a1871c077af6eda",
+    "tables/candidate_change_events.csv": "a13025f3c70535c355b686e53242217f9e3663b4223291614f96992c8aa00325",
+    "tables/evaluation_summary.csv": "d596f877d1c96e824f44c6b3d05b97381f60f63adced47fc37f9e898dd5e3a4a",
+    "tables/score_diagnostics.csv": "de6fd5fdf7fd183c575f613129ec637dad17fd76e264cb713d3b2037f479c93e",
+    "tables/threshold_calibration.csv": "da8d2d3ec0e1f6f1f10966273cbd2f10e075e319635016b84dc8ac828af95f98"
+}

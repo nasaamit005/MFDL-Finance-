@@ -1,0 +1,32 @@
+{
+    "project": "MFDL-Finance",
+    "section": "9.1",
+    "created_utc": "2026-12-22T13:26:51.886293+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "random_seed": 42,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "panel_observations": 31832,
+    "forecast_observations": 142080,
+    "start_date": "2010-01-06",
+    "end_date": "2025-12-31",
+    "verification_checks": 51,
+    "all_checks_passed": true,
+    "input_files": {
+        "data/processed/mfdl03_all_markets_cleaned_returns.csv": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+        "outputs/section_08_01/tables/integrated_volatility_modelling_panel.csv": "8c620b334f66db6c68360ca314ce1142502b0aba07a06d4e074a30cda153d245",
+        "outputs/section_08_07/tables/dynamic_volatility_forecasts.csv": "24cf2200fe17ec0f9ac8e709cbb71331eb8abbc23f7e472da651a2ba93a55b26",
+        "outputs/section_06_05/tables/regime_state_assignments.csv": "ba7fc647f6f49422e5b944608859a58fd0a11c06b6f505589f13b3d091e16efd"
+    }
+}

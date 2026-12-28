@@ -1,0 +1,38 @@
+{
+    "project": "MFDL-Finance",
+    "chapter": 9,
+    "section": "9.2",
+    "model": "Historical Value-at-Risk",
+    "model_type": "Non-parametric historical simulation",
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+    ],
+    "primary_confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "forecast_horizons": [
+        1,
+        5,
+        21
+    ],
+    "strategies": [
+        "Fixed",
+        "Rolling"
+    ],
+    "rolling_window": 504,
+    "quantile_method": "inverted_cdf",
+    "loss_convention": "loss = -return",
+    "exceedance_definition": "realized_loss > forecast_var",
+    "fixed_estimation": "Eligible calibration observations only",
+    "rolling_estimation": "Most recent fully realized historical horizon-specific losses",
+    "information_constraint": "historical target end <= forecast origin",
+    "multi_period_loss": "Sum of future negative returns",
+    "comparison_sample": "Common forecast origins across strategies",
+    "random_seed": 42,
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+    "input_sha256": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86"
+}

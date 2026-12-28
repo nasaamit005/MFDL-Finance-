@@ -1,0 +1,6 @@
+Sequence,Section,Transformation,Input,Output,Policy
+1,3.4,Historical data acquisition,External provider data,data/raw/,Preserve original downloaded observations
+2,3.5,Raw data integrity validation,data/raw/,Quality diagnostic reports,No modification of raw files
+3,3.6,Price selection and return calculation,Raw closing price,Processed prices and returns,Close selected; no price interpolation
+4,3.7,Conservative return cleaning,Processed return datasets,Cleaned return datasets,Preserve genuine extreme observations
+5,3.8,Cross-market calendar alignment,Cleaned native market calendars,Union and common-date panels,No artificial returns or forward filling

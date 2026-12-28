@@ -1,0 +1,43 @@
+market,sample,regime,eligible_spells,observed_terminations,right_censored_spells,mean_observed_duration,median_survival_duration,rmst_12,maximum_followup
+Australia,calibration,0,2,1,1,38.0,36.0,12.0,40
+Australia,calibration,1,2,2,0,12.0,12.0,12.0,12
+Australia,evaluation,0,2,1,1,26.5,17.0,12.0,36
+Australia,evaluation,1,2,2,0,2.5,2.0,2.5,3
+Australia,evaluation,2,1,1,0,12.0,12.0,12.0,12
+Brazil,calibration,1,3,2,1,19.666666666666668,25.0,8.333333333333336,33
+Brazil,calibration,2,3,3,0,12.333333333333334,13.0,11.666666666666666,13
+Brazil,evaluation,0,1,0,1,22.0,,12.0,22
+Brazil,evaluation,1,1,1,0,33.0,33.0,12.0,33
+Brazil,evaluation,2,1,1,0,14.0,14.0,12.0,14
+China,calibration,0,2,2,0,11.5,5.0,8.5,18
+China,calibration,1,3,2,1,8.0,6.0,6.999999999999999,15
+China,calibration,2,1,1,0,17.0,17.0,12.0,17
+China,evaluation,0,3,2,1,9.666666666666666,9.0,10.5,18
+China,evaluation,1,2,2,0,11.0,10.0,11.0,12
+Germany,calibration,0,4,3,1,12.25,16.0,9.5,20
+Germany,calibration,1,5,5,0,6.8,8.0,6.600000000000001,13
+Germany,calibration,2,2,2,0,10.0,8.0,10.0,12
+Germany,evaluation,0,2,2,0,12.0,4.0,8.0,20
+Germany,evaluation,1,4,3,1,8.75,7.0,8.0,18
+Germany,evaluation,2,1,1,0,12.0,12.0,12.0,12
+India,calibration,0,3,2,1,19.666666666666668,11.0,10.333333333333332,40
+India,calibration,1,2,2,0,12.0,12.0,12.0,12
+India,evaluation,0,2,1,1,19.5,5.0,8.5,34
+India,evaluation,1,3,3,0,6.0,5.0,5.999999999999998,12
+India,evaluation,2,1,1,0,12.0,12.0,12.0,12
+Japan,calibration,0,1,1,0,15.0,15.0,12.0,15
+Japan,calibration,1,4,3,1,15.5,20.0,10.0,24
+Japan,calibration,2,3,3,0,8.666666666666666,11.0,8.66666666666667,12
+Japan,evaluation,0,1,1,0,4.0,4.0,4.0,4
+Japan,evaluation,1,4,3,1,11.25,7.0,7.875,30
+Japan,evaluation,2,2,2,0,9.5,9.0,9.5,10
+United Kingdom,calibration,0,3,2,1,24.333333333333332,34.0,9.000000000000002,36
+United Kingdom,calibration,1,2,2,0,15.5,14.0,12.0,17
+United Kingdom,evaluation,0,2,1,1,22.5,10.0,11.0,35
+United Kingdom,evaluation,1,3,3,0,4.666666666666667,5.0,4.666666666666666,8
+United Kingdom,evaluation,2,1,1,0,11.0,11.0,11.0,11
+United States,calibration,0,5,4,1,15.4,5.0,8.0,39
+United States,calibration,1,4,4,0,6.5,3.0,6.0,14
+United States,evaluation,0,2,2,0,13.5,10.0,11.0,17
+United States,evaluation,1,5,4,1,5.6,7.0,,9
+United States,evaluation,2,2,2,0,7.5,3.0,7.5,12

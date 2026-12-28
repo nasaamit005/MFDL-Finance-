@@ -1,0 +1,119 @@
+market,sample,run_id,regime,start_date,end_date,duration_windows,left_boundary,right_boundary,mean_daily_volatility
+Australia,calibration,1,0,2011-02-04,2011-09-07,8,True,False,0.009226573887355
+Australia,calibration,2,1,2011-10-07,2012-09-12,12,False,False,0.012124707258525
+Australia,calibration,3,0,2012-10-11,2015-09-09,36,False,False,0.007486641303358888
+Australia,calibration,4,1,2015-10-08,2016-09-07,12,False,False,0.011051647181725001
+Australia,calibration,5,0,2016-10-06,2020-01-07,40,False,True,0.00698225397594025
+Australia,evaluation,1,0,2020-02-06,2020-03-06,2,True,False,0.007309285464505
+Australia,evaluation,2,2,2020-04-06,2021-03-04,12,False,False,0.01835547214815
+Australia,evaluation,3,1,2021-04-06,2021-05-05,2,False,False,0.0109948599771
+Australia,evaluation,4,0,2021-06-03,2022-09-30,17,False,False,0.008363676035175294
+Australia,evaluation,5,1,2022-10-31,2022-12-30,3,False,False,0.010169274777833333
+Australia,evaluation,6,0,2023-02-01,2025-12-24,36,False,True,0.0077815302506202754
+Brazil,calibration,1,1,2011-02-10,2011-10-13,9,True,False,0.0124979774911
+Brazil,calibration,2,2,2011-11-14,2012-09-19,11,False,False,0.015992938395099996
+Brazil,calibration,3,1,2012-10-19,2014-11-04,25,False,False,0.013198634723295999
+Brazil,calibration,4,2,2014-12-04,2015-12-14,13,False,False,0.01606561456673077
+Brazil,calibration,5,1,2016-01-18,2016-01-18,1,False,False,0.0145812707855
+Brazil,calibration,6,2,2016-02-19,2017-02-20,13,False,False,0.016747306199884616
+Brazil,calibration,7,1,2017-03-23,2019-12-10,33,False,True,0.013080083891796969
+Brazil,evaluation,1,1,2020-01-14,2020-02-12,2,True,False,0.01125686598425
+Brazil,evaluation,2,2,2020-03-16,2021-04-26,14,False,False,0.026114318506278572
+Brazil,evaluation,3,1,2021-05-25,2024-02-02,33,False,False,0.012858815091242424
+Brazil,evaluation,4,0,2024-03-06,2025-12-05,22,False,True,0.00897867913217182
+China,calibration,1,1,2011-02-25,2014-06-12,39,True,False,0.011761898109510255
+China,calibration,2,0,2014-07-11,2014-11-14,5,False,False,0.009139635340856
+China,calibration,3,1,2014-12-15,2015-05-25,6,False,False,0.012765246392666666
+China,calibration,4,2,2015-06-24,2016-11-09,17,False,False,0.022537118408135295
+China,calibration,5,1,2016-12-08,2017-02-14,3,False,False,0.013426874935566666
+China,calibration,6,0,2017-03-15,2018-08-27,18,False,False,0.007151446671270555
+China,calibration,7,1,2018-09-26,2019-12-17,15,False,True,0.012712851137279999
+China,evaluation,1,1,2020-01-16,2021-07-09,18,True,False,0.012085911235949997
+China,evaluation,2,0,2021-08-09,2022-04-21,9,False,False,0.009209024709537779
+China,evaluation,3,1,2022-05-25,2023-03-03,10,False,False,0.010832072777549998
+China,evaluation,4,0,2023-04-03,2024-09-20,18,False,False,0.008395032255349998
+China,evaluation,5,1,2024-10-28,2025-10-10,12,False,False,0.012337628166283332
+China,evaluation,6,0,2025-11-10,2025-12-09,2,False,True,0.00899615422659
+Germany,calibration,1,1,2011-01-27,2011-05-27,5,True,False,0.011074130857019998
+Germany,calibration,2,0,2011-06-27,2011-07-26,2,False,False,0.009867728513385
+Germany,calibration,3,1,2011-08-24,2011-09-22,2,False,False,0.0135791002309
+Germany,calibration,4,2,2011-10-24,2012-09-17,12,False,False,0.01817587094288333
+Germany,calibration,5,1,2012-10-17,2013-07-19,10,False,False,0.01173958620759
+Germany,calibration,6,0,2013-08-19,2014-11-17,16,False,False,0.009244732646691874
+Germany,calibration,7,1,2014-12-16,2015-12-16,13,False,False,0.012519139276784616
+Germany,calibration,8,2,2016-01-20,2016-08-17,8,False,False,0.0157844708706875
+Germany,calibration,9,1,2016-09-15,2017-04-12,8,False,False,0.0127287290739
+Germany,calibration,10,0,2017-05-16,2018-12-11,20,False,False,0.008046851896991999
+Germany,calibration,11,1,2019-01-16,2019-01-16,1,False,False,0.00997276868533
+Germany,calibration,12,0,2019-02-14,2019-12-12,11,False,True,0.009566449581838181
+Germany,evaluation,1,0,2020-01-17,2020-02-17,2,True,False,0.00860912578074
+Germany,evaluation,2,1,2020-03-17,2020-03-17,1,False,False,0.0143770836158
+Germany,evaluation,3,2,2020-04-17,2021-03-16,12,False,False,0.019730459633374997
+Germany,evaluation,4,1,2021-04-16,2021-10-12,7,False,False,0.011664637757742857
+Germany,evaluation,5,0,2021-11-10,2022-02-09,4,False,False,0.0091032904528475
+Germany,evaluation,6,1,2022-03-10,2023-08-01,18,False,False,0.0130453014645
+Germany,evaluation,7,0,2023-08-30,2025-03-26,20,False,False,0.007833981768880002
+Germany,evaluation,8,1,2025-04-28,2025-12-19,9,False,True,0.01121001559687778
+India,calibration,1,1,2011-02-07,2012-12-04,22,True,False,0.012051384194890907
+India,calibration,2,0,2013-01-04,2013-08-06,8,False,False,0.00896048702202875
+India,calibration,3,1,2013-09-06,2014-08-20,12,False,False,0.011142697725658332
+India,calibration,4,0,2014-09-19,2015-08-05,11,False,False,0.008703630482389093
+India,calibration,5,1,2015-09-03,2016-08-18,12,False,False,0.010492179038841665
+India,calibration,6,0,2016-09-20,2020-01-22,40,False,True,0.00769515193038825
+India,evaluation,1,0,2020-02-20,2020-02-20,1,True,False,0.00889494630234
+India,evaluation,2,1,2020-03-24,2020-03-24,1,False,False,0.0163040969679
+India,evaluation,3,2,2020-04-28,2021-03-30,12,False,False,0.019431463141141667
+India,evaluation,4,1,2021-05-03,2021-09-01,5,False,False,0.01097516789746
+India,evaluation,5,0,2021-10-01,2022-02-02,5,False,False,0.009793993272022
+India,evaluation,6,1,2022-03-04,2023-02-07,12,False,False,0.010738203268343334
+India,evaluation,7,0,2023-03-09,2025-12-31,34,False,True,0.007894048904202648
+Japan,calibration,1,1,2011-02-18,2011-02-18,1,True,False,0.0128578215281
+Japan,calibration,2,2,2011-03-22,2011-05-25,3,False,False,0.01567054970593333
+Japan,calibration,3,1,2011-06-23,2013-06-10,24,False,False,0.012760590762391666
+Japan,calibration,4,2,2013-07-09,2014-05-21,11,False,False,0.01670498873089091
+Japan,calibration,5,1,2014-06-19,2016-02-05,20,False,False,0.01254328373104
+Japan,calibration,6,2,2016-03-08,2017-02-16,12,False,False,0.017173765571333332
+Japan,calibration,7,1,2017-03-17,2017-06-20,4,False,False,0.013079569228975
+Japan,calibration,8,0,2017-07-20,2018-09-27,15,False,False,0.008974501802109335
+Japan,calibration,9,1,2018-10-29,2019-12-16,14,False,True,0.011217564857871431
+Japan,evaluation,1,0,2020-01-21,2020-02-20,2,True,False,0.008909710444744999
+Japan,evaluation,2,1,2020-03-24,2020-05-27,3,False,False,0.013885928372
+Japan,evaluation,3,2,2020-06-25,2021-03-05,9,False,False,0.015908331974055556
+Japan,evaluation,4,1,2021-04-05,2023-09-28,30,False,False,0.011848897945829998
+Japan,evaluation,5,0,2023-10-30,2024-02-02,4,False,False,0.009988978721315
+Japan,evaluation,6,1,2024-03-06,2024-09-06,7,False,False,0.01213862028727143
+Japan,evaluation,7,2,2024-10-09,2025-07-18,10,False,False,0.01747262343329
+Japan,evaluation,8,1,2025-08-20,2025-12-23,5,False,True,0.014681830168819998
+United Kingdom,calibration,1,1,2011-02-02,2011-05-06,4,True,False,0.01099509379535
+United Kingdom,calibration,2,0,2011-06-07,2011-08-04,3,False,False,0.009420009960506667
+United Kingdom,calibration,3,1,2011-09-05,2012-10-04,14,False,False,0.012878802375857142
+United Kingdom,calibration,4,0,2012-11-02,2015-08-03,34,False,False,0.007696261299774117
+United Kingdom,calibration,5,1,2015-09-02,2016-12-29,17,False,False,0.011514623310364704
+United Kingdom,calibration,6,0,2017-01-30,2019-12-24,36,False,True,0.007163769590466666
+United Kingdom,evaluation,1,0,2020-01-27,2020-02-25,2,True,False,0.00748491443169
+United Kingdom,evaluation,2,1,2020-03-25,2020-03-25,1,False,False,0.0146278037492
+United Kingdom,evaluation,3,2,2020-04-27,2021-02-24,11,False,False,0.017898030541545453
+United Kingdom,evaluation,4,1,2021-03-25,2021-07-27,5,False,False,0.0116708208646
+United Kingdom,evaluation,5,0,2021-08-25,2022-05-26,10,False,False,0.008769397910051
+United Kingdom,evaluation,6,1,2022-06-28,2023-01-26,8,False,False,0.010350543230575
+United Kingdom,evaluation,7,0,2023-02-24,2025-12-22,35,False,True,0.0072964752128114275
+United States,calibration,1,1,2011-02-03,2011-05-05,4,True,False,0.010972194416074998
+United States,calibration,2,0,2011-06-06,2011-08-04,3,False,False,0.009070609722363334
+United States,calibration,3,1,2011-09-02,2012-10-03,14,False,False,0.013723912638092856
+United States,calibration,4,0,2012-11-05,2016-01-07,39,False,False,0.007709024401156154
+United States,calibration,5,1,2016-02-08,2016-08-08,7,False,False,0.010547790622571428
+United States,calibration,6,0,2016-09-07,2018-12-07,28,False,False,0.0069261612668221435
+United States,calibration,7,1,2019-01-09,2019-03-12,3,False,False,0.0106585246386
+United States,calibration,8,0,2019-04-10,2019-08-09,5,False,False,0.009646782626028
+United States,calibration,9,1,2019-09-10,2019-10-09,2,False,False,0.0105926825118
+United States,calibration,10,0,2019-11-07,2019-12-09,2,False,True,0.009445273013560001
+United States,evaluation,1,0,2020-01-09,2020-02-10,2,True,False,0.00745996202058
+United States,evaluation,2,1,2020-03-11,2020-03-11,1,False,False,0.011817217771
+United States,evaluation,3,2,2020-04-09,2021-03-11,12,False,False,0.02121141536039167
+United States,evaluation,4,1,2021-04-12,2021-06-10,3,False,False,0.011323073551633334
+United States,evaluation,5,0,2021-07-12,2022-04-08,10,False,False,0.008744644710668001
+United States,evaluation,6,1,2022-05-10,2022-11-08,7,False,False,0.012878132487085714
+United States,evaluation,7,2,2022-12-08,2023-02-09,3,False,False,0.015185020605
+United States,evaluation,8,1,2023-03-13,2023-10-11,8,False,False,0.012678934634962499
+United States,evaluation,9,0,2023-11-09,2025-03-17,17,False,False,0.007915074184362941
+United States,evaluation,10,1,2025-04-15,2025-12-15,9,False,True,0.012011340071044443

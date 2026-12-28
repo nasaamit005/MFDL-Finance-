@@ -1,0 +1,2 @@
+dcc_parameter_constraints,correlation_symmetry_error,covariance_symmetry_error,correlation_diagonal_error,minimum_correlation_eigenvalue,minimum_covariance_eigenvalue,finite_correlation_matrices,finite_covariance_matrices
+True,0.0,4.336808689942018e-19,0.0,0.15019199835509203,7.745360655397234e-06,True,True

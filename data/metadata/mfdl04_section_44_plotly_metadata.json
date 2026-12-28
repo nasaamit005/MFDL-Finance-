@@ -1,0 +1,48 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_04",
+    "section": "4.4",
+    "visualisation_library": "Plotly",
+    "execution_timestamp_utc": "2026-12-20T18:08:11.342833+00:00",
+    "number_of_markets": 8,
+    "number_of_interactive_charts": 6,
+    "interactive_files": [
+        {
+            "File_Name": "figure_441_interactive_empirical_distributions.html",
+            "File_Path": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_441_interactive_empirical_distributions.html",
+            "Exists": true,
+            "Size_Bytes": 5189826
+        },
+        {
+            "File_Name": "figure_442_interactive_skewness_kurtosis.html",
+            "File_Path": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_442_interactive_skewness_kurtosis.html",
+            "Exists": true,
+            "Size_Bytes": 4568617
+        },
+        {
+            "File_Name": "figure_443_interactive_tail_probabilities.html",
+            "File_Path": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_443_interactive_tail_probabilities.html",
+            "Exists": true,
+            "Size_Bytes": 4569257
+        },
+        {
+            "File_Name": "figure_444_interactive_tail_exceedance_ratios.html",
+            "File_Path": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_444_interactive_tail_exceedance_ratios.html",
+            "Exists": true,
+            "Size_Bytes": 4569197
+        },
+        {
+            "File_Name": "figure_445_interactive_extreme_observations.html",
+            "File_Path": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_445_interactive_extreme_observations.html",
+            "Exists": true,
+            "Size_Bytes": 4609549
+        },
+        {
+            "File_Name": "figure_446_interactive_normality_diagnostics.html",
+            "File_Path": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/figures/interactive/figure_446_interactive_normality_diagnostics.html",
+            "Exists": true,
+            "Size_Bytes": 4568607
+        }
+    ],
+    "inventory_file": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/outputs/tables/mfdl04_section_44_plotly_inventory.csv"
+}

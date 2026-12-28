@@ -1,0 +1,21 @@
+test,passed
+Pseudo-observations inside unit interval,True
+Positive-definite Gaussian correlation,True
+Student-t degrees of freedom valid,True
+Clayton parameter valid,True
+Gumbel parameter valid,True
+Finite copula log-likelihoods,True
+Portfolio weights sum to one,True
+Expected Shortfall not below VaR,True
+Gaussian: simulation dimensions,True
+Gaussian: finite simulated uniforms,True
+Gaussian: uniform marginal means,True
+Student-t: simulation dimensions,True
+Student-t: finite simulated uniforms,True
+Student-t: uniform marginal means,True
+Clayton: simulation dimensions,True
+Clayton: finite simulated uniforms,True
+Clayton: uniform marginal means,True
+Gumbel: simulation dimensions,True
+Gumbel: finite simulated uniforms,True
+Gumbel: uniform marginal means,True

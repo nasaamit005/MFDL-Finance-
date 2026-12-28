@@ -1,0 +1,17 @@
+sample,market,degree,normalized_degree
+calibration,Australia,0,0.0
+calibration,Brazil,0,0.0
+calibration,China,0,0.0
+calibration,Germany,0,0.0
+calibration,India,0,0.0
+calibration,Japan,0,0.0
+calibration,United Kingdom,0,0.0
+calibration,United States,0,0.0
+evaluation,Australia,0,0.0
+evaluation,Brazil,0,0.0
+evaluation,China,0,0.0
+evaluation,Germany,0,0.0
+evaluation,India,0,0.0
+evaluation,Japan,0,0.0
+evaluation,United Kingdom,0,0.0
+evaluation,United States,0,0.0

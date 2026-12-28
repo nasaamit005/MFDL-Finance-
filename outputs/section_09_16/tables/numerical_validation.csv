@@ -1,0 +1,12 @@
+test,passed
+Expected forecast record count,True
+Forecast origin precedes target,True
+Parameter estimation precedes target,True
+No duplicate forecast records,True
+Finite VaR and ES forecasts,True
+Expected Shortfall >= Value at Risk,True
+Portfolio weights sum to one,True
+Valid GARCH parameters,True
+GARCH optimisation convergence,True
+Valid Student-t copula degrees of freedom,True
+Coverage p-values within unit interval,True

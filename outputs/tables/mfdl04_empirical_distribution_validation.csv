@@ -1,0 +1,9 @@
+Country,Observations,Weights_Sum_To_One,Weights_Nonnegative,Returns_Sorted,Finite_Returns
+Australia,4035,True,True,True,True
+Brazil,3963,True,True,True,True
+China,3880,True,True,True,True
+Germany,4057,True,True,True,True
+India,3927,True,True,True,True
+Japan,3911,True,True,True,True
+United Kingdom,4037,True,True,True,True
+United States,4022,True,True,True,True

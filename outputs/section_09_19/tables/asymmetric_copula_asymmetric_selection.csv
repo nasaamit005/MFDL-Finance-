@@ -1,0 +1,29 @@
+market_1,market_2,asymmetric_frequency,selections
+Australia,Brazil,1.0,13
+Australia,China,0.6153846153846154,13
+Australia,Germany,1.0,13
+Australia,India,0.0,13
+Australia,Japan,0.23076923076923078,13
+Australia,United Kingdom,1.0,13
+Australia,United States,1.0,13
+Brazil,China,0.7692307692307693,13
+Brazil,Germany,0.0,13
+Brazil,India,0.07692307692307693,13
+Brazil,Japan,0.46153846153846156,13
+Brazil,United Kingdom,0.0,13
+Brazil,United States,1.0,13
+China,Germany,0.23076923076923078,13
+China,India,1.0,13
+China,Japan,0.6153846153846154,13
+China,United Kingdom,0.6153846153846154,13
+China,United States,0.9230769230769231,13
+Germany,India,0.9230769230769231,13
+Germany,Japan,1.0,13
+Germany,United Kingdom,0.9230769230769231,13
+Germany,United States,0.0,13
+India,Japan,0.07692307692307693,13
+India,United Kingdom,1.0,13
+India,United States,1.0,13
+Japan,United Kingdom,1.0,13
+Japan,United States,0.8461538461538461,13
+United Kingdom,United States,0.0,13

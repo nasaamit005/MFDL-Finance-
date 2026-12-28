@@ -1,0 +1,9 @@
+Country,Ticker,Provider,Retrieval_Library,Frequency,Baseline_Start_Date,Baseline_End_Date_Exclusive,Provider_Status
+United States,^GSPC,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+United Kingdom,^FTSE,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+Germany,^GDAXI,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+Japan,^N225,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+India,^NSEI,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+China,000001.SS,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+Australia,^AXJO,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API
+Brazil,^BVSP,Yahoo Finance,yfinance,Daily,2010-01-01,2026-01-01,Community-maintained retrieval interface; not an official Yahoo Finance API

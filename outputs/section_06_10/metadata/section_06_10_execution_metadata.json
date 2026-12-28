@@ -1,0 +1,41 @@
+{
+    "section": "6.10",
+    "title": "Distributionally Robust Financial Risk Optimisation",
+    "execution_timestamp_utc": "2026-12-21T10:16:00.818777+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "number_of_markets": 8,
+    "number_of_regimes": 3,
+    "quantile_grid_size": 256,
+    "calibration_records": 856,
+    "evaluation_records": 569,
+    "optimization_records": 30,
+    "chronological_evaluation_records": 1122,
+    "maximum_w2_identity_error": 1.734723475976807e-18,
+    "maximum_es_identity_error": 2.7755575615628914e-17,
+    "maximum_objective_error": 3.469446951953614e-18,
+    "execution_seconds": 4.648,
+    "validation_checks": [
+        "Previous section artifacts loaded and aligned.",
+        "Quantile grids and Wasserstein embeddings validated.",
+        "Chronological calibration/evaluation separation verified.",
+        "Wasserstein and fractional-tail risk functions initialized.",
+        "Regime-specific ambiguity radii calibrated.",
+        "Convex exposure optimisation initialized.",
+        "Worst-case expected loss and ES calculated.",
+        "Adversarial distributions reconstructed.",
+        "Wasserstein ambiguity constraints verified.",
+        "Analytical and numerical optimisers agree.",
+        "Ambiguity-radius sensitivity and monotonicity verified.",
+        "Chronological nominal-versus-robust evaluation completed.",
+        "Cross-market and regime-conditioned summaries generated.",
+        "Static and interactive visualisations saved.",
+        "Robust optimisation model parameters saved."
+    ],
+    "input_checksums": {
+        "outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+        "outputs/section_06_05/tables/regime_state_assignments.csv": "ba7fc647f6f49422e5b944608859a58fd0a11c06b6f505589f13b3d091e16efd",
+        "outputs/section_06_05/models/calibrated_regime_barycenters.npz": "383110be519f97c6b2aa27022b0b58000438667fc6d8d0b8d58fe0844b6aa95a"
+    }
+}

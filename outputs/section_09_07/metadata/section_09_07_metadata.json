@@ -1,0 +1,26 @@
+{
+    "section": "9.7",
+    "title": "Regime-Conditioned Financial Risk",
+    "execution_timestamp_utc": "2026-12-22T14:26:52.365527+00:00",
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+    "input_sha256": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86",
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "minimum_regime_observations": 60,
+    "minimum_global_observations": 252,
+    "forecast_method": "Expanding empirical historical risk",
+    "regime_timing": "Previous observed market close",
+    "fallback": "Unconditional historical risk",
+    "markets": 8,
+    "forecast_rows": 47392,
+    "output_sha256": {
+        "regime_conditioned_risk_forecasts.csv": "078bc77041b0d6f66a8af81e74e6b98117703d6b3fd62085b0018085c90b2627",
+        "risk_model_performance_summary.csv": "38d77d88162ce8125d1acddde4dc73eee7aea69404ddfb2872390ddb464c0078",
+        "regime_specific_risk_summary.csv": "be83c39af114458956eb88e6ac4a0fc7deb3eb93aa8a3e9dc7e9c807959ae3a4",
+        "risk_amplification_summary.csv": "69e34154e1ccd6fc27a4e1a07796b82a7dfb0b5bb894084bdbb53b2cb8f329ef",
+        "risk_model_comparison.csv": "60fc2ff48e17421bdaa51ff005eee5b16132f202eb4b12e86f59c02cdd343ede"
+    },
+    "validation_status": "PASS"
+}

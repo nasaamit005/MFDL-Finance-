@@ -1,0 +1,13 @@
+specification,mean_rank,median_rank,rank_std,best_rank,worst_rank,first_place_markets
+Multiscale_W2__Fixed,2.875,2.5,2.6423744732991303,1.0,9.0,3
+ReturnShock_W2__Fixed,3.375,2.0,2.8252686345094435,1.0,8.0,3
+ReturnShock_W2__Expanding,3.625,3.0,2.2638462845343543,1.0,7.0,1
+Regime_Multiscale_W2__Fixed,5.0,4.5,1.927248223318863,2.0,8.0,0
+Multiscale_W2__Expanding,5.625,5.0,2.1998376563477846,3.0,9.0,0
+ReturnShock__Expanding,5.75,6.5,2.2519832529192065,2.0,8.0,0
+Regime_Multiscale_W2__Expanding,6.625,6.5,2.7222627143085005,2.0,10.0,0
+ReturnShock__Fixed,6.75,6.0,2.6049403612586386,4.0,12.0,0
+ReturnShock__Rolling,7.375,9.0,3.420004177106889,1.0,10.0,1
+ReturnShock_W2__Rolling,8.625,9.5,2.5035688811888406,5.0,12.0,0
+Multiscale_W2__Rolling,10.625,11.0,0.7440238091428449,9.0,11.0,0
+Regime_Multiscale_W2__Rolling,11.75,12.0,0.4629100498862757,11.0,12.0,0

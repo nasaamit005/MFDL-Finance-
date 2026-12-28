@@ -1,0 +1,16 @@
+check,passed
+All eight markets available,True
+All four model families available,True
+All three estimation strategies available,True
+Common forecast sample aligned,True
+Forecast chronology valid,True
+All forecast losses finite,True
+Four chronological subperiods generated,True
+Extreme-return scenarios completed,True
+HAC bandwidth scenarios completed,True
+Adjusted p-values within valid bounds,True
+Cross-market robustness generated,True
+Leave-one-market-out analysis generated,True
+Regime-conditioned comparisons generated,True
+Model ranking stability generated,True
+Wasserstein feature robustness generated,True

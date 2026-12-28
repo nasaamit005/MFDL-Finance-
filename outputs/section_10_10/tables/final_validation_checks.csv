@@ -1,0 +1,25 @@
+validation_check,status,detail
+Project root exists,PASS,/content/drive/MyDrive/MFDL-Finance
+Outputs directory exists,PASS,/content/drive/MyDrive/MFDL-Finance/outputs
+Documentation directory exists,PASS,/content/drive/MyDrive/MFDL-Finance/docs
+Project component: data,PASS,exists=True; files=69
+Project component: notebooks,PASS,exists=True; files=0
+Project component: src,PASS,exists=True; files=0
+Project component: outputs,PASS,exists=True; files=1564
+Project component: docs,PASS,exists=True; files=5
+Project component: references,PASS,exists=True; files=0
+Section 10_01 output availability,PASS,ARTIFACTS AVAILABLE; files=10
+Section 10_02 output availability,PASS,ARTIFACTS AVAILABLE; files=8
+Section 10_03 output availability,PASS,ARTIFACTS AVAILABLE; files=18
+Section 10_04 output availability,PASS,ARTIFACTS AVAILABLE; files=14
+Section 10_05 output availability,PASS,ARTIFACTS AVAILABLE; files=13
+Section 10_06 output availability,PASS,ARTIFACTS AVAILABLE; files=10
+Section 10_07 output availability,PASS,ARTIFACTS AVAILABLE; files=7
+Section 10_08 output availability,PASS,ARTIFACTS AVAILABLE; files=16
+Section 10_09 output availability,PASS,ARTIFACTS AVAILABLE; files=8
+Section 10.9 documentation: PROJECT_README.md,PASS,exists=True; size_bytes=110968
+Section 10.9 documentation: REPOSITORY_STRUCTURE.md,PASS,exists=True; size_bytes=108110
+Section 10.9 documentation: DATA_AND_NOTEBOOK_CATALOGUE.md,PASS,exists=True; size_bytes=45461
+Section 10.9 documentation: SOURCE_AND_OUTPUT_CATALOGUE.md,PASS,exists=True; size_bytes=9575
+Section 10.9 documentation: computational_environment.json,PASS,exists=True; size_bytes=982
+Section 10.9 integrated summary,PASS,outputs/section_10_09/tables/section_10_09_documentation_summary.json

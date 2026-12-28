@@ -1,0 +1,10 @@
+check,passed
+Expected number of pairwise tests,True
+Pairwise event counts reconcile,True
+Jaccard coefficients bounded,True
+Correlation coefficients bounded,True
+Permutation probabilities bounded,True
+Adjusted probabilities bounded,True
+Synchronization intensity bounded,True
+All lag scenarios evaluated,True
+Network degree bounds,True

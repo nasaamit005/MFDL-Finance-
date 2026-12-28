@@ -1,0 +1,61 @@
+{
+    "project": "MFDL-Finance",
+    "chapter": 9,
+    "section": "9.3",
+    "section_name": "Parametric Value-at-Risk Modelling",
+    "models": [
+        "Gaussian_VaR",
+        "StudentT_VaR"
+    ],
+    "benchmark": "Historical_VaR",
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+    ],
+    "primary_confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "horizons": [
+        1,
+        5,
+        21
+    ],
+    "strategies": [
+        "Fixed",
+        "Rolling"
+    ],
+    "rolling_window": 504,
+    "recalibration_interval": 21,
+    "estimation_method": "Maximum likelihood",
+    "gaussian_estimation": "Closed-form maximum likelihood",
+    "student_t_estimation": "Constrained multistart L-BFGS-B",
+    "student_t_df_bounds": [
+        2.01,
+        200.0
+    ],
+    "student_t_initial_df": [
+        5.0,
+        15.0,
+        60.0
+    ],
+    "minimum_estimation_observations": 100,
+    "loss_convention": "-return",
+    "multi_period_loss": "Sum of future negative returns",
+    "information_constraint": "Estimation target end <= estimation origin <= forecast origin",
+    "comparison_policy": "Matched observations across three models within each estimation strategy",
+    "goodness_of_fit": [
+        "AIC",
+        "BIC",
+        "Descriptive KS distance"
+    ],
+    "historical_rolling_update": "Every trading observation",
+    "parametric_rolling_update": "Every 21 trading observations",
+    "random_seed": 42,
+    "input_files": {
+        "outputs/section_09_01/tables/integrated_financial_risk_panel.csv": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86",
+        "outputs/section_09_02/tables/historical_var_forecasts.csv": "0c95f6f0c6d9d3d9ed9233ba2a4fddff97a2270dff932784a7abfa46b93e1aac"
+    }
+}

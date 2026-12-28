@@ -1,0 +1,8 @@
+{
+    "embeddings/rolling_wasserstein_embeddings.npz": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+    "figures/temporal_wasserstein_distance.png": "9fa24166ce23bb37bec19beb13d937d47705055cf65cbc1cbea2de41eb45e9ce",
+    "figures/temporal_wasserstein_interactive.html": "9cf67a66e1feee749ff8143a13dcd080b4d3cf008c70529eb8b3feae4aa70bb2",
+    "metadata/execution_metadata.json": "f0ef3d238af52ccf94ecfeaf2f03211ab27322237b7f4f032d1807d44d19dd25",
+    "tables/market_distribution_summary.csv": "0c468f44ba083ebaa7a1fbcacb6b70dc27e6ff5bad49b899935d3d0687d033a6",
+    "tables/rolling_distribution_statistics.csv": "9e5cfe7cf5be0d7345ac776ebc8adafc1f76578889d245b83eda1d14a3071f3a"
+}

@@ -1,0 +1,48 @@
+{
+    "section": "10.4",
+    "title": "Cross-Model Benchmarking and Comparison",
+    "overall_status": "PASS",
+    "execution_environment": {
+        "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "random_seed": 42
+    },
+    "data": {
+        "source_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv",
+        "source_observations": 250,
+        "common_evaluation_observations": 250,
+        "event_observations": 8,
+        "non_event_observations": 242,
+        "event_prevalence": 0.032
+    },
+    "benchmark": {
+        "reference_model": "Historical Benchmark",
+        "best_brier_model": "Historical Benchmark",
+        "best_brier_score": 0.03256764492289291,
+        "best_log_loss_model": "Historical Benchmark",
+        "best_log_loss": 0.1564646809048672,
+        "best_roc_auc_model": "Gradient Boosting",
+        "best_roc_auc": 0.7954545454545454,
+        "best_average_precision_model": "Gradient Boosting",
+        "best_average_precision": 0.22308853717015975,
+        "best_composite_rank_model": "Random Forest",
+        "positive_brier_skill_models": []
+    },
+    "statistical_comparisons": {
+        "pairwise_comparisons": 6,
+        "holm_adjustment_applied": true,
+        "bootstrap_replications": 2000,
+        "confidence_level": 0.95
+    },
+    "validation": {
+        "total_checks": 12,
+        "passed": 12,
+        "warnings": 0,
+        "failed": 0
+    },
+    "output_directories": {
+        "tables": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_04/tables",
+        "figures": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_04/figures",
+        "models": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_04/models"
+    }
+}

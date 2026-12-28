@@ -1,0 +1,43 @@
+market,sample,regime,observations,first_window_end,last_window_end
+Australia,calibration,0,85,2011-01-05,2020-01-07
+Australia,calibration,1,24,2011-10-07,2016-09-07
+Australia,evaluation,0,55,2020-02-06,2025-12-24
+Australia,evaluation,1,5,2021-04-06,2022-12-30
+Australia,evaluation,2,12,2020-04-06,2021-03-04
+Brazil,calibration,1,69,2011-01-11,2019-12-10
+Brazil,calibration,2,37,2011-11-14,2017-02-20
+Brazil,evaluation,0,22,2024-03-06,2025-12-05
+Brazil,evaluation,1,35,2020-01-14,2024-02-02
+Brazil,evaluation,2,14,2020-03-16,2021-04-26
+China,calibration,0,23,2014-07-11,2018-08-27
+China,calibration,1,64,2011-01-20,2019-12-17
+China,calibration,2,17,2015-06-24,2016-11-09
+China,evaluation,0,29,2021-08-09,2025-12-09
+China,evaluation,1,40,2020-01-16,2025-10-10
+Germany,calibration,0,49,2011-06-27,2019-12-12
+Germany,calibration,1,40,2010-12-28,2019-01-16
+Germany,calibration,2,20,2011-10-24,2016-08-17
+Germany,evaluation,0,26,2020-01-17,2025-03-26
+Germany,evaluation,1,35,2020-03-17,2025-12-19
+Germany,evaluation,2,12,2020-04-17,2021-03-16
+India,calibration,0,59,2013-01-04,2020-01-22
+India,calibration,1,47,2011-01-06,2016-08-18
+India,evaluation,0,40,2020-02-20,2025-12-31
+India,evaluation,1,18,2020-03-24,2023-02-07
+India,evaluation,2,12,2020-04-28,2021-03-30
+Japan,calibration,0,15,2017-07-20,2018-09-27
+Japan,calibration,1,64,2011-01-19,2019-12-16
+Japan,calibration,2,26,2011-03-22,2017-02-16
+Japan,evaluation,0,6,2020-01-21,2024-02-02
+Japan,evaluation,1,45,2020-03-24,2025-12-23
+Japan,evaluation,2,19,2020-06-25,2025-07-18
+United Kingdom,calibration,0,73,2011-06-07,2019-12-24
+United Kingdom,calibration,1,36,2011-01-04,2016-12-29
+United Kingdom,evaluation,0,47,2020-01-27,2025-12-22
+United Kingdom,evaluation,1,14,2020-03-25,2023-01-26
+United Kingdom,evaluation,2,11,2020-04-27,2021-02-24
+United States,calibration,0,77,2011-06-06,2019-12-09
+United States,calibration,1,31,2011-01-04,2019-10-09
+United States,evaluation,0,29,2020-01-09,2025-03-17
+United States,evaluation,1,28,2020-03-11,2025-12-15
+United States,evaluation,2,15,2020-04-09,2023-02-09

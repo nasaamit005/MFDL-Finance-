@@ -1,0 +1,29 @@
+{
+    "project": "MFDL-Finance",
+    "section": "10.7",
+    "title": "Computational Reproducibility and Reliability",
+    "random_seed": 42,
+    "random_generators": [
+        "Python random",
+        "NumPy default_rng",
+        "NumPy legacy global random state"
+    ],
+    "hash_algorithm": "sha256",
+    "hash_chunk_size_bytes": 1048576,
+    "input_files": [
+        "outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+        "outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv"
+    ],
+    "deterministic_operations": [
+        "Market aggregation",
+        "Forecast probability metrics",
+        "Rolling market summary"
+    ],
+    "artifact_inventory_scope": "Files under outputs/, excluding outputs/section_10_07/",
+    "limitations": [
+        "A fixed random seed does not guarantee bitwise identity across all hardware and library versions.",
+        "Earlier model training pipelines are not retrained in this section.",
+        "Artifact fingerprints verify current file contents, not historical authenticity unless compared with a trusted prior manifest.",
+        "Git metadata is recorded only if a Git repository is available."
+    ]
+}

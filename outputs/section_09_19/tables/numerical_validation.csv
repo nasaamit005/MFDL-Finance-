@@ -1,0 +1,15 @@
+check,passed
+Correct forecast count,True
+Correct dependence count,True
+Valid upper probabilities,True
+Valid lower probabilities,True
+Valid upper-tail coefficients,True
+Valid lower-tail coefficients,True
+Finite log-likelihood,True
+Finite AIC,True
+Finite BIC,True
+No duplicate forecasts,True
+Correct OOS date count,True
+Valid Brier scores,True
+Valid model names,True
+Portfolio weights sum to one,True

@@ -1,0 +1,12 @@
+check,status,detail
+Project root available,PASS,/content/drive/MyDrive/MFDL-Finance
+Risk panel loaded,PASS,"31,832 valid observations"
+Forecast dataset loaded,PASS,250 common valid observations
+All expected forecast models available,PASS,4 models
+Execution benchmarks completed,PASS,5 benchmark operations
+Benchmark execution times valid,PASS,All benchmark operations have non-negative measured times
+Scaling experiments completed,PASS,8 scaling measurements
+Forecast metrics valid,PASS,4 model evaluations
+Environment inventory generated,PASS,15 environment records
+All computational figures generated,PASS,3 expected figures
+Required computational tables generated,PASS,4 expected tables

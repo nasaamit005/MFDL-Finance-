@@ -1,0 +1,2388 @@
+check,passed
+Required artifact located: wasserstein_forecasting_feature_panel.csv,True
+Required artifact located: wasserstein_one_step_forecasts.csv,True
+Required artifact located: calibration_selected_wasserstein_models.csv,True
+Forecasting feature panel schema validated.,True
+Feature panel market-date keys are unique.,True
+Distributional features are available at forecast origin.,True
+Forecast origins precede target dates.,True
+All forecasting features are finite.,True
+All realized squared-return targets are valid.,True
+Calibration selection schema validated.,True
+Calibration-selected penalties are unique.,True
+Australia/ReturnShock: calibration penalty available.,True
+Australia/ReturnShock: penalty is positive.,True
+Australia/ReturnShock_W2: calibration penalty available.,True
+Australia/ReturnShock_W2: penalty is positive.,True
+Australia/Multiscale_W2: calibration penalty available.,True
+Australia/Multiscale_W2: penalty is positive.,True
+Australia/Regime_Multiscale_W2: calibration penalty available.,True
+Australia/Regime_Multiscale_W2: penalty is positive.,True
+Brazil/ReturnShock: calibration penalty available.,True
+Brazil/ReturnShock: penalty is positive.,True
+Brazil/ReturnShock_W2: calibration penalty available.,True
+Brazil/ReturnShock_W2: penalty is positive.,True
+Brazil/Multiscale_W2: calibration penalty available.,True
+Brazil/Multiscale_W2: penalty is positive.,True
+Brazil/Regime_Multiscale_W2: calibration penalty available.,True
+Brazil/Regime_Multiscale_W2: penalty is positive.,True
+China/ReturnShock: calibration penalty available.,True
+China/ReturnShock: penalty is positive.,True
+China/ReturnShock_W2: calibration penalty available.,True
+China/ReturnShock_W2: penalty is positive.,True
+China/Multiscale_W2: calibration penalty available.,True
+China/Multiscale_W2: penalty is positive.,True
+China/Regime_Multiscale_W2: calibration penalty available.,True
+China/Regime_Multiscale_W2: penalty is positive.,True
+Germany/ReturnShock: calibration penalty available.,True
+Germany/ReturnShock: penalty is positive.,True
+Germany/ReturnShock_W2: calibration penalty available.,True
+Germany/ReturnShock_W2: penalty is positive.,True
+Germany/Multiscale_W2: calibration penalty available.,True
+Germany/Multiscale_W2: penalty is positive.,True
+Germany/Regime_Multiscale_W2: calibration penalty available.,True
+Germany/Regime_Multiscale_W2: penalty is positive.,True
+India/ReturnShock: calibration penalty available.,True
+India/ReturnShock: penalty is positive.,True
+India/ReturnShock_W2: calibration penalty available.,True
+India/ReturnShock_W2: penalty is positive.,True
+India/Multiscale_W2: calibration penalty available.,True
+India/Multiscale_W2: penalty is positive.,True
+India/Regime_Multiscale_W2: calibration penalty available.,True
+India/Regime_Multiscale_W2: penalty is positive.,True
+Japan/ReturnShock: calibration penalty available.,True
+Japan/ReturnShock: penalty is positive.,True
+Japan/ReturnShock_W2: calibration penalty available.,True
+Japan/ReturnShock_W2: penalty is positive.,True
+Japan/Multiscale_W2: calibration penalty available.,True
+Japan/Multiscale_W2: penalty is positive.,True
+Japan/Regime_Multiscale_W2: calibration penalty available.,True
+Japan/Regime_Multiscale_W2: penalty is positive.,True
+United Kingdom/ReturnShock: calibration penalty available.,True
+United Kingdom/ReturnShock: penalty is positive.,True
+United Kingdom/ReturnShock_W2: calibration penalty available.,True
+United Kingdom/ReturnShock_W2: penalty is positive.,True
+United Kingdom/Multiscale_W2: calibration penalty available.,True
+United Kingdom/Multiscale_W2: penalty is positive.,True
+United Kingdom/Regime_Multiscale_W2: calibration penalty available.,True
+United Kingdom/Regime_Multiscale_W2: penalty is positive.,True
+United States/ReturnShock: calibration penalty available.,True
+United States/ReturnShock: penalty is positive.,True
+United States/ReturnShock_W2: calibration penalty available.,True
+United States/ReturnShock_W2: penalty is positive.,True
+United States/Multiscale_W2: calibration penalty available.,True
+United States/Multiscale_W2: penalty is positive.,True
+United States/Regime_Multiscale_W2: calibration penalty available.,True
+United States/Regime_Multiscale_W2: penalty is positive.,True
+Fixed benchmark regime column available.,True
+Fixed benchmark forecast keys are unique.,True
+Evaluation observations available.,True
+All markets have evaluation observations.,True
+Australia: sufficient calibration observations.,True
+Australia: calibration precedes evaluation.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Australia/Rolling: sufficient training data.,True
+Australia/Rolling: no future training targets.,True
+Australia/Expanding: sufficient training data.,True
+Australia/Expanding: no future training targets.,True
+Brazil: sufficient calibration observations.,True
+Brazil: calibration precedes evaluation.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+Brazil/Rolling: sufficient training data.,True
+Brazil/Rolling: no future training targets.,True
+Brazil/Expanding: sufficient training data.,True
+Brazil/Expanding: no future training targets.,True
+China: sufficient calibration observations.,True
+China: calibration precedes evaluation.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+China/Rolling: sufficient training data.,True
+China/Rolling: no future training targets.,True
+China/Expanding: sufficient training data.,True
+China/Expanding: no future training targets.,True
+Germany: sufficient calibration observations.,True
+Germany: calibration precedes evaluation.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+Germany/Rolling: sufficient training data.,True
+Germany/Rolling: no future training targets.,True
+Germany/Expanding: sufficient training data.,True
+Germany/Expanding: no future training targets.,True
+India: sufficient calibration observations.,True
+India: calibration precedes evaluation.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+India/Rolling: sufficient training data.,True
+India/Rolling: no future training targets.,True
+India/Expanding: sufficient training data.,True
+India/Expanding: no future training targets.,True
+Japan: sufficient calibration observations.,True
+Japan: calibration precedes evaluation.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+Japan/Rolling: sufficient training data.,True
+Japan/Rolling: no future training targets.,True
+Japan/Expanding: sufficient training data.,True
+Japan/Expanding: no future training targets.,True
+United Kingdom: sufficient calibration observations.,True
+United Kingdom: calibration precedes evaluation.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United Kingdom/Rolling: sufficient training data.,True
+United Kingdom/Rolling: no future training targets.,True
+United Kingdom/Expanding: sufficient training data.,True
+United Kingdom/Expanding: no future training targets.,True
+United States: sufficient calibration observations.,True
+United States: calibration precedes evaluation.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+United States/Rolling: sufficient training data.,True
+United States/Rolling: no future training targets.,True
+United States/Expanding: sufficient training data.,True
+United States/Expanding: no future training targets.,True
+Forecast identifiers are unique.,True
+Forecast chronology validated.,True
+All forecast second moments are finite.,True
+All forecast second moments are positive.,True
+Dynamic estimation uses historical observations only.,True
+Recalibration dates precede forecast origins.,True
+All model-strategy combinations share target dates.,True
+Forecast coverage matches the complete evaluation panel.,True
+Realized targets are identical across comparisons.,True
+Forecast origins are identical across comparisons.,True
+All forecast losses are finite.,True
+All aggregate comparisons include every market.,True
+Dynamic and fixed benchmarks use matched observations.,True
+All dynamic model optimizations converged.,True
+All optimizations satisfy gradient tolerance.,True
+All recalibration windows are chronological.,True
+Rolling windows respect the configured maximum size.,True
+All markets have completed forecasting.,True
+All estimation strategies evaluated.,True
+All forecasting model families evaluated.,True

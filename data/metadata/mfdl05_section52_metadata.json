@@ -1,0 +1,29 @@
+{
+  "section": "MFDL_05_5.2",
+  "created_utc": "2026-12-21T09:16:03.560158+00:00",
+  "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "orders": [
+    1,
+    2
+  ],
+  "method": "Exact empirical quantile integration",
+  "validation": "Passed",
+  "outputs": [
+    "outputs/tables/mfdl05_section52_wasserstein_1.csv",
+    "outputs/figures/mfdl05_section52_w1.png",
+    "outputs/figures/interactive/mfdl05_section52_w1.html",
+    "outputs/tables/mfdl05_section52_wasserstein_2.csv",
+    "outputs/figures/mfdl05_section52_w2.png",
+    "outputs/figures/interactive/mfdl05_section52_w2.html"
+  ]
+}

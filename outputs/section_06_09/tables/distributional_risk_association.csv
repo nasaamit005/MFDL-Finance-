@@ -1,0 +1,49 @@
+market,confidence,distributional_measure,n_observations,spearman_correlation
+Australia,0.95,wasserstein_distance,72,0.6415339420490399
+Australia,0.95,lower_tail_cost,72,0.9296754900366015
+Australia,0.95,lower_tail_share,72,0.820736068090521
+Australia,0.99,wasserstein_distance,72,0.5333327245813723
+Australia,0.99,lower_tail_cost,72,0.6774143086348269
+Australia,0.99,lower_tail_share,72,0.6290843420374375
+Brazil,0.95,wasserstein_distance,71,0.6073850546242309
+Brazil,0.95,lower_tail_cost,71,0.9236676174309681
+Brazil,0.95,lower_tail_share,71,0.8252364308366518
+Brazil,0.99,wasserstein_distance,71,0.40146796151457376
+Brazil,0.99,lower_tail_cost,71,0.6441250931646874
+Brazil,0.99,lower_tail_share,71,0.6516706708271413
+China,0.95,wasserstein_distance,69,0.6628805938460467
+China,0.95,lower_tail_cost,69,0.9011832873170545
+China,0.95,lower_tail_share,69,0.770769160115862
+China,0.99,wasserstein_distance,69,0.6733086642295188
+China,0.99,lower_tail_cost,69,0.8103080105792045
+China,0.99,lower_tail_share,69,0.6501684192813515
+Germany,0.95,wasserstein_distance,73,0.6905908870585116
+Germany,0.95,lower_tail_cost,73,0.9324471265632506
+Germany,0.95,lower_tail_share,73,0.6689667675758201
+Germany,0.99,wasserstein_distance,73,0.534135906793632
+Germany,0.99,lower_tail_cost,73,0.6732454498230344
+Germany,0.99,lower_tail_share,73,0.498602411109901
+India,0.95,wasserstein_distance,70,0.6493089674976842
+India,0.95,lower_tail_cost,70,0.9302875437037615
+India,0.95,lower_tail_share,70,0.8107949404224528
+India,0.99,wasserstein_distance,70,0.480895726055235
+India,0.99,lower_tail_cost,70,0.6400999807414958
+India,0.99,lower_tail_share,70,0.5734126081530546
+Japan,0.95,wasserstein_distance,70,0.7678528168646687
+Japan,0.95,lower_tail_cost,70,0.9278715887157136
+Japan,0.95,lower_tail_share,70,0.7873187830905648
+Japan,0.99,wasserstein_distance,70,0.5746624252635423
+Japan,0.99,lower_tail_cost,70,0.6606383863095133
+Japan,0.99,lower_tail_share,70,0.5143976605774241
+United Kingdom,0.95,wasserstein_distance,72,0.6598974494235363
+United Kingdom,0.95,lower_tail_cost,72,0.8117530265388011
+United Kingdom,0.95,lower_tail_share,72,0.690314243454113
+United Kingdom,0.99,wasserstein_distance,72,0.5930288316714803
+United Kingdom,0.99,lower_tail_cost,72,0.6620913120754264
+United Kingdom,0.99,lower_tail_share,72,0.5357196166376234
+United States,0.95,wasserstein_distance,72,0.7142183066798637
+United States,0.95,lower_tail_cost,72,0.910293625228837
+United States,0.95,lower_tail_share,72,0.7415774421496731
+United States,0.99,wasserstein_distance,72,0.601817427052008
+United States,0.99,lower_tail_cost,72,0.7176379307020277
+United States,0.99,lower_tail_share,72,0.5671773388989773

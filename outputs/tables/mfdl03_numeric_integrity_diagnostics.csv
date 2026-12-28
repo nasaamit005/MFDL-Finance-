@@ -1,0 +1,9 @@
+Country,Simple_Return_Nonfinite,Log_Return_Nonfinite,Duplicate_Dates,Chronological_Order
+Australia,0,0,0,True
+Brazil,0,0,0,True
+China,0,0,0,True
+Germany,0,0,0,True
+India,0,0,0,True
+Japan,0,0,0,True
+United Kingdom,0,0,0,True
+United States,0,0,0,True

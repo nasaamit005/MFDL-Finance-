@@ -1,0 +1,38 @@
+{
+    "section": "9.22",
+    "title": "Advanced CoVaR, MES and Systemic Risk Contribution",
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+    "number_of_markets": 8,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "rolling_window": 750,
+    "requested_OOS_observations": 250,
+    "actual_OOS_observations": 250,
+    "refit_frequency": 20,
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "system_weighting": "Equal weighted",
+    "primary_CoVaR_system": "Leave-one-out",
+    "MES_systems": [
+        "Full system",
+        "Leave-one-out system"
+    ],
+    "quantile_regression_solver": "Linear programming, scipy HiGHS",
+    "concentration_method": "HHI of positive ES contribution shares",
+    "minimum_tail_observations": 5,
+    "random_seed": 42,
+    "date_start": "2020-12-23",
+    "date_end": "2025-12-30",
+    "maximum_ES_decomposition_error": 5.204170427930421e-18,
+    "interpretation": "CoVaR measures conditional risk association; MES measures vulnerability during system distress. Neither establishes causal contagion."
+}

@@ -1,0 +1,45 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_04",
+    "section": "4.3",
+    "section_title": "Descriptive Statistical Analysis of Financial Return Distributions",
+    "execution_timestamp_utc": "2026-12-20T12:54:51.917522+00:00",
+    "source_file": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_cleaned_returns.csv",
+    "number_of_markets": 8,
+    "total_observations": 31832,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "annualisation_factor": 252,
+    "quantile_levels": [
+        0.01,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        0.95,
+        0.99
+    ],
+    "random_seed": 42,
+    "normality_test": "D'Agostino-Pearson omnibus normality test",
+    "normality_test_interpretation": "Diagnostic only; temporal dependence and volatility clustering affect interpretation.",
+    "outputs": [
+        "/content/drive/MyDrive/MFDL-Finance/outputs/tables/mfdl04_comprehensive_descriptive_statistics.csv",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/tables/mfdl04_empirical_quantile_comparison.csv",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/tables/mfdl04_robust_distributional_comparison.csv",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/tables/mfdl04_cross_market_statistical_summary.csv",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/mfdl04_figure_431_cross_market_return_boxplots.png",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/mfdl04_figure_432_mean_volatility_comparison.png",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/mfdl04_figure_433_empirical_quantile_profiles.png",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/figures/mfdl04_figure_434_skewness_kurtosis_comparison.png"
+    ]
+}

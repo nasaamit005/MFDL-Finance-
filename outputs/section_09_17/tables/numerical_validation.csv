@@ -1,0 +1,9 @@
+check,passed
+Forecast count,True
+Finite VaR forecasts,True
+Finite ES forecasts,True
+ES >= VaR,True
+Positive GPD scale,True
+Valid systemic probabilities,True
+Portfolio weights sum to one,True
+Chronological forecasts,True

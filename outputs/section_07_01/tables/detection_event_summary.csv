@@ -1,0 +1,64 @@
+market,sample,detection_category,event_count,sample_total,event_frequency
+Australia,calibration,Change and transition,3,108,0.0277777777778
+Australia,calibration,Change only,3,108,0.0277777777778
+Australia,calibration,Neither,101,108,0.935185185185
+Australia,calibration,Transition only,1,108,0.00925925925926
+Australia,evaluation,Change and transition,2,72,0.0277777777778
+Australia,evaluation,Change only,6,72,0.0833333333333
+Australia,evaluation,Neither,61,72,0.847222222222
+Australia,evaluation,Transition only,3,72,0.0416666666667
+Brazil,calibration,Change and transition,1,105,0.00952380952381
+Brazil,calibration,Change only,5,105,0.047619047619
+Brazil,calibration,Neither,94,105,0.895238095238
+Brazil,calibration,Transition only,5,105,0.047619047619
+Brazil,evaluation,Change and transition,1,71,0.0140845070423
+Brazil,evaluation,Change only,3,71,0.0422535211268
+Brazil,evaluation,Neither,65,71,0.915492957746
+Brazil,evaluation,Transition only,2,71,0.0281690140845
+China,calibration,Change and transition,1,103,0.00970873786408
+China,calibration,Change only,5,103,0.0485436893204
+China,calibration,Neither,92,103,0.893203883495
+China,calibration,Transition only,5,103,0.0485436893204
+China,evaluation,Change and transition,2,69,0.0289855072464
+China,evaluation,Neither,64,69,0.927536231884
+China,evaluation,Transition only,3,69,0.0434782608696
+Germany,calibration,Change and transition,2,108,0.0185185185185
+Germany,calibration,Change only,4,108,0.037037037037
+Germany,calibration,Neither,93,108,0.861111111111
+Germany,calibration,Transition only,9,108,0.0833333333333
+Germany,evaluation,Change and transition,5,73,0.0684931506849
+Germany,evaluation,Change only,2,73,0.027397260274
+Germany,evaluation,Neither,64,73,0.876712328767
+Germany,evaluation,Transition only,2,73,0.027397260274
+India,calibration,Change and transition,4,105,0.0380952380952
+India,calibration,Change only,2,105,0.0190476190476
+India,calibration,Neither,98,105,0.933333333333
+India,calibration,Transition only,1,105,0.00952380952381
+India,evaluation,Change and transition,5,70,0.0714285714286
+India,evaluation,Change only,5,70,0.0714285714286
+India,evaluation,Neither,59,70,0.842857142857
+India,evaluation,Transition only,1,70,0.0142857142857
+Japan,calibration,Change and transition,3,104,0.0288461538462
+Japan,calibration,Change only,3,104,0.0288461538462
+Japan,calibration,Neither,93,104,0.894230769231
+Japan,calibration,Transition only,5,104,0.0480769230769
+Japan,evaluation,Change and transition,3,70,0.0428571428571
+Japan,evaluation,Change only,4,70,0.0571428571429
+Japan,evaluation,Neither,59,70,0.842857142857
+Japan,evaluation,Transition only,4,70,0.0571428571429
+United Kingdom,calibration,Change and transition,3,108,0.0277777777778
+United Kingdom,calibration,Change only,3,108,0.0277777777778
+United Kingdom,calibration,Neither,100,108,0.925925925926
+United Kingdom,calibration,Transition only,2,108,0.0185185185185
+United Kingdom,evaluation,Change and transition,3,72,0.0416666666667
+United Kingdom,evaluation,Change only,3,72,0.0416666666667
+United Kingdom,evaluation,Neither,63,72,0.875
+United Kingdom,evaluation,Transition only,3,72,0.0416666666667
+United States,calibration,Change and transition,3,107,0.0280373831776
+United States,calibration,Change only,3,107,0.0280373831776
+United States,calibration,Neither,95,107,0.88785046729
+United States,calibration,Transition only,6,107,0.0560747663551
+United States,evaluation,Change and transition,6,72,0.0833333333333
+United States,evaluation,Change only,3,72,0.0416666666667
+United States,evaluation,Neither,60,72,0.833333333333
+United States,evaluation,Transition only,3,72,0.0416666666667

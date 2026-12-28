@@ -1,0 +1,54 @@
+{
+    "section": "9.15",
+    "random_seed": 915,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "portfolio_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+    ],
+    "window_size": 750,
+    "test_size": 250,
+    "refit_frequency": 20,
+    "monte_carlo_simulations": 20000,
+    "confidence_levels": [
+        0.95,
+        0.975,
+        0.99
+    ],
+    "models": [
+        "Historical",
+        "Gaussian",
+        "Student-t",
+        "Clayton",
+        "Gumbel"
+    ],
+    "significance_level": 0.05,
+    "test_start": "2024-10-08",
+    "test_end": "2025-12-30",
+    "estimation": {
+        "marginals": "Rolling empirical marginal distributions",
+        "gaussian": "Normal-score correlation estimator",
+        "student_t": "Profile pseudo-likelihood degrees of freedom with plug-in correlation",
+        "clayton": "Mean Kendall tau inversion",
+        "gumbel": "Mean Kendall tau inversion"
+    },
+    "forecast_design": "Chronological one-step-ahead forecasts with parameters and marginals refitted every 20 observations",
+    "multiple_testing": "Holm adjustment within score and confidence",
+    "dm_variance": "Newey-West Bartlett HAC",
+    "risk_evaluation": "Out-of-sample portfolio risk"
+}

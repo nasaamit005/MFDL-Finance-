@@ -1,0 +1,42 @@
+{
+    "section": "9.9",
+    "title": "Extreme Value Theory and Tail Risk Modelling",
+    "execution_timestamp_utc": "2026-12-22T14:35:31.710488+00:00",
+    "input_files": {
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv": "e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_07/tables/regime_conditioned_risk_forecasts.csv": "078bc77041b0d6f66a8af81e74e6b98117703d6b3fd62085b0018085c90b2627"
+    },
+    "methodology": "Peaks-over-Threshold",
+    "distribution": "Generalised Pareto Distribution",
+    "parameter_estimation": "Maximum likelihood",
+    "confidence_levels": [
+        0.95,
+        0.99,
+        0.995
+    ],
+    "threshold_quantiles": [
+        0.9,
+        0.925,
+        0.95
+    ],
+    "minimum_history": 252,
+    "minimum_exceedances": 30,
+    "refit_interval": 21,
+    "forecast_type": "Expanding-window marginal tail risk",
+    "empirical_es": "Exact empirical tail expectation",
+    "markets": 8,
+    "forecast_rows": 105288,
+    "successful_gpd_fits": 1707,
+    "failed_gpd_fits": 0,
+    "infinite_es_forecast_rows": 0,
+    "output_sha256": {
+        "evt_risk_forecasts.csv": "2428da790c84b7b4f4f94ef6df7aac943cc4f2aeb46ed83f95bafbe1b00eab5e",
+        "evt_risk_performance_summary.csv": "00798cbccf63b0e38acab90abac87cc3fb2e080e56120c3a81f3e2e0a9d30464",
+        "evt_threshold_sensitivity.csv": "0678786e115389d5f64bfb706de6f64bf700215145a6d118f5e4fc2e7c269294",
+        "gpd_parameter_estimates.csv": "c948575ccce4d9dcd99bf48e565799a68e38cdfcda642c74f20f3b4f68299805",
+        "gpd_parameter_summary.csv": "51b19ea7ab42e93433871fe31283c071c7c072a5969dc2991210193cc30b4573",
+        "gpd_fit_failures.csv": "3048a3fa7165f6f1ae9e68632fd7ae4038fe0872867251b5e459cdfd66584b86",
+        "mean_excess_diagnostics.csv": "a6e89a5d05bcfb1dae36c87fc2fe9996cb4bcfecefd86b0be1488e424e787fef"
+    },
+    "validation_status": "PASS"
+}

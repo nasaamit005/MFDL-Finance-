@@ -1,0 +1,38 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.6",
+    "title": "Regime Transition Statistical Inference",
+    "execution_utc": "2026-12-21T09:56:34.933393+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "random_seed": 42,
+    "bootstrap_replications": 1999,
+    "confidence_level": 0.95,
+    "primary_block_length": 12,
+    "block_length_sensitivity": [
+        3,
+        6,
+        12,
+        24
+    ],
+    "number_of_regimes": 3,
+    "dirichlet_alpha": 0.5,
+    "rolling_stride": 21,
+    "bootstrap_method": "Stationary bootstrap of observed transition pairs",
+    "inference_scope": "Evaluation-period inference conditional on fixed Section 6.5 regime centroids.",
+    "limitations": [
+        "Marginal percentile intervals are approximate.",
+        "Cluster estimation uncertainty is excluded.",
+        "Overlapping windows induce dependence.",
+        "Sparse transitions may produce unreliable intervals.",
+        "Stationarity and weak dependence are assumptions.",
+        "Regularisation introduces shrinkage.",
+        "Cross-market intervals are not joint intervals."
+    ],
+    "input_checksums": {
+        "outputs/section_06_05/tables/regime_state_assignments.csv": "ba7fc647f6f49422e5b944608859a58fd0a11c06b6f505589f13b3d091e16efd",
+        "outputs/section_06_05/metadata/section_06_05_execution_metadata.json": "77f855812b0befddcf3315625ade4dcc2331ef7d7b25445d5db61dacd85b27e2",
+        "outputs/section_06_05/tables/transition_matrices_long.csv": "b0fad23a921b707c501fdd3b337ec9d13acc789065f5e4bcb31a3d408865f8ba"
+    }
+}

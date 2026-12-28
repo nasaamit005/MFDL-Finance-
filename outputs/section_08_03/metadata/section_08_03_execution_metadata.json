@@ -1,0 +1,37 @@
+{
+    "project": "MFDL-Finance",
+    "section": "8.3",
+    "section_title": "GARCH-Based Conditional Volatility Modelling",
+    "execution_timestamp_utc": "2026-12-21T16:47:14.434890+00:00",
+    "input_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_01/tables/integrated_volatility_modelling_panel.csv",
+    "arch_benchmark_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_02/tables/arch_one_step_forecasts.csv",
+    "number_of_markets": 8,
+    "number_of_input_observations": 31832,
+    "number_of_forecasts": 11840,
+    "number_of_paired_forecasts": 11840,
+    "candidate_garch_orders": [
+        [
+            1,
+            1
+        ],
+        [
+            1,
+            2
+        ],
+        [
+            2,
+            1
+        ],
+        [
+            2,
+            2
+        ]
+    ],
+    "forecast_horizon": 1,
+    "selection_criterion": "BIC",
+    "random_seed": 42,
+    "forecast_target": "Next-day squared raw return",
+    "forecast_quantity": "Conditional variance plus squared conditional mean",
+    "evaluation_parameters_frozen": true,
+    "all_verification_checks_passed": true
+}

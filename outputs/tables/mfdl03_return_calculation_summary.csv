@@ -1,0 +1,9 @@
+Country,Ticker,Price_Observations,Valid_Return_Observations,First_Return_Date,Last_Return_Date,Missing_Simple_Returns,Missing_Log_Returns,Maximum_Simple_Return_Identity_Error,Maximum_Log_Return_Identity_Error,Return_Status
+United States,^GSPC,4023,4022,2010-01-06,2025-12-31,0,0,0.0,0.0,PASS
+United Kingdom,^FTSE,4038,4037,2010-01-06,2025-12-31,0,0,0.0,0.0,PASS
+Germany,^GDAXI,4058,4057,2010-01-06,2025-12-30,0,0,0.0,0.0,PASS
+Japan,^N225,3912,3911,2010-01-06,2025-12-30,0,0,0.0,0.0,PASS
+India,^NSEI,3928,3927,2010-01-06,2025-12-31,0,0,0.0,0.0,PASS
+China,000001.SS,3881,3880,2010-01-06,2025-12-31,0,0,0.0,0.0,PASS
+Australia,^AXJO,4036,4035,2010-01-06,2025-12-31,0,0,0.0,0.0,PASS
+Brazil,^BVSP,3964,3963,2010-01-06,2025-12-30,0,0,0.0,0.0,PASS

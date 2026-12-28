@@ -1,0 +1,32 @@
+market,model,persistence,persistence_definition
+Australia,GARCH,0.9791744377472559,variance persistence
+Australia,GJR-GARCH,0.970282616432349,variance persistence
+Australia,EGARCH,0.9711550254408395,absolute log-variance AR coefficient
+Australia,TARCH,0.9722452853162276,expected scale persistence
+Brazil,GARCH,0.9606347802136845,variance persistence
+Brazil,GJR-GARCH,0.9603751743179963,variance persistence
+Brazil,EGARCH,0.9656767532691197,absolute log-variance AR coefficient
+Brazil,TARCH,0.9661288539838888,expected scale persistence
+China,GARCH,0.9977249580611329,variance persistence
+China,GJR-GARCH,0.9982230520057067,variance persistence
+China,EGARCH,0.9955124653674612,absolute log-variance AR coefficient
+Germany,GARCH,0.9777353772444457,variance persistence
+Germany,GJR-GARCH,0.9719071254552809,variance persistence
+Germany,EGARCH,0.9640053546804719,absolute log-variance AR coefficient
+Germany,TARCH,0.9687182474813528,expected scale persistence
+India,GARCH,0.9841750552728252,variance persistence
+India,GJR-GARCH,0.9736517873571451,variance persistence
+India,EGARCH,0.9721354503722807,absolute log-variance AR coefficient
+India,TARCH,0.9742401229065026,expected scale persistence
+Japan,GARCH,0.9647367021070052,variance persistence
+Japan,GJR-GARCH,0.9556790712539922,variance persistence
+Japan,EGARCH,0.9422518788100712,absolute log-variance AR coefficient
+Japan,TARCH,0.9487242197043735,expected scale persistence
+United Kingdom,GARCH,0.9512251376076268,variance persistence
+United Kingdom,GJR-GARCH,0.9517613510942255,variance persistence
+United Kingdom,EGARCH,0.948118023709688,absolute log-variance AR coefficient
+United Kingdom,TARCH,0.9514423949495011,expected scale persistence
+United States,GARCH,0.9606302698451116,variance persistence
+United States,GJR-GARCH,0.9555229554507632,variance persistence
+United States,EGARCH,0.9423749395029484,absolute log-variance AR coefficient
+United States,TARCH,0.9537001820919478,expected scale persistence

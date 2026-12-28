@@ -1,0 +1,49 @@
+country,market,ticker,column,missing_count,missing_percentage
+United States,S&P 500,^GSPC,Adj Close,0,0.0
+United States,S&P 500,^GSPC,Close,0,0.0
+United States,S&P 500,^GSPC,High,0,0.0
+United States,S&P 500,^GSPC,Low,0,0.0
+United States,S&P 500,^GSPC,Open,0,0.0
+United States,S&P 500,^GSPC,Volume,0,0.0
+United Kingdom,FTSE 100,^FTSE,Adj Close,0,0.0
+United Kingdom,FTSE 100,^FTSE,Close,0,0.0
+United Kingdom,FTSE 100,^FTSE,High,0,0.0
+United Kingdom,FTSE 100,^FTSE,Low,0,0.0
+United Kingdom,FTSE 100,^FTSE,Open,0,0.0
+United Kingdom,FTSE 100,^FTSE,Volume,0,0.0
+Germany,DAX,^GDAXI,Adj Close,0,0.0
+Germany,DAX,^GDAXI,Close,0,0.0
+Germany,DAX,^GDAXI,High,0,0.0
+Germany,DAX,^GDAXI,Low,0,0.0
+Germany,DAX,^GDAXI,Open,0,0.0
+Germany,DAX,^GDAXI,Volume,0,0.0
+Japan,Nikkei 225,^N225,Adj Close,0,0.0
+Japan,Nikkei 225,^N225,Close,0,0.0
+Japan,Nikkei 225,^N225,High,0,0.0
+Japan,Nikkei 225,^N225,Low,0,0.0
+Japan,Nikkei 225,^N225,Open,0,0.0
+Japan,Nikkei 225,^N225,Volume,0,0.0
+India,NIFTY 50,^NSEI,Adj Close,0,0.0
+India,NIFTY 50,^NSEI,Close,0,0.0
+India,NIFTY 50,^NSEI,High,0,0.0
+India,NIFTY 50,^NSEI,Low,0,0.0
+India,NIFTY 50,^NSEI,Open,0,0.0
+India,NIFTY 50,^NSEI,Volume,0,0.0
+China,Shanghai Composite,000001.SS,Adj Close,0,0.0
+China,Shanghai Composite,000001.SS,Close,0,0.0
+China,Shanghai Composite,000001.SS,High,0,0.0
+China,Shanghai Composite,000001.SS,Low,0,0.0
+China,Shanghai Composite,000001.SS,Open,0,0.0
+China,Shanghai Composite,000001.SS,Volume,0,0.0
+Australia,S&P/ASX 200,^AXJO,Adj Close,0,0.0
+Australia,S&P/ASX 200,^AXJO,Close,0,0.0
+Australia,S&P/ASX 200,^AXJO,High,0,0.0
+Australia,S&P/ASX 200,^AXJO,Low,0,0.0
+Australia,S&P/ASX 200,^AXJO,Open,0,0.0
+Australia,S&P/ASX 200,^AXJO,Volume,0,0.0
+Brazil,IBOVESPA,^BVSP,Adj Close,0,0.0
+Brazil,IBOVESPA,^BVSP,Close,0,0.0
+Brazil,IBOVESPA,^BVSP,High,0,0.0
+Brazil,IBOVESPA,^BVSP,Low,0,0.0
+Brazil,IBOVESPA,^BVSP,Open,0,0.0
+Brazil,IBOVESPA,^BVSP,Volume,0,0.0

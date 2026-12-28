@@ -1,0 +1,23 @@
+{
+    "project": "MFDL-Finance",
+    "chapter": 10,
+    "section": "10.1",
+    "section_title": "Project Integration and Validation Framework",
+    "timestamp_utc": "2026-12-23T06:03:49.247749+00:00",
+    "project_root": "/content/drive/MyDrive/MFDL-Finance",
+    "artifact_count": 1529,
+    "tabular_file_count": 764,
+    "notebook_count": 0,
+    "available_chapter_9_anchors": 2,
+    "total_chapter_9_anchors": 2,
+    "passed_checks": 10,
+    "warnings": 0,
+    "critical_failures": 0,
+    "structural_integration_score": 100.0,
+    "interpretation": "Structural project readiness only; not a financial model performance score.",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.4.6",
+    "overall_status": "PASS"
+}

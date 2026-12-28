@@ -1,0 +1,13 @@
+file,exists,nonempty,status
+outputs/section_10_10/tables/project_component_validation.csv,True,True,PASS
+outputs/section_10_10/tables/chapter_10_section_artifact_validation.csv,True,True,PASS
+outputs/section_10_10/tables/previous_section_execution_evidence.csv,True,True,PASS
+outputs/section_10_10/tables/section_summary_artifact_inventory.csv,True,True,PASS
+outputs/section_10_10/tables/documentation_integrity_validation.csv,True,True,PASS
+outputs/section_10_10/tables/final_project_artifact_inventory.csv,True,True,PASS
+outputs/section_10_10/tables/final_project_limitations_register.csv,True,True,PASS
+outputs/section_10_10/tables/final_project_evidence_register.csv,True,True,PASS
+outputs/section_10_10/tables/final_validation_checks.csv,True,True,PASS
+outputs/section_10_10/tables/final_computational_environment.json,True,True,PASS
+outputs/section_10_10/tables/final_project_completion_manifest.json,True,True,PASS
+docs/section_10_10/FINAL_PROJECT_VALIDATION_REPORT.md,True,True,PASS

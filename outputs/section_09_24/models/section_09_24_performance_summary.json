@@ -1,0 +1,15 @@
+{
+    "section": "9.24",
+    "selected_model": "Random Forest",
+    "number_of_markets": 8,
+    "number_of_features": 99,
+    "training_observations": 2142,
+    "testing_observations": 250,
+    "training_positive_events": 154,
+    "testing_positive_events": 8,
+    "training_event_rate": 0.0718954248366013,
+    "testing_event_rate": 0.032,
+    "benchmark_brier_score": 0.03256764492289291,
+    "selected_model_brier_score": 0.05979456955533814,
+    "selected_model_brier_skill": -0.836011467728405
+}

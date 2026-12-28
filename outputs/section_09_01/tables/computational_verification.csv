@@ -1,0 +1,52 @@
+check,status
+Unique market-date observations,PASS
+Valid market identifiers,PASS
+Finite financial returns,PASS
+Eight financial markets,PASS
+Chronological market ordering,PASS
+Consistent loss convention,PASS
+Valid future target dates — h=1,PASS
+Valid future target dates — h=5,PASS
+Valid future target dates — h=21,PASS
+Australia: calibration sample exists,PASS
+Australia: evaluation sample exists,PASS
+Australia: chronological separation,PASS
+Brazil: calibration sample exists,PASS
+Brazil: evaluation sample exists,PASS
+Brazil: chronological separation,PASS
+China: calibration sample exists,PASS
+China: evaluation sample exists,PASS
+China: chronological separation,PASS
+Germany: calibration sample exists,PASS
+Germany: evaluation sample exists,PASS
+Germany: chronological separation,PASS
+India: calibration sample exists,PASS
+India: evaluation sample exists,PASS
+India: chronological separation,PASS
+Japan: calibration sample exists,PASS
+Japan: evaluation sample exists,PASS
+Japan: chronological separation,PASS
+United Kingdom: calibration sample exists,PASS
+United Kingdom: evaluation sample exists,PASS
+United Kingdom: chronological separation,PASS
+United States: calibration sample exists,PASS
+United States: evaluation sample exists,PASS
+United States: chronological separation,PASS
+No calibration boundary leakage — h=1,PASS
+No calibration boundary leakage — h=5,PASS
+No calibration boundary leakage — h=21,PASS
+Valid confidence levels,PASS
+Forecast target follows forecast origin,PASS
+Nonnegative volatility forecasts,PASS
+Finite volatility forecasts,PASS
+Unique volatility forecast observations,PASS
+Forecast markets match risk panel,PASS
+All forecast origins aligned,PASS
+All forecast targets aligned,PASS
+Regime assignments available,PASS
+Risk panel successfully constructed,PASS
+All requested risk horizons constructed,PASS
+All requested confidence levels configured,PASS
+Integrated volatility risk panel constructed,PASS
+Market summary generated,PASS
+Risk configuration saved,PASS

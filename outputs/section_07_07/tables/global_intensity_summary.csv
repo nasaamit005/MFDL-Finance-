@@ -1,0 +1,3 @@
+sample,n_months,mean_intensity,median_intensity,maximum_intensity,majority_transition_months
+calibration,13,0.09615384615384616,0.0,0.375,0
+evaluation,8,0.125,0.125,0.25,0

@@ -1,0 +1,64 @@
+{
+  "project": "MFDL-Finance",
+  "section": "6.9",
+  "section_name": "Wasserstein Distributional Stress Testing and Risk Transmission",
+  "execution_timestamp_utc": "2026-12-21T10:09:45.024070+00:00",
+  "number_of_markets": 8,
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "number_of_regimes": 3,
+  "quantile_grid_size": 256,
+  "number_of_rolling_windows": 1425,
+  "evaluation_windows": 569,
+  "confidence_levels": [
+    0.95,
+    0.99
+  ],
+  "stress_intensities": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "stress_reference_regime": 2,
+  "bootstrap_repetitions": 1999,
+  "bootstrap_blocks": [
+    6,
+    12,
+    24
+  ],
+  "primary_block_length": 12,
+  "random_seed": 6909,
+  "input_sha256": {
+    "outputs/section_06_01/tables/rolling_distribution_statistics.csv": "9e5cfe7cf5be0d7345ac776ebc8adafc1f76578889d245b83eda1d14a3071f3a",
+    "outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+    "outputs/section_06_05/tables/regime_state_assignments.csv": "ba7fc647f6f49422e5b944608859a58fd0a11c06b6f505589f13b3d091e16efd",
+    "outputs/section_06_05/models/calibrated_regime_barycenters.npz": "383110be519f97c6b2aa27022b0b58000438667fc6d8d0b8d58fe0844b6aa95a",
+    "outputs/section_06_05/metadata/section_06_05_execution_metadata.json": "77f855812b0befddcf3315625ade4dcc2331ef7d7b25445d5db61dacd85b27e2"
+  },
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "plotly_version": "5.24.1",
+  "elapsed_seconds": 21.92536793299996,
+  "limitations": [
+    "Quantile-grid approximation",
+    "Limited extreme-tail resolution",
+    "Overlapping rolling windows",
+    "Conditional bootstrap uncertainty",
+    "Hypothetical stress scenarios",
+    "Descriptive risk associations",
+    "No causal transmission identification",
+    "No portfolio dependence model"
+  ]
+}

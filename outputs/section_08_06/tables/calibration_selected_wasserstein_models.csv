@@ -1,0 +1,49 @@
+market,model,penalty,validation_qlike,selected_overall
+Australia,Pooled,0.0,-8.842053503994745,False
+Australia,ReturnShock,0.001,-8.87117631726896,False
+Australia,Wasserstein,0.001,-8.8696155285787,False
+Australia,ReturnShock_W2,0.001,-8.891410170896513,False
+Australia,Multiscale_W2,0.1,-8.890284175654235,False
+Australia,Regime_Multiscale_W2,0.1,-8.898408062907407,True
+Brazil,Pooled,0.0,-7.676381493055409,False
+Brazil,ReturnShock,0.001,-7.67892794003845,False
+Brazil,Wasserstein,1.0,-7.67903287422509,False
+Brazil,ReturnShock_W2,1.0,-7.6800475210289685,False
+Brazil,Multiscale_W2,1.0,-7.680962100593022,False
+Brazil,Regime_Multiscale_W2,1.0,-7.684251776269871,True
+China,Pooled,0.0,-7.811002133637617,False
+China,ReturnShock,1.0,-7.841682565859052,False
+China,Wasserstein,1.0,-7.835208018792159,False
+China,ReturnShock_W2,1.0,-7.854650972347795,False
+China,Multiscale_W2,1.0,-7.867636332228658,False
+China,Regime_Multiscale_W2,1.0,-7.876414855098719,True
+Germany,Pooled,0.0,-8.192625741539985,False
+Germany,ReturnShock,0.1,-8.218049733476493,False
+Germany,Wasserstein,0.001,-8.252084347287392,False
+Germany,ReturnShock_W2,0.01,-8.259343266715044,False
+Germany,Multiscale_W2,0.1,-8.269386384481864,False
+Germany,Regime_Multiscale_W2,0.001,-8.332008344003492,True
+India,Pooled,0.0,-8.523982464657113,False
+India,ReturnShock,0.001,-8.535663849214712,False
+India,Wasserstein,0.001,-8.526478193343126,False
+India,ReturnShock_W2,0.001,-8.538111043796661,False
+India,Multiscale_W2,0.001,-8.544568679955496,False
+India,Regime_Multiscale_W2,0.001,-8.562774920516578,True
+Japan,Pooled,0.0,-7.997800015335241,False
+Japan,ReturnShock,0.001,-8.026903041519908,False
+Japan,Wasserstein,0.001,-8.01358903186559,False
+Japan,ReturnShock_W2,0.001,-8.0383787574506,False
+Japan,Multiscale_W2,0.1,-8.022311276685903,False
+Japan,Regime_Multiscale_W2,0.1,-8.054772482126825,True
+United Kingdom,Pooled,0.0,-8.669158034131062,False
+United Kingdom,ReturnShock,0.1,-8.713271406326728,False
+United Kingdom,Wasserstein,0.001,-8.689774604860062,False
+United Kingdom,ReturnShock_W2,0.1,-8.727988865895853,False
+United Kingdom,Multiscale_W2,0.1,-8.736497656621022,False
+United Kingdom,Regime_Multiscale_W2,0.1,-8.76157619802462,True
+United States,Pooled,0.0,-8.371788558778327,False
+United States,ReturnShock,0.001,-8.422711754101273,True
+United States,Wasserstein,1.0,-8.391303770972769,False
+United States,ReturnShock_W2,0.1,-8.41657982775342,False
+United States,Multiscale_W2,0.001,-8.39426857779432,False
+United States,Regime_Multiscale_W2,0.001,-8.38896007843192,False

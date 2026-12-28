@@ -1,0 +1,32 @@
+market,model,converged,parameters_valid,chronological_split_valid,number_of_forecasts
+Australia,GARCH,True,True,True,1494
+Australia,GJR-GARCH,True,True,True,1494
+Australia,EGARCH,True,True,True,1494
+Australia,TARCH,True,True,True,1494
+Brazil,GARCH,True,True,True,1485
+Brazil,GJR-GARCH,True,True,True,1485
+Brazil,EGARCH,True,True,True,1485
+Brazil,TARCH,True,True,True,1485
+China,GARCH,True,True,True,1444
+China,GJR-GARCH,True,True,True,1444
+China,EGARCH,True,True,True,1444
+Germany,GARCH,True,True,True,1516
+Germany,GJR-GARCH,True,True,True,1516
+Germany,EGARCH,True,True,True,1516
+Germany,TARCH,True,True,True,1516
+India,GARCH,True,True,True,1449
+India,GJR-GARCH,True,True,True,1449
+India,EGARCH,True,True,True,1449
+India,TARCH,True,True,True,1449
+Japan,GARCH,True,True,True,1454
+Japan,GJR-GARCH,True,True,True,1454
+Japan,EGARCH,True,True,True,1454
+Japan,TARCH,True,True,True,1454
+United Kingdom,GARCH,True,True,True,1496
+United Kingdom,GJR-GARCH,True,True,True,1496
+United Kingdom,EGARCH,True,True,True,1496
+United Kingdom,TARCH,True,True,True,1496
+United States,GARCH,True,True,True,1502
+United States,GJR-GARCH,True,True,True,1502
+United States,EGARCH,True,True,True,1502
+United States,TARCH,True,True,True,1502

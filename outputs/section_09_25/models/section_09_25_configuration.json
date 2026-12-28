@@ -1,0 +1,12 @@
+{
+    "section": "9.25",
+    "title": "Integrated Advanced Financial Risk Modelling Pipeline",
+    "project": "MFDL-Finance",
+    "timestamp_utc": "2026-12-22T18:52:30.393945+00:00",
+    "panel_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+    "forecast_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv",
+    "forecast_format": "wide",
+    "evaluation": "Common-date out-of-sample evaluation",
+    "benchmark": "historical_benchmark",
+    "previous_sections_modified": false
+}

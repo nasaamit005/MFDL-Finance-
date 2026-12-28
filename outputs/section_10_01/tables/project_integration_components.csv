@@ -1,0 +1,6 @@
+component,passed,weight,weighted_points
+project_structure,True,0.25,25.0
+artifact_discovery,True,0.2,20.0
+tabular_inspection,True,0.2,20.0
+notebook_inspection,True,0.15,15.0
+critical_integration_outputs,True,0.2,20.0

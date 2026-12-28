@@ -1,0 +1,17 @@
+check,passed
+Unique integrated observation keys,True
+Chronological separation,True
+Valid regime identifiers,True
+All benchmark methods available,True
+Occupancy probabilities normalized,True
+Structural alarm indicators valid,True
+Sequential alarm indicators valid,True
+Transition indicators valid,True
+Missing sequential observations preserved,True
+All nine prior sections inventoried,True
+Positive observed regime durations,True
+Evaluation summary available,True
+transition_rate within probability bounds,True
+structural_alarm_rate within probability bounds,True
+sequential_alarm_rate within probability bounds,True
+structural_transition_jaccard within probability bounds,True

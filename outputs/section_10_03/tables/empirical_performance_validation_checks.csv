@@ -1,0 +1,14 @@
+validation_check,status,details
+Forecast dataset availability,PASS,250 forecast observations loaded
+Integrated financial loss panel availability,PASS,31832 financial loss observations loaded
+Forecast probability schema and numerical validity,PASS,4 models; 250 common valid observations; 8 positive events; 242 negative events
+Market-level empirical loss analysis,PASS,8 market groups evaluated
+All four forecast models evaluated,PASS,4 models evaluated
+Forecast metrics finite,PASS,"Brier, log loss, ROC-AUC and average precision checked"
+Brier scores within valid range,PASS,All Brier scores must lie between zero and one
+ROC-AUC values within valid range,PASS,All ROC-AUC values must lie between zero and one
+Market-level loss statistics generated,PASS,8 market groups evaluated
+VaR and Expected Shortfall ordering,PASS,Upper-tail empirical ES should be at least as large as its corresponding empirical VaR for the same observations
+Bootstrap comparison generated,PASS,3 model-versus-benchmark comparisons generated
+Calibration diagnostics generated,PASS,40 calibration-bin records generated
+Empirical figures generated,PASS,Six empirical performance figures checked

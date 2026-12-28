@@ -1,0 +1,393 @@
+sample,market_i,market_j,lag_months,n_overlap_months,lagged_phi
+calibration,Australia,Brazil,-3,10,
+calibration,Australia,Brazil,-2,11,
+calibration,Australia,Brazil,-1,12,
+calibration,Australia,Brazil,0,13,-0.08333333333333336
+calibration,Australia,Brazil,1,12,-0.09090909090909091
+calibration,Australia,Brazil,2,11,-0.1
+calibration,Australia,Brazil,3,10,-0.11111111111111112
+calibration,Australia,China,-3,10,-0.11111111111111112
+calibration,Australia,China,-2,11,-0.1
+calibration,Australia,China,-1,12,-0.09090909090909091
+calibration,Australia,China,0,13,-0.12309149097933272
+calibration,Australia,China,1,12,-0.13483997249264842
+calibration,Australia,China,2,11,0.670820393249937
+calibration,Australia,China,3,10,-0.16666666666666666
+calibration,Australia,Germany,-3,10,-0.11111111111111113
+calibration,Australia,Germany,-2,11,-0.1
+calibration,Australia,Germany,-1,12,1.0
+calibration,Australia,Germany,0,13,-0.08333333333333333
+calibration,Australia,Germany,1,12,-0.09090909090909091
+calibration,Australia,Germany,2,11,-0.10000000000000002
+calibration,Australia,Germany,3,10,-0.11111111111111113
+calibration,Australia,India,-3,10,-0.11111111111111113
+calibration,Australia,India,-2,11,-0.1
+calibration,Australia,India,-1,12,1.0
+calibration,Australia,India,0,13,-0.08333333333333333
+calibration,Australia,India,1,12,-0.09090909090909091
+calibration,Australia,India,2,11,-0.10000000000000002
+calibration,Australia,India,3,10,-0.11111111111111113
+calibration,Australia,Japan,-3,10,-0.11111111111111113
+calibration,Australia,Japan,-2,11,-0.10000000000000002
+calibration,Australia,Japan,-1,12,-0.09090909090909093
+calibration,Australia,Japan,0,13,-0.1230914909793327
+calibration,Australia,Japan,1,12,-0.09090909090909091
+calibration,Australia,Japan,2,11,-0.1
+calibration,Australia,Japan,3,10,-0.11111111111111112
+calibration,Australia,United Kingdom,-3,10,
+calibration,Australia,United Kingdom,-2,11,-0.1
+calibration,Australia,United Kingdom,-1,12,-0.09090909090909091
+calibration,Australia,United Kingdom,0,13,-0.08333333333333333
+calibration,Australia,United Kingdom,1,12,-0.09090909090909091
+calibration,Australia,United Kingdom,2,11,-0.1
+calibration,Australia,United Kingdom,3,10,0.9999999999999998
+calibration,Australia,United States,-3,10,-0.11111111111111113
+calibration,Australia,United States,-2,11,-0.1
+calibration,Australia,United States,-1,12,1.0
+calibration,Australia,United States,0,13,-0.08333333333333333
+calibration,Australia,United States,1,12,-0.09090909090909091
+calibration,Australia,United States,2,11,-0.10000000000000002
+calibration,Australia,United States,3,10,-0.11111111111111113
+calibration,Brazil,China,-3,10,0.9999999999999998
+calibration,Brazil,China,-2,11,-0.1
+calibration,Brazil,China,-1,12,-0.09090909090909093
+calibration,Brazil,China,0,13,0.6770032003863299
+calibration,Brazil,China,1,12,
+calibration,Brazil,China,2,11,
+calibration,Brazil,China,3,10,
+calibration,Brazil,Germany,-3,10,-0.11111111111111112
+calibration,Brazil,Germany,-2,11,-0.1
+calibration,Brazil,Germany,-1,12,-0.09090909090909091
+calibration,Brazil,Germany,0,13,-0.08333333333333336
+calibration,Brazil,Germany,1,12,
+calibration,Brazil,Germany,2,11,
+calibration,Brazil,Germany,3,10,
+calibration,Brazil,India,-3,10,-0.11111111111111112
+calibration,Brazil,India,-2,11,-0.1
+calibration,Brazil,India,-1,12,-0.09090909090909091
+calibration,Brazil,India,0,13,-0.08333333333333336
+calibration,Brazil,India,1,12,
+calibration,Brazil,India,2,11,
+calibration,Brazil,India,3,10,
+calibration,Brazil,Japan,-3,10,-0.11111111111111113
+calibration,Brazil,Japan,-2,11,-0.10000000000000002
+calibration,Brazil,Japan,-1,12,-0.09090909090909094
+calibration,Brazil,Japan,0,13,0.6770032003863299
+calibration,Brazil,Japan,1,12,
+calibration,Brazil,Japan,2,11,
+calibration,Brazil,Japan,3,10,
+calibration,Brazil,United Kingdom,-3,10,
+calibration,Brazil,United Kingdom,-2,11,1.0
+calibration,Brazil,United Kingdom,-1,12,-0.09090909090909093
+calibration,Brazil,United Kingdom,0,13,-0.08333333333333333
+calibration,Brazil,United Kingdom,1,12,
+calibration,Brazil,United Kingdom,2,11,
+calibration,Brazil,United Kingdom,3,10,
+calibration,Brazil,United States,-3,10,-0.11111111111111112
+calibration,Brazil,United States,-2,11,-0.1
+calibration,Brazil,United States,-1,12,-0.09090909090909091
+calibration,Brazil,United States,0,13,-0.08333333333333336
+calibration,Brazil,United States,1,12,
+calibration,Brazil,United States,2,11,
+calibration,Brazil,United States,3,10,
+calibration,China,Germany,-3,10,0.6666666666666667
+calibration,China,Germany,-2,11,-0.149071198499986
+calibration,China,Germany,-1,12,-0.13483997249264845
+calibration,China,Germany,0,13,-0.12309149097933272
+calibration,China,Germany,1,12,-0.09090909090909091
+calibration,China,Germany,2,11,-0.10000000000000002
+calibration,China,Germany,3,10,-0.11111111111111112
+calibration,China,India,-3,10,0.6666666666666667
+calibration,China,India,-2,11,-0.149071198499986
+calibration,China,India,-1,12,-0.13483997249264845
+calibration,China,India,0,13,-0.12309149097933272
+calibration,China,India,1,12,-0.09090909090909091
+calibration,China,India,2,11,-0.10000000000000002
+calibration,China,India,3,10,-0.11111111111111112
+calibration,China,Japan,-3,10,-0.16666666666666669
+calibration,China,Japan,-2,11,-0.14907119849998604
+calibration,China,Japan,-1,12,-0.13483997249264848
+calibration,China,Japan,0,13,0.40909090909090906
+calibration,China,Japan,1,12,-0.09090909090909093
+calibration,China,Japan,2,11,-0.1
+calibration,China,Japan,3,10,0.9999999999999998
+calibration,China,United Kingdom,-3,10,
+calibration,China,United Kingdom,-2,11,0.6708203932499369
+calibration,China,United Kingdom,-1,12,-0.13483997249264845
+calibration,China,United Kingdom,0,13,-0.12309149097933272
+calibration,China,United Kingdom,1,12,1.0
+calibration,China,United Kingdom,2,11,-0.1
+calibration,China,United Kingdom,3,10,-0.11111111111111112
+calibration,China,United States,-3,10,0.6666666666666667
+calibration,China,United States,-2,11,-0.149071198499986
+calibration,China,United States,-1,12,-0.13483997249264845
+calibration,China,United States,0,13,-0.12309149097933272
+calibration,China,United States,1,12,-0.09090909090909091
+calibration,China,United States,2,11,-0.10000000000000002
+calibration,China,United States,3,10,-0.11111111111111112
+calibration,Germany,India,-3,10,-0.11111111111111113
+calibration,Germany,India,-2,11,-0.10000000000000003
+calibration,Germany,India,-1,12,-0.09090909090909091
+calibration,Germany,India,0,13,1.0
+calibration,Germany,India,1,12,-0.09090909090909091
+calibration,Germany,India,2,11,-0.10000000000000002
+calibration,Germany,India,3,10,-0.11111111111111113
+calibration,Germany,Japan,-3,10,-0.11111111111111113
+calibration,Germany,Japan,-2,11,-0.10000000000000005
+calibration,Germany,Japan,-1,12,-0.09090909090909093
+calibration,Germany,Japan,0,13,-0.1230914909793327
+calibration,Germany,Japan,1,12,-0.09090909090909091
+calibration,Germany,Japan,2,11,-0.1
+calibration,Germany,Japan,3,10,-0.11111111111111112
+calibration,Germany,United Kingdom,-3,10,
+calibration,Germany,United Kingdom,-2,11,-0.10000000000000003
+calibration,Germany,United Kingdom,-1,12,-0.09090909090909091
+calibration,Germany,United Kingdom,0,13,-0.08333333333333336
+calibration,Germany,United Kingdom,1,12,-0.09090909090909091
+calibration,Germany,United Kingdom,2,11,-0.1
+calibration,Germany,United Kingdom,3,10,-0.11111111111111113
+calibration,Germany,United States,-3,10,-0.11111111111111113
+calibration,Germany,United States,-2,11,-0.10000000000000003
+calibration,Germany,United States,-1,12,-0.09090909090909091
+calibration,Germany,United States,0,13,1.0
+calibration,Germany,United States,1,12,-0.09090909090909091
+calibration,Germany,United States,2,11,-0.10000000000000002
+calibration,Germany,United States,3,10,-0.11111111111111113
+calibration,India,Japan,-3,10,-0.11111111111111113
+calibration,India,Japan,-2,11,-0.10000000000000005
+calibration,India,Japan,-1,12,-0.09090909090909093
+calibration,India,Japan,0,13,-0.1230914909793327
+calibration,India,Japan,1,12,-0.09090909090909091
+calibration,India,Japan,2,11,-0.1
+calibration,India,Japan,3,10,-0.11111111111111112
+calibration,India,United Kingdom,-3,10,
+calibration,India,United Kingdom,-2,11,-0.10000000000000003
+calibration,India,United Kingdom,-1,12,-0.09090909090909091
+calibration,India,United Kingdom,0,13,-0.08333333333333336
+calibration,India,United Kingdom,1,12,-0.09090909090909091
+calibration,India,United Kingdom,2,11,-0.1
+calibration,India,United Kingdom,3,10,-0.11111111111111113
+calibration,India,United States,-3,10,-0.11111111111111113
+calibration,India,United States,-2,11,-0.10000000000000003
+calibration,India,United States,-1,12,-0.09090909090909091
+calibration,India,United States,0,13,1.0
+calibration,India,United States,1,12,-0.09090909090909091
+calibration,India,United States,2,11,-0.10000000000000002
+calibration,India,United States,3,10,-0.11111111111111113
+calibration,Japan,United Kingdom,-3,10,
+calibration,Japan,United Kingdom,-2,11,1.0
+calibration,Japan,United Kingdom,-1,12,-0.09090909090909093
+calibration,Japan,United Kingdom,0,13,-0.12309149097933272
+calibration,Japan,United Kingdom,1,12,-0.09090909090909094
+calibration,Japan,United Kingdom,2,11,-0.10000000000000003
+calibration,Japan,United Kingdom,3,10,-0.11111111111111113
+calibration,Japan,United States,-3,10,-0.11111111111111112
+calibration,Japan,United States,-2,11,-0.1
+calibration,Japan,United States,-1,12,-0.09090909090909091
+calibration,Japan,United States,0,13,-0.1230914909793327
+calibration,Japan,United States,1,12,-0.09090909090909091
+calibration,Japan,United States,2,11,-0.10000000000000005
+calibration,Japan,United States,3,10,-0.11111111111111113
+calibration,United Kingdom,United States,-3,10,-0.11111111111111113
+calibration,United Kingdom,United States,-2,11,-0.1
+calibration,United Kingdom,United States,-1,12,-0.09090909090909091
+calibration,United Kingdom,United States,0,13,-0.08333333333333336
+calibration,United Kingdom,United States,1,12,-0.09090909090909091
+calibration,United Kingdom,United States,2,11,-0.10000000000000002
+calibration,United Kingdom,United States,3,10,
+evaluation,Australia,Brazil,-3,5,
+evaluation,Australia,Brazil,-2,6,
+evaluation,Australia,Brazil,-1,7,0.9999999999999999
+evaluation,Australia,Brazil,0,8,-0.14285714285714285
+evaluation,Australia,Brazil,1,7,
+evaluation,Australia,Brazil,2,6,
+evaluation,Australia,Brazil,3,5,
+evaluation,Australia,China,-3,5,
+evaluation,Australia,China,-2,6,
+evaluation,Australia,China,-1,7,-0.16666666666666663
+evaluation,Australia,China,0,8,-0.14285714285714285
+evaluation,Australia,China,1,7,-0.16666666666666666
+evaluation,Australia,China,2,6,1.0
+evaluation,Australia,China,3,5,-0.25
+evaluation,Australia,Germany,-3,5,
+evaluation,Australia,Germany,-2,6,
+evaluation,Australia,Germany,-1,7,-0.16666666666666666
+evaluation,Australia,Germany,0,8,-0.14285714285714285
+evaluation,Australia,Germany,1,7,-0.16666666666666666
+evaluation,Australia,Germany,2,6,-0.2
+evaluation,Australia,Germany,3,5,-0.24999999999999997
+evaluation,Australia,India,-3,5,
+evaluation,Australia,India,-2,6,
+evaluation,Australia,India,-1,7,0.6454972243679029
+evaluation,Australia,India,0,8,-0.2182178902359924
+evaluation,Australia,India,1,7,-0.16666666666666666
+evaluation,Australia,India,2,6,-0.2
+evaluation,Australia,India,3,5,-0.24999999999999997
+evaluation,Australia,Japan,-3,5,
+evaluation,Australia,Japan,-2,6,
+evaluation,Australia,Japan,-1,7,
+evaluation,Australia,Japan,0,8,
+evaluation,Australia,Japan,1,7,
+evaluation,Australia,Japan,2,6,
+evaluation,Australia,Japan,3,5,
+evaluation,Australia,United Kingdom,-3,5,
+evaluation,Australia,United Kingdom,-2,6,
+evaluation,Australia,United Kingdom,-1,7,-0.16666666666666663
+evaluation,Australia,United Kingdom,0,8,-0.14285714285714285
+evaluation,Australia,United Kingdom,1,7,-0.16666666666666666
+evaluation,Australia,United Kingdom,2,6,1.0
+evaluation,Australia,United Kingdom,3,5,-0.25
+evaluation,Australia,United States,-3,5,
+evaluation,Australia,United States,-2,6,
+evaluation,Australia,United States,-1,7,-0.16666666666666663
+evaluation,Australia,United States,0,8,-0.14285714285714285
+evaluation,Australia,United States,1,7,1.0
+evaluation,Australia,United States,2,6,-0.2
+evaluation,Australia,United States,3,5,
+evaluation,Brazil,China,-3,5,
+evaluation,Brazil,China,-2,6,
+evaluation,Brazil,China,-1,7,
+evaluation,Brazil,China,0,8,-0.14285714285714285
+evaluation,Brazil,China,1,7,-0.16666666666666663
+evaluation,Brazil,China,2,6,-0.2
+evaluation,Brazil,China,3,5,0.9999999999999999
+evaluation,Brazil,Germany,-3,5,
+evaluation,Brazil,Germany,-2,6,
+evaluation,Brazil,Germany,-1,7,
+evaluation,Brazil,Germany,0,8,-0.14285714285714285
+evaluation,Brazil,Germany,1,7,-0.16666666666666663
+evaluation,Brazil,Germany,2,6,-0.2
+evaluation,Brazil,Germany,3,5,-0.24999999999999997
+evaluation,Brazil,India,-3,5,
+evaluation,Brazil,India,-2,6,
+evaluation,Brazil,India,-1,7,
+evaluation,Brazil,India,0,8,0.6546536707079771
+evaluation,Brazil,India,1,7,-0.16666666666666663
+evaluation,Brazil,India,2,6,-0.20000000000000004
+evaluation,Brazil,India,3,5,-0.24999999999999994
+evaluation,Brazil,Japan,-3,5,
+evaluation,Brazil,Japan,-2,6,
+evaluation,Brazil,Japan,-1,7,
+evaluation,Brazil,Japan,0,8,
+evaluation,Brazil,Japan,1,7,
+evaluation,Brazil,Japan,2,6,
+evaluation,Brazil,Japan,3,5,
+evaluation,Brazil,United Kingdom,-3,5,
+evaluation,Brazil,United Kingdom,-2,6,
+evaluation,Brazil,United Kingdom,-1,7,
+evaluation,Brazil,United Kingdom,0,8,-0.14285714285714285
+evaluation,Brazil,United Kingdom,1,7,-0.16666666666666663
+evaluation,Brazil,United Kingdom,2,6,-0.2
+evaluation,Brazil,United Kingdom,3,5,0.9999999999999999
+evaluation,Brazil,United States,-3,5,
+evaluation,Brazil,United States,-2,6,
+evaluation,Brazil,United States,-1,7,
+evaluation,Brazil,United States,0,8,-0.14285714285714285
+evaluation,Brazil,United States,1,7,-0.16666666666666663
+evaluation,Brazil,United States,2,6,1.0
+evaluation,Brazil,United States,3,5,
+evaluation,China,Germany,-3,5,
+evaluation,China,Germany,-2,6,
+evaluation,China,Germany,-1,7,-0.16666666666666669
+evaluation,China,Germany,0,8,-0.14285714285714285
+evaluation,China,Germany,1,7,-0.16666666666666666
+evaluation,China,Germany,2,6,-0.20000000000000004
+evaluation,China,Germany,3,5,1.0
+evaluation,China,India,-3,5,0.9999999999999999
+evaluation,China,India,-2,6,-0.31622776601683805
+evaluation,China,India,-1,7,-0.25819888974716115
+evaluation,China,India,0,8,-0.2182178902359924
+evaluation,China,India,1,7,-0.16666666666666666
+evaluation,China,India,2,6,1.0
+evaluation,China,India,3,5,-0.24999999999999997
+evaluation,China,Japan,-3,5,
+evaluation,China,Japan,-2,6,
+evaluation,China,Japan,-1,7,
+evaluation,China,Japan,0,8,
+evaluation,China,Japan,1,7,
+evaluation,China,Japan,2,6,
+evaluation,China,Japan,3,5,
+evaluation,China,United Kingdom,-3,5,-0.24999999999999997
+evaluation,China,United Kingdom,-2,6,-0.2
+evaluation,China,United Kingdom,-1,7,-0.16666666666666666
+evaluation,China,United Kingdom,0,8,0.9999999999999999
+evaluation,China,United Kingdom,1,7,-0.16666666666666666
+evaluation,China,United Kingdom,2,6,-0.2
+evaluation,China,United Kingdom,3,5,-0.24999999999999997
+evaluation,China,United States,-3,5,-0.24999999999999994
+evaluation,China,United States,-2,6,-0.2
+evaluation,China,United States,-1,7,1.0
+evaluation,China,United States,0,8,-0.14285714285714285
+evaluation,China,United States,1,7,-0.16666666666666666
+evaluation,China,United States,2,6,-0.20000000000000007
+evaluation,China,United States,3,5,
+evaluation,Germany,India,-3,5,-0.24999999999999997
+evaluation,Germany,India,-2,6,-0.31622776601683805
+evaluation,Germany,India,-1,7,0.6454972243679029
+evaluation,Germany,India,0,8,-0.2182178902359924
+evaluation,Germany,India,1,7,-0.16666666666666666
+evaluation,Germany,India,2,6,
+evaluation,Germany,India,3,5,
+evaluation,Germany,Japan,-3,5,
+evaluation,Germany,Japan,-2,6,
+evaluation,Germany,Japan,-1,7,
+evaluation,Germany,Japan,0,8,
+evaluation,Germany,Japan,1,7,
+evaluation,Germany,Japan,2,6,
+evaluation,Germany,Japan,3,5,
+evaluation,Germany,United Kingdom,-3,5,1.0
+evaluation,Germany,United Kingdom,-2,6,-0.20000000000000004
+evaluation,Germany,United Kingdom,-1,7,-0.16666666666666666
+evaluation,Germany,United Kingdom,0,8,-0.14285714285714285
+evaluation,Germany,United Kingdom,1,7,-0.16666666666666666
+evaluation,Germany,United Kingdom,2,6,
+evaluation,Germany,United Kingdom,3,5,
+evaluation,Germany,United States,-3,5,-0.24999999999999997
+evaluation,Germany,United States,-2,6,-0.2
+evaluation,Germany,United States,-1,7,-0.16666666666666666
+evaluation,Germany,United States,0,8,-0.14285714285714285
+evaluation,Germany,United States,1,7,-0.16666666666666666
+evaluation,Germany,United States,2,6,
+evaluation,Germany,United States,3,5,
+evaluation,India,Japan,-3,5,
+evaluation,India,Japan,-2,6,
+evaluation,India,Japan,-1,7,
+evaluation,India,Japan,0,8,
+evaluation,India,Japan,1,7,
+evaluation,India,Japan,2,6,
+evaluation,India,Japan,3,5,
+evaluation,India,United Kingdom,-3,5,-0.24999999999999997
+evaluation,India,United Kingdom,-2,6,1.0
+evaluation,India,United Kingdom,-1,7,-0.16666666666666666
+evaluation,India,United Kingdom,0,8,-0.21821789023599236
+evaluation,India,United Kingdom,1,7,-0.25819888974716115
+evaluation,India,United Kingdom,2,6,-0.31622776601683805
+evaluation,India,United Kingdom,3,5,0.9999999999999999
+evaluation,India,United States,-3,5,1.0
+evaluation,India,United States,-2,6,-0.2
+evaluation,India,United States,-1,7,-0.16666666666666666
+evaluation,India,United States,0,8,-0.21821789023599236
+evaluation,India,United States,1,7,-0.25819888974716115
+evaluation,India,United States,2,6,0.6324555320336761
+evaluation,India,United States,3,5,
+evaluation,Japan,United Kingdom,-3,5,
+evaluation,Japan,United Kingdom,-2,6,
+evaluation,Japan,United Kingdom,-1,7,
+evaluation,Japan,United Kingdom,0,8,
+evaluation,Japan,United Kingdom,1,7,
+evaluation,Japan,United Kingdom,2,6,
+evaluation,Japan,United Kingdom,3,5,
+evaluation,Japan,United States,-3,5,
+evaluation,Japan,United States,-2,6,
+evaluation,Japan,United States,-1,7,
+evaluation,Japan,United States,0,8,
+evaluation,Japan,United States,1,7,
+evaluation,Japan,United States,2,6,
+evaluation,Japan,United States,3,5,
+evaluation,United Kingdom,United States,-3,5,-0.24999999999999994
+evaluation,United Kingdom,United States,-2,6,-0.2
+evaluation,United Kingdom,United States,-1,7,1.0
+evaluation,United Kingdom,United States,0,8,-0.14285714285714285
+evaluation,United Kingdom,United States,1,7,-0.16666666666666666
+evaluation,United Kingdom,United States,2,6,-0.20000000000000007
+evaluation,United Kingdom,United States,3,5,

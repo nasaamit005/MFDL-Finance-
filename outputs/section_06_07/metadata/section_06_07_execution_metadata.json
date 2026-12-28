@@ -1,0 +1,49 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.7",
+    "title": "Distributional Regime Stability, Robustness and Model Sensitivity Analysis",
+    "execution_utc": "2026-12-21T10:02:03.396842+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "random_seed": 42,
+    "reference_regimes": 3,
+    "candidate_regimes": [
+        2,
+        3,
+        4,
+        5
+    ],
+    "bootstrap_replications": 100,
+    "primary_block_length": 12,
+    "block_length_sensitivity": [
+        6,
+        12,
+        24
+    ],
+    "bootstrap_kmeans_initialisations": 10,
+    "reference_kmeans_initialisations": 50,
+    "initialisation_sensitivity_runs": 30,
+    "number_of_markets": 8,
+    "calibration_windows": 856,
+    "evaluation_windows": 569,
+    "bootstrap_method": "Market-stratified stationary bootstrap of calibration Wasserstein embeddings",
+    "centroid_alignment": "Hungarian optimal assignment using squared Wasserstein embedding distances",
+    "evaluation_policy": "Fixed evaluation anchors; no evaluation observations used for model refitting",
+    "elapsed_seconds": 113.97206735610962,
+    "limitations": [
+        "Bootstrap stability is conditional on the observed calibration sample.",
+        "Cross-market dependence is not preserved by independent market resampling.",
+        "Rolling-window overlap can inflate stability.",
+        "Bootstrap percentile ranges are descriptive.",
+        "Alternative K values are not selected using evaluation-period results.",
+        "Regime labels across different K values are not directly equivalent.",
+        "Stable clustering does not establish economic validity."
+    ],
+    "input_checksums": {
+        "outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+        "outputs/section_06_05/tables/regime_state_assignments.csv": "ba7fc647f6f49422e5b944608859a58fd0a11c06b6f505589f13b3d091e16efd",
+        "outputs/section_06_05/models/calibrated_regime_barycenters.npz": "383110be519f97c6b2aa27022b0b58000438667fc6d8d0b8d58fe0844b6aa95a",
+        "outputs/section_06_05/metadata/section_06_05_execution_metadata.json": "77f855812b0befddcf3315625ade4dcc2331ef7d7b25445d5db61dacd85b27e2"
+    }
+}

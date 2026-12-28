@@ -1,0 +1,38 @@
+{
+    "section": "6.10",
+    "method": "Wasserstein distributionally robust optimisation",
+    "wasserstein_order": 2,
+    "distribution_dimension": 1,
+    "number_of_regimes": 3,
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "radius_quantile": 0.95,
+    "radius_multipliers": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+    ],
+    "regime_ambiguity_radii": {
+        "0": 0.002551001805667035,
+        "1": 0.0034522978467635833,
+        "2": 0.008383846962379168
+    },
+    "exposure_constraints": {
+        "minimum": 0.25,
+        "maximum": 1.0,
+        "reference": 1.0
+    },
+    "tracking_penalty": 0.025,
+    "adjustment_cost": 0.001,
+    "cash_return_assumption": 0.0,
+    "radius_calibration": "calibration sample only",
+    "risk_measure": "Expected Shortfall",
+    "evaluation": "next rolling distribution proxy",
+    "return_support": "unrestricted real line",
+    "transaction_cost_definition": "one-period adjustment relative to benchmark exposure",
+    "formal_coverage_guarantee": false
+}

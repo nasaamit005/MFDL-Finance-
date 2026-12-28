@@ -1,0 +1,223 @@
+check,status
+Eight financial markets loaded,PASS
+Unique market-date observations,PASS
+Chronological ordering,PASS
+Valid confidence levels,PASS
+Empirical quantile unit test,PASS
+Upper quantile unit test,PASS
+Quantile loss nonnegative,PASS
+Australia: consistent calibration boundary,PASS
+Australia: ordered historical targets h=1,PASS
+Australia: finite historical losses h=1,PASS
+Australia: calibration data available h=1,PASS
+Australia: evaluation data available h=1,PASS
+Australia: calibration target boundary h=1,PASS
+Australia: evaluation origins after calibration h=1,PASS
+Australia: rolling forecasts available h=1,PASS
+Australia: no rolling look-ahead h=1,PASS
+Australia: ordered historical targets h=5,PASS
+Australia: finite historical losses h=5,PASS
+Australia: calibration data available h=5,PASS
+Australia: evaluation data available h=5,PASS
+Australia: calibration target boundary h=5,PASS
+Australia: evaluation origins after calibration h=5,PASS
+Australia: rolling forecasts available h=5,PASS
+Australia: no rolling look-ahead h=5,PASS
+Australia: ordered historical targets h=21,PASS
+Australia: finite historical losses h=21,PASS
+Australia: calibration data available h=21,PASS
+Australia: evaluation data available h=21,PASS
+Australia: calibration target boundary h=21,PASS
+Australia: evaluation origins after calibration h=21,PASS
+Australia: rolling forecasts available h=21,PASS
+Australia: no rolling look-ahead h=21,PASS
+Brazil: consistent calibration boundary,PASS
+Brazil: ordered historical targets h=1,PASS
+Brazil: finite historical losses h=1,PASS
+Brazil: calibration data available h=1,PASS
+Brazil: evaluation data available h=1,PASS
+Brazil: calibration target boundary h=1,PASS
+Brazil: evaluation origins after calibration h=1,PASS
+Brazil: rolling forecasts available h=1,PASS
+Brazil: no rolling look-ahead h=1,PASS
+Brazil: ordered historical targets h=5,PASS
+Brazil: finite historical losses h=5,PASS
+Brazil: calibration data available h=5,PASS
+Brazil: evaluation data available h=5,PASS
+Brazil: calibration target boundary h=5,PASS
+Brazil: evaluation origins after calibration h=5,PASS
+Brazil: rolling forecasts available h=5,PASS
+Brazil: no rolling look-ahead h=5,PASS
+Brazil: ordered historical targets h=21,PASS
+Brazil: finite historical losses h=21,PASS
+Brazil: calibration data available h=21,PASS
+Brazil: evaluation data available h=21,PASS
+Brazil: calibration target boundary h=21,PASS
+Brazil: evaluation origins after calibration h=21,PASS
+Brazil: rolling forecasts available h=21,PASS
+Brazil: no rolling look-ahead h=21,PASS
+China: consistent calibration boundary,PASS
+China: ordered historical targets h=1,PASS
+China: finite historical losses h=1,PASS
+China: calibration data available h=1,PASS
+China: evaluation data available h=1,PASS
+China: calibration target boundary h=1,PASS
+China: evaluation origins after calibration h=1,PASS
+China: rolling forecasts available h=1,PASS
+China: no rolling look-ahead h=1,PASS
+China: ordered historical targets h=5,PASS
+China: finite historical losses h=5,PASS
+China: calibration data available h=5,PASS
+China: evaluation data available h=5,PASS
+China: calibration target boundary h=5,PASS
+China: evaluation origins after calibration h=5,PASS
+China: rolling forecasts available h=5,PASS
+China: no rolling look-ahead h=5,PASS
+China: ordered historical targets h=21,PASS
+China: finite historical losses h=21,PASS
+China: calibration data available h=21,PASS
+China: evaluation data available h=21,PASS
+China: calibration target boundary h=21,PASS
+China: evaluation origins after calibration h=21,PASS
+China: rolling forecasts available h=21,PASS
+China: no rolling look-ahead h=21,PASS
+Germany: consistent calibration boundary,PASS
+Germany: ordered historical targets h=1,PASS
+Germany: finite historical losses h=1,PASS
+Germany: calibration data available h=1,PASS
+Germany: evaluation data available h=1,PASS
+Germany: calibration target boundary h=1,PASS
+Germany: evaluation origins after calibration h=1,PASS
+Germany: rolling forecasts available h=1,PASS
+Germany: no rolling look-ahead h=1,PASS
+Germany: ordered historical targets h=5,PASS
+Germany: finite historical losses h=5,PASS
+Germany: calibration data available h=5,PASS
+Germany: evaluation data available h=5,PASS
+Germany: calibration target boundary h=5,PASS
+Germany: evaluation origins after calibration h=5,PASS
+Germany: rolling forecasts available h=5,PASS
+Germany: no rolling look-ahead h=5,PASS
+Germany: ordered historical targets h=21,PASS
+Germany: finite historical losses h=21,PASS
+Germany: calibration data available h=21,PASS
+Germany: evaluation data available h=21,PASS
+Germany: calibration target boundary h=21,PASS
+Germany: evaluation origins after calibration h=21,PASS
+Germany: rolling forecasts available h=21,PASS
+Germany: no rolling look-ahead h=21,PASS
+India: consistent calibration boundary,PASS
+India: ordered historical targets h=1,PASS
+India: finite historical losses h=1,PASS
+India: calibration data available h=1,PASS
+India: evaluation data available h=1,PASS
+India: calibration target boundary h=1,PASS
+India: evaluation origins after calibration h=1,PASS
+India: rolling forecasts available h=1,PASS
+India: no rolling look-ahead h=1,PASS
+India: ordered historical targets h=5,PASS
+India: finite historical losses h=5,PASS
+India: calibration data available h=5,PASS
+India: evaluation data available h=5,PASS
+India: calibration target boundary h=5,PASS
+India: evaluation origins after calibration h=5,PASS
+India: rolling forecasts available h=5,PASS
+India: no rolling look-ahead h=5,PASS
+India: ordered historical targets h=21,PASS
+India: finite historical losses h=21,PASS
+India: calibration data available h=21,PASS
+India: evaluation data available h=21,PASS
+India: calibration target boundary h=21,PASS
+India: evaluation origins after calibration h=21,PASS
+India: rolling forecasts available h=21,PASS
+India: no rolling look-ahead h=21,PASS
+Japan: consistent calibration boundary,PASS
+Japan: ordered historical targets h=1,PASS
+Japan: finite historical losses h=1,PASS
+Japan: calibration data available h=1,PASS
+Japan: evaluation data available h=1,PASS
+Japan: calibration target boundary h=1,PASS
+Japan: evaluation origins after calibration h=1,PASS
+Japan: rolling forecasts available h=1,PASS
+Japan: no rolling look-ahead h=1,PASS
+Japan: ordered historical targets h=5,PASS
+Japan: finite historical losses h=5,PASS
+Japan: calibration data available h=5,PASS
+Japan: evaluation data available h=5,PASS
+Japan: calibration target boundary h=5,PASS
+Japan: evaluation origins after calibration h=5,PASS
+Japan: rolling forecasts available h=5,PASS
+Japan: no rolling look-ahead h=5,PASS
+Japan: ordered historical targets h=21,PASS
+Japan: finite historical losses h=21,PASS
+Japan: calibration data available h=21,PASS
+Japan: evaluation data available h=21,PASS
+Japan: calibration target boundary h=21,PASS
+Japan: evaluation origins after calibration h=21,PASS
+Japan: rolling forecasts available h=21,PASS
+Japan: no rolling look-ahead h=21,PASS
+United Kingdom: consistent calibration boundary,PASS
+United Kingdom: ordered historical targets h=1,PASS
+United Kingdom: finite historical losses h=1,PASS
+United Kingdom: calibration data available h=1,PASS
+United Kingdom: evaluation data available h=1,PASS
+United Kingdom: calibration target boundary h=1,PASS
+United Kingdom: evaluation origins after calibration h=1,PASS
+United Kingdom: rolling forecasts available h=1,PASS
+United Kingdom: no rolling look-ahead h=1,PASS
+United Kingdom: ordered historical targets h=5,PASS
+United Kingdom: finite historical losses h=5,PASS
+United Kingdom: calibration data available h=5,PASS
+United Kingdom: evaluation data available h=5,PASS
+United Kingdom: calibration target boundary h=5,PASS
+United Kingdom: evaluation origins after calibration h=5,PASS
+United Kingdom: rolling forecasts available h=5,PASS
+United Kingdom: no rolling look-ahead h=5,PASS
+United Kingdom: ordered historical targets h=21,PASS
+United Kingdom: finite historical losses h=21,PASS
+United Kingdom: calibration data available h=21,PASS
+United Kingdom: evaluation data available h=21,PASS
+United Kingdom: calibration target boundary h=21,PASS
+United Kingdom: evaluation origins after calibration h=21,PASS
+United Kingdom: rolling forecasts available h=21,PASS
+United Kingdom: no rolling look-ahead h=21,PASS
+United States: consistent calibration boundary,PASS
+United States: ordered historical targets h=1,PASS
+United States: finite historical losses h=1,PASS
+United States: calibration data available h=1,PASS
+United States: evaluation data available h=1,PASS
+United States: calibration target boundary h=1,PASS
+United States: evaluation origins after calibration h=1,PASS
+United States: rolling forecasts available h=1,PASS
+United States: no rolling look-ahead h=1,PASS
+United States: ordered historical targets h=5,PASS
+United States: finite historical losses h=5,PASS
+United States: calibration data available h=5,PASS
+United States: evaluation data available h=5,PASS
+United States: calibration target boundary h=5,PASS
+United States: evaluation origins after calibration h=5,PASS
+United States: rolling forecasts available h=5,PASS
+United States: no rolling look-ahead h=5,PASS
+United States: ordered historical targets h=21,PASS
+United States: finite historical losses h=21,PASS
+United States: calibration data available h=21,PASS
+United States: evaluation data available h=21,PASS
+United States: calibration target boundary h=21,PASS
+United States: evaluation origins after calibration h=21,PASS
+United States: rolling forecasts available h=21,PASS
+United States: no rolling look-ahead h=21,PASS
+Unique historical VaR forecasts,PASS
+Finite historical VaR forecasts,PASS
+Finite realized losses,PASS
+Forecast targets follow origins,PASS
+All estimation data available at origin,PASS
+Nonnegative quantile loss,PASS
+Common comparison sample available,PASS
+All confidence levels available,PASS
+VaR confidence monotonicity,PASS
+All confidence levels estimated,PASS
+All forecasting horizons estimated,PASS
+Both estimation strategies implemented,PASS
+All exceedance indicators valid,PASS
+Performance summaries generated,PASS
+All eight markets in aggregate comparison,PASS

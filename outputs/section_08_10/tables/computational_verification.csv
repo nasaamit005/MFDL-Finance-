@@ -1,0 +1,26 @@
+check,passed
+Forecast schema validated,True
+All eight markets available,True
+All four model families available,True
+All three estimation strategies available,True
+Forecast chronology valid,True
+No duplicate forecast records,True
+All forecast losses finite,True
+Forecast second moments positive,True
+Common forecast sample aligned,True
+Forecast targets consistent across models,True
+Twelve integrated specifications generated,True
+All specifications cover eight markets,True
+Benchmark available for every market,True
+Statistical comparison schema validated,True
+Feature contribution schema validated,True
+Section 8.9 robustness artifacts available,True
+Chapter artifact inventory generated,True
+Integrated performance tables generated,True
+Aggregate model rankings generated,True
+Leave-one-market-out results generated,True
+Regime-conditioned results generated,True
+Statistical significance integrated,True
+Wasserstein contributions integrated,True
+Static figures generated,True
+Interactive figures generated,True

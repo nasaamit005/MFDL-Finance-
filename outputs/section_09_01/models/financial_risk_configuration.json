@@ -1,0 +1,44 @@
+{
+    "project": "MFDL-Finance",
+    "chapter": 9,
+    "section": "9.1",
+    "section_name": "Financial Risk Foundations and Data Preparation",
+    "random_seed": 42,
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+    ],
+    "primary_confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "forecast_horizons": [
+        1,
+        5,
+        21
+    ],
+    "trading_days_per_year": 252,
+    "loss_convention": "loss = -return",
+    "return_transformation": "Original cleaned return series preserved",
+    "multi_period_target": "Sum of future negative returns; exact cumulative log-return loss if input returns are logarithmic",
+    "risk_units": "Original return units",
+    "expected_shortfall_convention": "Integrated upper-tail quantile with fractional empirical tail weighting",
+    "sample_structure": "Inherited from Chapter 08",
+    "calibration_boundary_policy": "Exclude targets ending after calibration end",
+    "volatility_scaling": "Annualisation used only for descriptive volatility",
+    "forecast_source": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_07/tables/dynamic_volatility_forecasts.csv",
+    "risk_models": [
+        "Historical VaR",
+        "Parametric VaR",
+        "Expected Shortfall",
+        "Conditional Volatility Risk",
+        "Wasserstein Distributional Risk",
+        "Regime-Conditioned Risk",
+        "Distributionally Robust Risk"
+    ],
+    "number_of_markets": 8,
+    "number_of_panel_observations": 31832,
+    "number_of_volatility_forecasts": 142080
+}

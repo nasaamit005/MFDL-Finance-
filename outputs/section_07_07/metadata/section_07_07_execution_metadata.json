@@ -1,0 +1,31 @@
+{
+    "section": "7.7",
+    "title": "Cross-Market Regime Synchronization",
+    "execution_timestamp_utc": "2026-12-21T16:17:28.038017+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_05/tables/regime_state_assignments.csv",
+    "number_of_markets": 8,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "number_of_pairs_per_sample": 28,
+    "maximum_lag_months": 3,
+    "minimum_common_months": 6,
+    "significance_level": 0.05,
+    "calendar_alignment": "Longest contiguous common monthly period",
+    "event_definition": "Within-sample change in assigned regime",
+    "permutation_method": "Exhaustive circular shifts",
+    "multiple_testing": "Benjamini-Hochberg by sample",
+    "lead_lag_inference": "Exploratory",
+    "network_edges": "Positive significant adjusted event correlations",
+    "all_checks_passed": true
+}

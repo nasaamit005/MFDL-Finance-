@@ -1,0 +1,12 @@
+check,status,detail
+Project root available,PASS,/content/drive/MyDrive/MFDL-Finance
+Risk panel input integrity,PASS,Risk panel exists and SHA-256 fingerprint generated
+Forecast input integrity,PASS,Forecast file exists and SHA-256 fingerprint generated
+Risk panel schema valid,PASS,"Required columns: ['date', 'loss', 'market']"
+Forecast schema valid,PASS,4 model probability columns and binary target
+Random-seed reproducibility,PASS,Maximum sequence difference: 0
+Deterministic calculations consistent,PASS,4/4 operations matched
+Environment manifest generated,PASS,20 environment records
+Artifact inventory generated,PASS,1533 project output files inventoried
+Artifact hash operations successful,PASS,0 artifact hashing errors
+Previous Chapter 10 outputs available,PASS,6/6 sections have outputs

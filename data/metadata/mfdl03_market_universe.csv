@@ -1,0 +1,9 @@
+country,market,ticker,currency,data_provider,frequency,start_date,end_date,status
+United States,S&P 500,^GSPC,USD,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+United Kingdom,FTSE 100,^FTSE,GBP,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+Germany,DAX,^GDAXI,EUR,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+Japan,Nikkei 225,^N225,JPY,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+India,NIFTY 50,^NSEI,INR,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+China,Shanghai Composite,000001.SS,CNY,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+Australia,S&P/ASX 200,^AXJO,AUD,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate
+Brazil,IBOVESPA,^BVSP,BRL,Yahoo Finance,1d,2010-01-01,2026-01-01,candidate

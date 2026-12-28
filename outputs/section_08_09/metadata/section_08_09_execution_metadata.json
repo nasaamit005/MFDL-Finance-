@@ -1,0 +1,70 @@
+{
+    "project": "MFDL-Finance",
+    "section": "8.9",
+    "section_title": "Volatility Forecasting Robustness and Sensitivity Analysis",
+    "execution_timestamp_utc": "2026-12-21T17:39:36.307618+00:00",
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_07/tables/dynamic_volatility_forecasts.csv",
+    "configuration": {
+        "section": "8.9",
+        "number_of_subperiods": 4,
+        "extreme_exclusion_fractions": [
+            0.0,
+            0.01,
+            0.05,
+            0.1
+        ],
+        "hac_bandwidths": [
+            5,
+            10,
+            21,
+            42,
+            63
+        ],
+        "primary_hac_bandwidth": 21,
+        "significance_level": 0.05,
+        "minimum_regime_observations": 30,
+        "minimum_hac_observations": 100,
+        "models": [
+            "ReturnShock",
+            "ReturnShock_W2",
+            "Multiscale_W2",
+            "Regime_Multiscale_W2"
+        ],
+        "strategies": [
+            "Fixed",
+            "Rolling",
+            "Expanding"
+        ],
+        "loss_functions": [
+            "qlike_loss",
+            "squared_error",
+            "absolute_error"
+        ]
+    },
+    "n_markets": 8,
+    "n_model_families": 4,
+    "n_strategies": 3,
+    "n_forecasts": 142080,
+    "n_hac_tests": 2400,
+    "n_comparisons": 20,
+    "n_regime_comparisons": 1380,
+    "n_ranking_correlations": 60,
+    "evaluation_start": "2020-01-10 00:00:00",
+    "evaluation_end": "2025-12-31 00:00:00",
+    "execution_seconds": 21.708,
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "scipy_version": "1.16.3",
+    "all_checks_passed": true,
+    "inference_notes": {
+        "loss_difference": "candidate minus reference",
+        "aggregation": "equal-weighted market means",
+        "hac_test": "two-sided asymptotic normal approximation",
+        "multiple_testing": "BH within market, loss, bandwidth and comparison family",
+        "extreme_exclusions": "Retrospective evaluation sensitivity only",
+        "regimes": "Existing forecast-origin labels",
+        "model_refitting": false,
+        "cross_market_inference": "Descriptive; no independence assumption or pooled significance test"
+    }
+}

@@ -1,0 +1,13 @@
+strategy,candidate,reference,n_markets,mean_qlike_difference,markets_significant_improvement,improved_mean_qlike,comparison
+Expanding,Multiscale_W2,ReturnShock,8,-0.0136076833734101,0,True,Multiscale_W2 versus ReturnShock
+Expanding,Multiscale_W2,ReturnShock_W2,8,0.0113597232665179,0,False,Multiscale_W2 versus ReturnShock_W2
+Expanding,Regime_Multiscale_W2,Multiscale_W2,8,0.0196521013537419,1,False,Regime_Multiscale_W2 versus Multiscale_W2
+Expanding,ReturnShock_W2,ReturnShock,8,-0.0249674066399281,0,True,ReturnShock_W2 versus ReturnShock
+Fixed,Multiscale_W2,ReturnShock,8,-0.053272705045351,0,True,Multiscale_W2 versus ReturnShock
+Fixed,Multiscale_W2,ReturnShock_W2,8,-0.0018572926412626,0,True,Multiscale_W2 versus ReturnShock_W2
+Fixed,Regime_Multiscale_W2,Multiscale_W2,8,0.0270026653812369,1,False,Regime_Multiscale_W2 versus Multiscale_W2
+Fixed,ReturnShock_W2,ReturnShock,8,-0.0514154124040884,0,True,ReturnShock_W2 versus ReturnShock
+Rolling,Multiscale_W2,ReturnShock,8,0.1670507016903246,0,False,Multiscale_W2 versus ReturnShock
+Rolling,Multiscale_W2,ReturnShock_W2,8,0.1061947117831837,0,False,Multiscale_W2 versus ReturnShock_W2
+Rolling,Regime_Multiscale_W2,Multiscale_W2,8,0.1648723507463999,0,False,Regime_Multiscale_W2 versus Multiscale_W2
+Rolling,ReturnShock_W2,ReturnShock,8,0.0608559899071409,0,False,ReturnShock_W2 versus ReturnShock

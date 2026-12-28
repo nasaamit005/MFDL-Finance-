@@ -1,0 +1,8 @@
+section,section_directory_exists,artifact_count,validation_files_found,summary_files_found,passed_checks,warning_checks,failed_checks,summary_status,integrated_status,evidence_files
+10.1,True,10,2,1,10,0,0,PASS,PASS,outputs/section_10_01/project_integration_summary.json | outputs/section_10_01/tables/project_validation_checks.csv
+10.2,True,8,2,1,12,0,0,PASS,PASS,outputs/section_10_02/tables/mathematical_statistical_validation_checks.csv | outputs/section_10_02/tables/mathematical_statistical_validation_summary.json | outputs/section_10_02/tables/probability_forecast_validation.csv
+10.3,True,18,1,1,13,0,0,PASS,PASS,outputs/section_10_03/tables/comprehensive_empirical_performance_summary.json | outputs/section_10_03/tables/empirical_performance_validation_checks.csv
+10.4,True,14,1,1,12,0,0,PASS,PASS,outputs/section_10_04/tables/cross_model_benchmark_validation_checks.csv | outputs/section_10_04/tables/cross_model_benchmarking_summary.json
+10.5,True,13,1,1,11,0,0,PASS,PASS,outputs/section_10_05/tables/robustness_sensitivity_summary.json | outputs/section_10_05/tables/robustness_validation_checks.csv
+10.6,True,10,1,1,11,0,0,PASS,PASS,outputs/section_10_06/tables/computational_efficiency_summary.json | outputs/section_10_06/tables/computational_validation_checks.csv
+10.7,True,7,1,1,11,0,0,PASS,PASS,outputs/section_10_07/tables/reproducibility_summary.json | outputs/section_10_07/tables/reproducibility_validation_checks.csv

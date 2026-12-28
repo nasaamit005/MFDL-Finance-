@@ -1,0 +1,53 @@
+{
+    "section": "9.16",
+    "random_seed": 916,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "portfolio_weights": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+    ],
+    "window_size": 750,
+    "test_size": 250,
+    "refit_frequency": 20,
+    "simulation_count": 20000,
+    "confidence_levels": [
+        0.95,
+        0.975,
+        0.99
+    ],
+    "models": [
+        "Historical",
+        "Gaussian",
+        "Student-t",
+        "Filtered-Historical",
+        "Gaussian-GARCH",
+        "Student-t-GARCH"
+    ],
+    "garch_model": "Constant mean GARCH(1,1)",
+    "garch_innovation_distribution": "Normal quasi-likelihood",
+    "copula_marginals": "Empirical innovation distributions",
+    "copula_correlation": "Regularised normal-score correlation",
+    "student_t_estimation": "Profile pseudo-likelihood",
+    "volatility_update": "Daily recursive GARCH variance",
+    "forecast_design": "Chronological rolling out-of-sample",
+    "significance_level": 0.05,
+    "multiple_testing": "Holm adjustment",
+    "dm_variance": "Newey-West Bartlett HAC",
+    "test_start": "2024-10-08",
+    "test_end": "2025-12-30"
+}

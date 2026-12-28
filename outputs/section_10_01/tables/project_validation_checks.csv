@@ -1,0 +1,11 @@
+check_name,severity,status,details
+Project root exists,CRITICAL,PASS,/content/drive/MyDrive/MFDL-Finance
+Data directory exists,CRITICAL,PASS,Project data directory
+Outputs directory exists,CRITICAL,PASS,Project outputs directory
+Notebook directory exists,IMPORTANT,PASS,Project notebook directory
+Project artifacts discovered,IMPORTANT,PASS,1529 artifacts
+Tabular inspection completed,IMPORTANT,PASS,764 / 764 records
+No tabular inspection errors,IMPORTANT,PASS,Dataset inspection errors
+Notebook inspection completed,IMPORTANT,PASS,0 / 0 records
+Critical Chapter 9 outputs available,IMPORTANT,PASS,2 / 2
+No zero-byte artifacts,IMPORTANT,PASS,Empty artifact detection

@@ -1,0 +1,3 @@
+dataset,relative_path,file_exists,file_size_bytes,file_size_mb,sha256,hash_algorithm
+Integrated financial risk panel,outputs/section_09_01/tables/integrated_financial_risk_panel.csv,True,25788001,24.59335422515869,e263166af6acc87762ba3e17d89cd867407416a9a11161f685eb6ade6dbcfd86,sha256
+Out-of-sample systemic risk forecasts,outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv,True,25615,0.024428367614746094,00c593b295d6b1a17b0ef3327edfbb04d78342ef09a786c4fff29d494ac35740,sha256

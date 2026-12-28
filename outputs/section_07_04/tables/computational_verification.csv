@@ -1,0 +1,9 @@
+market,chronology_valid,reference_geometry_valid,control_limit_positive,monitoring_complete,alarm_rule_valid,reset_rule_valid,bootstrap_calibration_valid
+Australia,True,True,True,True,True,True,True
+Brazil,True,True,True,True,True,True,True
+China,True,True,True,True,True,True,True
+Germany,True,True,True,True,True,True,True
+India,True,True,True,True,True,True,True
+Japan,True,True,True,True,True,True,True
+United Kingdom,True,True,True,True,True,True,True
+United States,True,True,True,True,True,True,True

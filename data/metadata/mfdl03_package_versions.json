@@ -1,0 +1,19 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "section": "3.3",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "verified_at_utc": "2026-12-20T12:31:42.606969+00:00",
+    "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "yfinance": "0.2.66",
+        "requests": "2.34.2",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.6.1",
+        "statsmodels": "0.15.0",
+        "arch": null,
+        "matplotlib": "3.10.0",
+        "plotly": "5.24.1"
+    }
+}

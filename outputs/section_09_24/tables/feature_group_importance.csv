@@ -1,0 +1,19 @@
+model,feature_group,total_importance,mean_importance,feature_count
+Gradient Boosting,Cross-market dependence,0.0011746344298998413,0.00039154480996661376,3
+Gradient Boosting,Extreme-event indicators,-0.00045253977386063574,-1.5084659128687858e-05,30
+Gradient Boosting,Financial loss features,-0.020278280333404525,-0.0010139140166702263,20
+Gradient Boosting,Lagged risk indicators,-0.0001934820177784055,-3.8696403555681104e-05,5
+Gradient Boosting,Network systemic risk,0.002293688873925094,0.00015291259159500628,15
+Gradient Boosting,Volatility,-0.008935033638108944,-0.0003436551399272671,26
+Logistic Regression,Cross-market dependence,0.0013160818562741093,0.00043869395209136976,3
+Logistic Regression,Extreme-event indicators,0.01273962854480875,0.0004246542848269583,30
+Logistic Regression,Financial loss features,-0.008375792211635128,-0.0004187896105817564,20
+Logistic Regression,Lagged risk indicators,0.0023167402693192274,0.0004633480538638455,5
+Logistic Regression,Network systemic risk,0.012669503042181677,0.0008446335361454451,15
+Logistic Regression,Volatility,0.04411895233405111,0.0016968827820788889,26
+Random Forest,Cross-market dependence,-0.0008018249024425537,-0.0002672749674808512,3
+Random Forest,Extreme-event indicators,-0.0036638812420581156,-0.00012212937473527052,30
+Random Forest,Financial loss features,-0.007110236007468457,-0.00035551180037342284,20
+Random Forest,Lagged risk indicators,0.00019663559788893478,3.9327119577786954e-05,5
+Random Forest,Network systemic risk,0.00017457165293235377,1.1638110195490251e-05,15
+Random Forest,Volatility,-0.00660213784830395,-0.0002539283787809211,26

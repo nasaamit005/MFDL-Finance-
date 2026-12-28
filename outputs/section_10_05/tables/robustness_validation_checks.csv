@@ -1,0 +1,12 @@
+check,status,detail
+Forecast dataset availability,PASS,250 source observations loaded.
+Common valid forecast sample,PASS,250 observations retained.
+Binary event outcome,PASS,8 events and 242 non-events.
+Four forecasting models available,PASS,4 models evaluated.
+Threshold sensitivity generated,PASS,36 threshold-model combinations.
+Chronological subsample evaluation,PASS,24 model-period evaluations.
+Ordinary bootstrap intervals,PASS,7 intervals generated.
+Block bootstrap intervals,PASS,21 valid intervals generated.
+Cross-market robustness statistics,PASS,8 market groups evaluated.
+Model ranking sensitivity,PASS,88 ranking observations.
+Robustness figures,PASS,All five figures generated.

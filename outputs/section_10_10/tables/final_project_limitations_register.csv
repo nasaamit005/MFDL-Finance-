@@ -1,0 +1,9 @@
+id,area,limitation,interpretation,severity
+L01,VaR and Expected Shortfall validation,Section 10.2 reported zero compatible VaR/ES pairs evaluated.,VaR/ES coherence must not be described as fully validated.,IMPORTANT
+L02,Rare-event evaluation,Section 10.5 reported only 8 event observations among 250 common forecast observations.,Rare-event metrics and threshold-dependent conclusions have substantial sampling uncertainty.,IMPORTANT
+L03,Financial return distributions,Section 10.5 reported positive skewness and substantial excess kurtosis across the eight market return series.,Distributional asymmetry and heavy tails should be considered when interpreting model assumptions and risk estimates.,IMPORTANT
+L04,Computational benchmarking,Detailed benchmark timing and resource values were not included in the execution report supplied.,"Successful benchmark execution is reported, but numerical performance rankings cannot be reconstructed here.",INFORMATIONAL
+L05,Reproducibility,Section 10.7 reported seeded and deterministic tests and artifact fingerprints; these do not establish that every historical model-training workflow was retrained.,Reproducibility evidence should be distinguished from complete end-to-end model retraining.,IMPORTANT
+L06,Artifact fingerprints,Current file fingerprints cannot establish historical authenticity unless compared with a trusted earlier manifest.,A matching trusted baseline is required for historical integrity verification.,INFORMATIONAL
+L07,Notebook execution,Repository and notebook inventories do not independently execute every notebook.,Notebook metadata and artifact presence are not proof of successful end-to-end execution.,INFORMATIONAL
+L08,Dataset provenance,"A repository file inventory does not establish the licensing, completeness, or provenance of every dataset.",Dataset provenance should remain associated with the relevant data-source records.,INFORMATIONAL

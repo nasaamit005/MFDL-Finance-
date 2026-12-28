@@ -1,0 +1,97 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_03",
+    "section": "3.6",
+    "section_title": "Financial Price Series Selection and Return Calculation",
+    "price_selection_policy": {
+        "baseline_field": "Close",
+        "adjusted_close_policy": "Retained as a diagnostic field when available; not automatically substituted for Close."
+    },
+    "return_definitions": {
+        "simple_return": "P_t / P_(t-1) - 1",
+        "log_return": "ln(P_t / P_(t-1))"
+    },
+    "missing_data_policy": {
+        "price_interpolation": false,
+        "price_forward_filling": false,
+        "first_return_observation_removed": true
+    },
+    "number_of_markets": 8,
+    "total_price_observations": 31840,
+    "total_return_observations": 31832,
+    "markets": [
+        {
+            "Country": "United States",
+            "Ticker": "^GSPC"
+        },
+        {
+            "Country": "United Kingdom",
+            "Ticker": "^FTSE"
+        },
+        {
+            "Country": "Germany",
+            "Ticker": "^GDAXI"
+        },
+        {
+            "Country": "Japan",
+            "Ticker": "^N225"
+        },
+        {
+            "Country": "India",
+            "Ticker": "^NSEI"
+        },
+        {
+            "Country": "China",
+            "Ticker": "000001.SS"
+        },
+        {
+            "Country": "Australia",
+            "Ticker": "^AXJO"
+        },
+        {
+            "Country": "Brazil",
+            "Ticker": "^BVSP"
+        }
+    ],
+    "processed_files": [
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_GSPC_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_GSPC_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_FTSE_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_FTSE_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_GDAXI_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_GDAXI_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_N225_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_N225_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_NSEI_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_NSEI_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/000001_SS_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/000001_SS_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_AXJO_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_AXJO_processed_returns.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_BVSP_processed_prices.csv",
+        "/content/drive/MyDrive/MFDL-Finance/data/processed/_BVSP_processed_returns.csv"
+    ],
+    "combined_price_file": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_processed_prices.csv",
+    "combined_return_file": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_processed_returns.csv",
+    "file_sha256": {
+        "_GSPC_processed_prices.csv": "bef30d7fdc4853eb4261dfdd17d8abf95175ab10034d097c76c27c76bb536ff5",
+        "_GSPC_processed_returns.csv": "844398498ebb64eb6560886fd553e9014076a1855372542e9ae776c449f734be",
+        "_FTSE_processed_prices.csv": "2b105b69ccf630068f4fb20fcfd1e46ccbeffbaaaa7879386162d4152838bf5d",
+        "_FTSE_processed_returns.csv": "0bd8d48f0bb612e705bb5ca2c38ce5dd9c87ae5c39f8992336901e8613abeb27",
+        "_GDAXI_processed_prices.csv": "e0b3d8ab3adb965649c7d0e3d33cc7307c1a5b34d980a2a485558d749ba26c20",
+        "_GDAXI_processed_returns.csv": "bd90b331a5983a266082e5ca862044ec1ac21d52176dff59ba910d19a9e699fe",
+        "_N225_processed_prices.csv": "86157f3d1b50fa4926e28cbcd3db2d1bf1a4c3ee25e094fe8c7798e075c36daa",
+        "_N225_processed_returns.csv": "eb7128e976d44d532549d211bbe89aced2393e13392e4ef2a481c4cd1d2b9fc0",
+        "_NSEI_processed_prices.csv": "4373d028437a22463975a1babcbb41a06a4723ab3673534b6c5856519bf54470",
+        "_NSEI_processed_returns.csv": "05a9119676d837b376b6c53145e119d24f97c07d593836703f7ae609e34f680d",
+        "000001_SS_processed_prices.csv": "199ecceef7e69891f9e6c64f26756ab40bb9c082cc2f245cec572a0526b4746d",
+        "000001_SS_processed_returns.csv": "58a8db6472ba6a4a7410d42dc4adaa24d852fb61e2abbe0aecf0537861590953",
+        "_AXJO_processed_prices.csv": "7c9d0606081dab8b0893d3c334e32c69cb3bbadaba05ba36a40a8eda0202edec",
+        "_AXJO_processed_returns.csv": "b1d0fb657685ef11a202edac8feada6417efefd813b39561ed546ae6512cf3f6",
+        "_BVSP_processed_prices.csv": "7b38fdc98b10d3deeddb31bcd1b15df63685a8a523e2e92767fc620950a28aef",
+        "_BVSP_processed_returns.csv": "a988a9e13f80d2953ca3c712ee3a39f6678e94c12d83f9be4208d47848cf07b3",
+        "mfdl03_all_markets_processed_prices.csv": "99a567b4aaff3fab26f0812c905bb83d7ff3fa9786716fb0284ffdbccd60e331",
+        "mfdl03_all_markets_processed_returns.csv": "371e9b20adf6ccf6515fb038f7d9514ddd8169b8e8c76bd007815e7337b107af"
+    },
+    "status": "COMPLETED"
+}

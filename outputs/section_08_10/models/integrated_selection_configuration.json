@@ -1,0 +1,9 @@
+{
+    "selection_criterion": "Minimum equal-market-weighted mean QLIKE",
+    "selected_specification": "Multiscale_W2__Fixed",
+    "selected_mean_qlike": -7.874267931903935,
+    "benchmark": "ReturnShock__Fixed",
+    "forecast_horizon": 1,
+    "selection_type": "Descriptive out-of-sample ranking",
+    "independent_validation_required": true
+}

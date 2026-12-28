@@ -1,0 +1,30 @@
+{
+  "section": "5.3",
+  "method": "Exact one-dimensional Wasserstein-2 barycenter",
+  "timestamp_utc": "2026-12-21T09:18:47.294752+00:00",
+  "input_file": "data/processed/mfdl03_all_markets_cleaned_returns.csv",
+  "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "market_weights": {
+    "Australia": 0.125,
+    "Brazil": 0.125,
+    "China": 0.125,
+    "Germany": 0.125,
+    "India": 0.125,
+    "Japan": 0.125,
+    "United Kingdom": 0.125,
+    "United States": 0.125
+  },
+  "observations": 31832,
+  "wasserstein_dispersion": 3.760411081917627e-06,
+  "validation": "passed"
+}

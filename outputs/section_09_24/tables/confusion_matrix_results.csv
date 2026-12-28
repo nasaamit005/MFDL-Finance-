@@ -1,0 +1,5 @@
+model,true_negative,false_positive,false_negative,true_positive,classification_threshold
+Historical Benchmark,242,0,8,0,0.5
+Logistic Regression,227,15,6,2,0.5
+Random Forest,239,3,6,2,0.5
+Gradient Boosting,228,14,7,1,0.5

@@ -1,0 +1,93 @@
+{
+    "section": "9.25",
+    "title": "Integrated Advanced Financial Risk Modelling Pipeline",
+    "panel_valid": true,
+    "forecast_file_exists": true,
+    "forecast_valid": true,
+    "metrics_valid": true,
+    "panel_summary": {
+        "observations": 31832,
+        "markets": 8,
+        "start_date": "2010-01-06 00:00:00",
+        "end_date": "2025-12-31 00:00:00",
+        "duplicate_date_market_rows": 0
+    },
+    "forecast_schema": {
+        "format": "wide",
+        "available_columns": [
+            "forecast_origin",
+            "target_date",
+            "actual_event",
+            "historical_benchmark",
+            "logistic_regression",
+            "random_forest",
+            "gradient_boosting"
+        ],
+        "model_columns": [
+            "historical_benchmark",
+            "logistic_regression",
+            "random_forest",
+            "gradient_boosting"
+        ],
+        "missing_columns": [],
+        "actual_column": "actual_event",
+        "date_column": "target_date",
+        "origin_column": "forecast_origin",
+        "input_rows": 250,
+        "valid_common_rows": 250,
+        "excluded_rows": 0,
+        "duplicate_target_dates": 0
+    },
+    "artifact_count": 523,
+    "sections_with_artifacts": 24,
+    "evaluated_models": 4,
+    "best_model_by_brier": "historical_benchmark",
+    "best_brier_score": 0.03256764492289291,
+    "model_results": [
+        {
+            "model": "historical_benchmark",
+            "n_observations": 250,
+            "event_rate": 0.032,
+            "brier_score": 0.03256764492289291,
+            "log_loss": 0.1564646809048672,
+            "accuracy": 0.968,
+            "roc_auc": 0.5,
+            "average_precision": 0.032,
+            "brier_skill_score": 0.0
+        },
+        {
+            "model": "random_forest",
+            "n_observations": 250,
+            "event_rate": 0.032,
+            "brier_score": 0.05979456955533813,
+            "log_loss": 0.2478399233485671,
+            "accuracy": 0.964,
+            "roc_auc": 0.7458677685950413,
+            "average_precision": 0.168699488067004,
+            "brier_skill_score": -0.8360114677284045
+        },
+        {
+            "model": "gradient_boosting",
+            "n_observations": 250,
+            "event_rate": 0.032,
+            "brier_score": 0.07478613771842704,
+            "log_loss": 0.2803627983737589,
+            "accuracy": 0.916,
+            "roc_auc": 0.7954545454545454,
+            "average_precision": 0.22308853717015975,
+            "brier_skill_score": -1.2963323843492693
+        },
+        {
+            "model": "logistic_regression",
+            "n_observations": 250,
+            "event_rate": 0.032,
+            "brier_score": 0.08325670425632015,
+            "log_loss": 0.3042157349973802,
+            "accuracy": 0.916,
+            "roc_auc": 0.6606404958677685,
+            "average_precision": 0.18931404260351628,
+            "brier_skill_score": -1.5564238511393302
+        }
+    ],
+    "evaluation_errors": []
+}

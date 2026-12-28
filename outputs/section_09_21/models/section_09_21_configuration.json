@@ -1,0 +1,33 @@
+{
+    "section": "9.21",
+    "title": "Dynamic Financial Contagion, CoVaR and Systemic Risk Network Modelling",
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "number_of_markets": 8,
+    "directional_relationships": 56,
+    "rolling_window": 750,
+    "requested_oos_observations": 250,
+    "actual_oos_observations": 250,
+    "refit_frequency": 20,
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "quantile_regression": "Linear conditional quantile regression",
+    "quantile_regression_max_iterations": 5000,
+    "network_edge_definition": "max(0, Delta CoVaR)",
+    "network_threshold_quantile": 0.75,
+    "random_seed": 42,
+    "date_start": "2020-12-23",
+    "date_end": "2025-12-30",
+    "interpretation": "Directional conditional statistical association; not a causal identification strategy."
+}

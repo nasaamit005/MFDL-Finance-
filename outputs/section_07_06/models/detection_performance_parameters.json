@@ -1,0 +1,119 @@
+{
+    "section": "7.6",
+    "detector": "One-sided standardized score CUSUM",
+    "input_score": "Wasserstein change score",
+    "control_limit_method": "Moving-block bootstrap maximum CUSUM",
+    "target_alpha": 0.05,
+    "drift": 0.25,
+    "monitoring_horizon": 126,
+    "change_point": 64,
+    "block_length": 12,
+    "calibration_replications": 999,
+    "evaluation_replications": 999,
+    "shift_magnitudes": [
+        0.25,
+        0.5,
+        1.0,
+        1.5,
+        2.0
+    ],
+    "random_seed": 7606,
+    "market_parameters": [
+        {
+            "market": "Australia",
+            "baseline_mean": 0.0005645618,
+            "baseline_std": 0.0003365094,
+            "n_calibration_scores": 108,
+            "control_limit": 16.6886346191,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "Brazil",
+            "baseline_mean": 0.0009094682,
+            "baseline_std": 0.0006567566,
+            "n_calibration_scores": 105,
+            "control_limit": 10.4098619774,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "China",
+            "baseline_mean": 0.001089291,
+            "baseline_std": 0.00090553,
+            "n_calibration_scores": 103,
+            "control_limit": 31.7160686791,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "Germany",
+            "baseline_mean": 0.000847829,
+            "baseline_std": 0.0006071419,
+            "n_calibration_scores": 108,
+            "control_limit": 22.1596455808,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "India",
+            "baseline_mean": 0.0006359072,
+            "baseline_std": 0.0003831356,
+            "n_calibration_scores": 105,
+            "control_limit": 8.1456549425,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "Japan",
+            "baseline_mean": 0.0010343783,
+            "baseline_std": 0.0009365799,
+            "n_calibration_scores": 104,
+            "control_limit": 7.8650907538,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "United Kingdom",
+            "baseline_mean": 0.0006216562,
+            "baseline_std": 0.0004382134,
+            "n_calibration_scores": 108,
+            "control_limit": 13.9115146004,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        },
+        {
+            "market": "United States",
+            "baseline_mean": 0.0007060955,
+            "baseline_std": 0.0005738717,
+            "n_calibration_scores": 107,
+            "control_limit": 16.3678866821,
+            "drift": 0.25,
+            "target_alpha": 0.05,
+            "calibration_alarm_rate": 0.0500500501,
+            "block_length": 12,
+            "monitoring_horizon": 126
+        }
+    ]
+}

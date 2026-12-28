@@ -1,0 +1,9 @@
+country,market,ticker,file_status,observations,first_date,last_date,invalid_dates,duplicate_dates,chronological_order,outside_requested_period,close_missing,nonpositive_prices,ohlc_violations,volume_missing,zero_volume,negative_volume,validation_status,error
+United States,S&P 500,^GSPC,AVAILABLE,4024,2010-01-04,2025-12-31,0,0,True,0,0,0,0,0,1,0,WARNING,
+United Kingdom,FTSE 100,^FTSE,AVAILABLE,4039,2010-01-04,2025-12-31,0,0,True,0,0,0,0,0,1,0,WARNING,
+Germany,DAX,^GDAXI,AVAILABLE,4059,2010-01-04,2025-12-30,0,0,True,0,0,0,0,0,13,0,WARNING,
+Japan,Nikkei 225,^N225,AVAILABLE,3913,2010-01-04,2025-12-30,0,0,True,0,0,0,0,0,11,0,WARNING,
+India,NIFTY 50,^NSEI,AVAILABLE,3929,2010-01-04,2025-12-31,0,0,True,0,0,0,0,0,775,0,WARNING,
+China,Shanghai Composite,000001.SS,AVAILABLE,3882,2010-01-04,2025-12-31,0,0,True,0,0,0,0,0,0,0,PASS,
+Australia,S&P/ASX 200,^AXJO,AVAILABLE,4037,2010-01-04,2025-12-31,0,0,True,0,0,0,0,0,1911,0,WARNING,
+Brazil,IBOVESPA,^BVSP,AVAILABLE,3965,2010-01-04,2025-12-30,0,0,True,0,0,0,0,0,46,0,WARNING,

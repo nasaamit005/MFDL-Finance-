@@ -1,0 +1,113 @@
+{
+  "method": "Sequential Wasserstein-CUSUM",
+  "reference_fraction": 0.5,
+  "primary_drift": 0.25,
+  "drift_sensitivity": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "primary_block_length": 12,
+  "block_length_sensitivity": [
+    6,
+    12,
+    24
+  ],
+  "bootstrap_replications": 999,
+  "monitoring_horizon": 126,
+  "alpha": 0.05,
+  "synthetic_change_index": 63,
+  "synthetic_shift_multipliers": [
+    0.0,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "reset_after_alarm": true,
+  "reference_updated_after_alarm": false,
+  "quantile_dimensions": 256,
+  "random_seed": 42,
+  "control_limit_method": "Moving-block bootstrap maximum CUSUM",
+  "market_parameters": {
+    "Australia": {
+      "distance_mean": 0.002210432718097551,
+      "distance_std": 0.0007620579887377962,
+      "control_limit": 36.43763368995734,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-07-13",
+      "control_end": "2020-01-07"
+    },
+    "Brazil": {
+      "distance_mean": 0.002793714842671224,
+      "distance_std": 0.001051350284530304,
+      "control_limit": 41.13534579981246,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-06-12",
+      "control_end": "2019-12-10"
+    },
+    "China": {
+      "distance_mean": 0.006125428219185121,
+      "distance_std": 0.004413081200944338,
+      "control_limit": 41.23403819027321,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-06-24",
+      "control_end": "2019-12-17"
+    },
+    "Germany": {
+      "distance_mean": 0.003569955792817445,
+      "distance_std": 0.0010442099766576798,
+      "control_limit": 48.513032774239974,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-06-23",
+      "control_end": "2019-12-12"
+    },
+    "India": {
+      "distance_mean": 0.0029558785264430583,
+      "distance_std": 0.0010374508407323608,
+      "control_limit": 54.93067328991568,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-07-07",
+      "control_end": "2020-01-22"
+    },
+    "Japan": {
+      "distance_mean": 0.003919088143413324,
+      "distance_std": 0.0011749870177039312,
+      "control_limit": 41.72946397163131,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-06-30",
+      "control_end": "2019-12-16"
+    },
+    "United Kingdom": {
+      "distance_mean": 0.002368051756508029,
+      "distance_std": 0.0008379614314224333,
+      "control_limit": 44.987376541528626,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-07-03",
+      "control_end": "2019-12-24"
+    },
+    "United States": {
+      "distance_mean": 0.002313721276932134,
+      "distance_std": 0.0012375869129023927,
+      "control_limit": 58.25637048821349,
+      "drift": 0.25,
+      "block_length": 12,
+      "alpha": 0.05,
+      "reference_end": "2015-06-09",
+      "control_end": "2019-12-09"
+    }
+  }
+}

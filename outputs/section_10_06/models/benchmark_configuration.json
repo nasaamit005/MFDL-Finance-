@@ -1,0 +1,15 @@
+{
+    "random_seed": 42,
+    "repetitions": 3,
+    "scaling_factors": [
+        1,
+        2,
+        4,
+        8
+    ],
+    "maximum_scaling_rows": 1500000,
+    "risk_panel_source": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_01/tables/integrated_financial_risk_panel.csv",
+    "forecast_source": "/content/drive/MyDrive/MFDL-Finance/outputs/section_09_24/tables/oos_systemic_risk_forecasts.csv",
+    "benchmark_method": "Warm-up followed by repeated perf_counter measurements; median reported as primary execution-time statistic.",
+    "scaling_method": "Controlled in-memory repetition of existing panel rows; not additional independent financial observations."
+}

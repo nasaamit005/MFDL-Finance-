@@ -1,0 +1,49 @@
+market,sample,regime,n_observations,sample_total,occupancy_probability
+Australia,calibration,0,84,108,0.7777777777777778
+Australia,calibration,1,24,108,0.2222222222222222
+Australia,calibration,2,0,108,0.0
+Australia,evaluation,0,55,72,0.7638888888888888
+Australia,evaluation,1,5,72,0.06944444444444445
+Australia,evaluation,2,12,72,0.16666666666666666
+Brazil,calibration,0,0,105,0.0
+Brazil,calibration,1,68,105,0.6476190476190476
+Brazil,calibration,2,37,105,0.3523809523809524
+Brazil,evaluation,0,22,71,0.30985915492957744
+Brazil,evaluation,1,35,71,0.49295774647887325
+Brazil,evaluation,2,14,71,0.19718309859154928
+China,calibration,0,23,103,0.22330097087378642
+China,calibration,1,63,103,0.6116504854368932
+China,calibration,2,17,103,0.1650485436893204
+China,evaluation,0,29,69,0.42028985507246375
+China,evaluation,1,40,69,0.5797101449275363
+China,evaluation,2,0,69,0.0
+Germany,calibration,0,49,108,0.4537037037037037
+Germany,calibration,1,39,108,0.3611111111111111
+Germany,calibration,2,20,108,0.18518518518518517
+Germany,evaluation,0,26,73,0.3561643835616438
+Germany,evaluation,1,35,73,0.4794520547945205
+Germany,evaluation,2,12,73,0.1643835616438356
+India,calibration,0,59,105,0.5619047619047619
+India,calibration,1,46,105,0.4380952380952381
+India,calibration,2,0,105,0.0
+India,evaluation,0,40,70,0.5714285714285714
+India,evaluation,1,18,70,0.2571428571428571
+India,evaluation,2,12,70,0.17142857142857143
+Japan,calibration,0,15,104,0.14423076923076922
+Japan,calibration,1,63,104,0.6057692307692307
+Japan,calibration,2,26,104,0.25
+Japan,evaluation,0,6,70,0.08571428571428572
+Japan,evaluation,1,45,70,0.6428571428571429
+Japan,evaluation,2,19,70,0.2714285714285714
+United Kingdom,calibration,0,73,108,0.6759259259259259
+United Kingdom,calibration,1,35,108,0.32407407407407407
+United Kingdom,calibration,2,0,108,0.0
+United Kingdom,evaluation,0,47,72,0.6527777777777778
+United Kingdom,evaluation,1,14,72,0.19444444444444445
+United Kingdom,evaluation,2,11,72,0.1527777777777778
+United States,calibration,0,77,107,0.719626168224299
+United States,calibration,1,30,107,0.2803738317757009
+United States,calibration,2,0,107,0.0
+United States,evaluation,0,29,72,0.4027777777777778
+United States,evaluation,1,28,72,0.3888888888888889
+United States,evaluation,2,15,72,0.20833333333333334

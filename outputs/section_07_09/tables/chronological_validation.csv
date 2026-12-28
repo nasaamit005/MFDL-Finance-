@@ -1,0 +1,33 @@
+market,method,calibration_end,evaluation_start,n_calibration,n_evaluation,chronological_pass
+Australia,Joint_Moments,2020-01-07,2020-02-06,108,72,True
+Australia,Mean,2020-01-07,2020-02-06,108,72,True
+Australia,Volatility,2020-01-07,2020-02-06,108,72,True
+Australia,Wasserstein,2020-01-07,2020-02-06,108,72,True
+Brazil,Joint_Moments,2019-12-10,2020-01-14,105,71,True
+Brazil,Mean,2019-12-10,2020-01-14,105,71,True
+Brazil,Volatility,2019-12-10,2020-01-14,105,71,True
+Brazil,Wasserstein,2019-12-10,2020-01-14,105,71,True
+China,Joint_Moments,2019-12-17,2020-01-16,103,69,True
+China,Mean,2019-12-17,2020-01-16,103,69,True
+China,Volatility,2019-12-17,2020-01-16,103,69,True
+China,Wasserstein,2019-12-17,2020-01-16,103,69,True
+Germany,Joint_Moments,2019-12-12,2020-01-17,108,73,True
+Germany,Mean,2019-12-12,2020-01-17,108,73,True
+Germany,Volatility,2019-12-12,2020-01-17,108,73,True
+Germany,Wasserstein,2019-12-12,2020-01-17,108,73,True
+India,Joint_Moments,2020-01-22,2020-02-20,105,70,True
+India,Mean,2020-01-22,2020-02-20,105,70,True
+India,Volatility,2020-01-22,2020-02-20,105,70,True
+India,Wasserstein,2020-01-22,2020-02-20,105,70,True
+Japan,Joint_Moments,2019-12-16,2020-01-21,104,70,True
+Japan,Mean,2019-12-16,2020-01-21,104,70,True
+Japan,Volatility,2019-12-16,2020-01-21,104,70,True
+Japan,Wasserstein,2019-12-16,2020-01-21,104,70,True
+United Kingdom,Joint_Moments,2019-12-24,2020-01-27,108,72,True
+United Kingdom,Mean,2019-12-24,2020-01-27,108,72,True
+United Kingdom,Volatility,2019-12-24,2020-01-27,108,72,True
+United Kingdom,Wasserstein,2019-12-24,2020-01-27,108,72,True
+United States,Joint_Moments,2019-12-09,2020-01-09,107,72,True
+United States,Mean,2019-12-09,2020-01-09,107,72,True
+United States,Volatility,2019-12-09,2020-01-09,107,72,True
+United States,Wasserstein,2019-12-09,2020-01-09,107,72,True

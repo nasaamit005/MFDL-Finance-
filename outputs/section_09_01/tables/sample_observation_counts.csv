@@ -1,0 +1,25 @@
+market,forecast_sample,observations
+Australia,boundary_gap,20
+Australia,calibration,2520
+Australia,evaluation,1495
+Brazil,boundary_gap,20
+Brazil,calibration,2457
+Brazil,evaluation,1486
+China,boundary_gap,20
+China,calibration,2415
+China,evaluation,1445
+Germany,boundary_gap,20
+Germany,calibration,2520
+Germany,evaluation,1517
+India,boundary_gap,20
+India,calibration,2457
+India,evaluation,1450
+Japan,boundary_gap,20
+Japan,calibration,2436
+Japan,evaluation,1455
+United Kingdom,boundary_gap,20
+United Kingdom,calibration,2520
+United Kingdom,evaluation,1497
+United States,boundary_gap,20
+United States,calibration,2499
+United States,evaluation,1503

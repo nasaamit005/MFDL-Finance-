@@ -1,0 +1,1186 @@
+{
+    "Australia": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 7.210621602523477e-05,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 7.210621602523477e-05,
+            "intercept": -0.01733223260959285,
+            "coefficients": [
+                0.16834147705223862
+            ],
+            "feature_mean": [
+                -11.119772528416577
+            ],
+            "feature_scale": [
+                2.3314167470197056
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9826961074175737
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 7.210621602523477e-05,
+            "intercept": -0.017916494100117725,
+            "coefficients": [
+                0.1825614887591203
+            ],
+            "feature_mean": [
+                -7.643150778082705
+            ],
+            "feature_scale": [
+                0.559559022208742
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9821168553934094
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 7.210621602523477e-05,
+            "intercept": -0.03129990965018178,
+            "coefficients": [
+                0.15064207361830426,
+                0.1620247973851416
+            ],
+            "feature_mean": [
+                -11.119772528416577,
+                -7.643150778082705
+            ],
+            "feature_scale": [
+                2.3314167470197056,
+                0.559559022208742
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9687490347961847
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 7.210621602523477e-05,
+            "intercept": -0.03896964473506781,
+            "coefficients": [
+                0.1267950169040152,
+                0.04780418587182816,
+                0.10707325390939501,
+                0.05016487063251002
+            ],
+            "feature_mean": [
+                -11.119772528416577,
+                -7.643150778082705,
+                -7.563551795121569,
+                -7.527949519292213
+            ],
+            "feature_scale": [
+                2.3314167470197056,
+                0.559559022208742,
+                0.4105034493353443,
+                0.3222201124530142
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 10,
+            "training_objective": 0.9642647041374018
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 7.210621602523477e-05,
+            "intercept": -0.04291323495063865,
+            "coefficients": [
+                0.1284809856955435,
+                0.05325127027139531,
+                0.11112695033149621,
+                0.021165858086166382,
+                0.07748930532457125,
+                0.0
+            ],
+            "feature_mean": [
+                -11.119772528416577,
+                -7.643150778082705,
+                -7.563551795121569,
+                -7.527949519292213,
+                0.23529411764705882,
+                0.0
+            ],
+            "feature_scale": [
+                2.3314167470197056,
+                0.559559022208742,
+                0.4105034493353443,
+                0.3222201124530142,
+                0.42418250299576343,
+                1.0
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 11,
+            "training_objective": 0.960901250921854
+        }
+    },
+    "Brazil": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 0.00020859323252092287,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 0.00020859323252092287,
+            "intercept": -0.001304421944421959,
+            "coefficients": [
+                0.04803361817711083
+            ],
+            "feature_mean": [
+                -9.95092091503184
+            ],
+            "feature_scale": [
+                2.2973662695840362
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9986978853324516
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 0.00020859323252092287,
+            "intercept": -0.006941793692383276,
+            "coefficients": [
+                0.05268477837968006
+            ],
+            "feature_mean": [
+                -7.158914957872197
+            ],
+            "feature_scale": [
+                0.5403270211464201
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9958338921806559
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 0.00020859323252092287,
+            "intercept": -0.007608779223207523,
+            "coefficients": [
+                0.016528835703365805,
+                0.052422714044154835
+            ],
+            "feature_mean": [
+                -9.95092091503184,
+                -7.158914957872197
+            ],
+            "feature_scale": [
+                2.2973662695840362,
+                0.5403270211464201
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 7,
+            "training_objective": 0.9954125637104074
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 0.00020859323252092287,
+            "intercept": -0.011795743511353773,
+            "coefficients": [
+                0.01563179057738616,
+                0.042500901327683034,
+                0.04667319841907681,
+                -0.005857041749986534
+            ],
+            "feature_mean": [
+                -9.95092091503184,
+                -7.158914957872197,
+                -7.084291126803307,
+                -7.047413986175183
+            ],
+            "feature_scale": [
+                2.2973662695840362,
+                0.5403270211464201,
+                0.41136869425197703,
+                0.32498605763746025
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 9,
+            "training_objective": 0.9924676244533608
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 0.00020859323252092287,
+            "intercept": -0.013783300805221596,
+            "coefficients": [
+                0.015909720723637364,
+                0.042612341013719,
+                0.04788475263656092,
+                -0.006197565259000396,
+                -0.017508521402541402,
+                0.017508521402541388
+            ],
+            "feature_mean": [
+                -9.95092091503184,
+                -7.158914957872197,
+                -7.084291126803307,
+                -7.047413986175183,
+                0.6262626262626263,
+                0.37373737373737376
+            ],
+            "feature_scale": [
+                2.2973662695840362,
+                0.5403270211464201,
+                0.41136869425197703,
+                0.32498605763746025,
+                0.4837951521142645,
+                0.48379515211426455
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 9,
+            "training_objective": 0.9912300945036179
+        }
+    },
+    "China": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 0.00018996330683787146,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 0.00018996330683787146,
+            "intercept": -0.061796078065051024,
+            "coefficients": [
+                0.15731184896188025
+            ],
+            "feature_mean": [
+                -10.593567094028488
+            ],
+            "feature_scale": [
+                2.4772509759508554
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9629509397494301
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 0.00018996330683787146,
+            "intercept": -0.0653010881267241,
+            "coefficients": [
+                0.15810670926398265
+            ],
+            "feature_mean": [
+                -7.058479620906314
+            ],
+            "feature_scale": [
+                0.677347445461318
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9596966433962121
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 0.00018996330683787146,
+            "intercept": -0.10733483696227741,
+            "coefficients": [
+                0.13818940223627976,
+                0.1410233126912154
+            ],
+            "feature_mean": [
+                -10.593567094028488,
+                -7.058479620906314
+            ],
+            "feature_scale": [
+                2.4772509759508554,
+                0.677347445461318
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 7,
+            "training_objective": 0.931649050340182
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 0.00018996330683787146,
+            "intercept": -0.12667659683479038,
+            "coefficients": [
+                0.12782960913061558,
+                0.10169034379190818,
+                0.05875742424589339,
+                0.09075732912981228
+            ],
+            "feature_mean": [
+                -10.593567094028488,
+                -7.058479620906314,
+                -6.9754589319708185,
+                -6.938826219836711
+            ],
+            "feature_scale": [
+                2.4772509759508554,
+                0.677347445461318,
+                0.5556318669541399,
+                0.4929096925240877
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 10,
+            "training_objective": 0.9116940590382978
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 0.00018996330683787146,
+            "intercept": -0.1412672229995789,
+            "coefficients": [
+                0.12325331306939695,
+                0.08906006066994951,
+                0.04482766626427816,
+                0.07123404327757436,
+                0.01223207195199224,
+                0.09712783506369303
+            ],
+            "feature_mean": [
+                -10.593567094028488,
+                -7.058479620906314,
+                -6.9754589319708185,
+                -6.938826219836711,
+                0.5876288659793815,
+                0.17525773195876287
+            ],
+            "feature_scale": [
+                2.4772509759508554,
+                0.677347445461318,
+                0.5556318669541399,
+                0.4929096925240877,
+                0.4922612942809617,
+                0.38018740030073755
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 12,
+            "training_objective": 0.8985231007449709
+        }
+    },
+    "Germany": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 0.00014532754522657474,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 0.00014532754522657474,
+            "intercept": -0.0389030707426521,
+            "coefficients": [
+                0.2232262170654575
+            ],
+            "feature_mean": [
+                -10.577309072459798
+            ],
+            "feature_scale": [
+                2.4408375080366973
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9660799220656396
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 0.00014532754522657474,
+            "intercept": -0.026331031677935497,
+            "coefficients": [
+                0.20223130066651035
+            ],
+            "feature_mean": [
+                -7.258066418748406
+            ],
+            "feature_scale": [
+                0.5664975491686487
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9737098659121136
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 0.00014532754522657474,
+            "intercept": -0.058731583130703036,
+            "coefficients": [
+                0.23265607740199698,
+                0.17369859350105807
+            ],
+            "feature_mean": [
+                -10.577309072459798,
+                -7.258066418748406
+            ],
+            "feature_scale": [
+                2.4408375080366973,
+                0.5664975491686487
+            ],
+            "penalty": 0.01,
+            "optimizer_success": true,
+            "optimizer_iterations": 7,
+            "training_objective": 0.9421114174127049
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 0.00014532754522657474,
+            "intercept": -0.06021933073067891,
+            "coefficients": [
+                0.20070107889376548,
+                0.09237893784641152,
+                0.06219393923837494,
+                0.04378763455307265
+            ],
+            "feature_mean": [
+                -10.577309072459798,
+                -7.258066418748406,
+                -7.180970745037049,
+                -7.142294879232417
+            ],
+            "feature_scale": [
+                2.4408375080366973,
+                0.5664975491686487,
+                0.4514687111767395,
+                0.38252278853566896
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 11,
+            "training_objective": 0.9452406889487419
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 0.00014532754522657474,
+            "intercept": -0.08603847711805812,
+            "coefficients": [
+                0.19493260945606172,
+                0.05953489888013703,
+                0.1471158670444963,
+                -0.1242988382121037,
+                0.19654786422429033,
+                0.25652407473247624
+            ],
+            "feature_mean": [
+                -10.577309072459798,
+                -7.258066418748406,
+                -7.180970745037049,
+                -7.142294879232417,
+                0.3333333333333333,
+                0.19607843137254902
+            ],
+            "feature_scale": [
+                2.4408375080366973,
+                0.5664975491686487,
+                0.4514687111767395,
+                0.38252278853566896,
+                0.4714045207910317,
+                0.3970285633591487
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 15,
+            "training_objective": 0.9141446041155763
+        }
+    },
+    "India": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 9.041193677186059e-05,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 9.041193677186059e-05,
+            "intercept": -0.005874006989269909,
+            "coefficients": [
+                0.1059001208776449
+            ],
+            "feature_mean": [
+                -10.927070365898503
+            ],
+            "feature_scale": [
+                2.4886472749098285
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9941372061259471
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 9.041193677186059e-05,
+            "intercept": -0.0011883019204644274,
+            "coefficients": [
+                0.049593001670046405
+            ],
+            "feature_mean": [
+                -7.504816408582263
+            ],
+            "feature_scale": [
+                0.5264619461281388
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 4,
+            "training_objective": 0.998814158969457
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 9.041193677186059e-05,
+            "intercept": -0.007073868401240915,
+            "coefficients": [
+                0.10643100313836308,
+                0.049839580423203
+            ],
+            "feature_mean": [
+                -10.927070365898503,
+                -7.504816408582263
+            ],
+            "feature_scale": [
+                2.4886472749098285,
+                0.5264619461281388
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9929399314213422
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 9.041193677186059e-05,
+            "intercept": -0.008769932641784833,
+            "coefficients": [
+                0.10778308178635854,
+                0.06329693065451995,
+                -0.0804684148045013,
+                0.07638667268958545
+            ],
+            "feature_mean": [
+                -10.927070365898503,
+                -7.504816408582263,
+                -7.4165640707291685,
+                -7.387489054132846
+            ],
+            "feature_scale": [
+                2.4886472749098285,
+                0.5264619461281388,
+                0.3577237380565253,
+                0.23591116446268176
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 9,
+            "training_objective": 0.9912579924585433
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 9.041193677186059e-05,
+            "intercept": -0.017220850112464988,
+            "coefficients": [
+                0.09730833246780231,
+                0.038294357723799945,
+                -0.08057093623991583,
+                0.05685495194694228,
+                0.13430897457000668,
+                0.0
+            ],
+            "feature_mean": [
+                -10.927070365898503,
+                -7.504816408582263,
+                -7.4165640707291685,
+                -7.387489054132846,
+                0.41414141414141414,
+                0.0
+            ],
+            "feature_scale": [
+                2.4886472749098285,
+                0.5264619461281388,
+                0.3577237380565253,
+                0.23591116446268176,
+                0.492573145060065,
+                1.0
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 11,
+            "training_objective": 0.9828178466550183
+        }
+    },
+    "Japan": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 0.0001657048221369479,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 0.0001657048221369479,
+            "intercept": -0.02376912810092735,
+            "coefficients": [
+                0.19351314710477907
+            ],
+            "feature_mean": [
+                -10.447949544160116
+            ],
+            "feature_scale": [
+                2.4807390977759147
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9762683190263518
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 0.0001657048221369479,
+            "intercept": -0.006846526041820897,
+            "coefficients": [
+                0.1235430975146889
+            ],
+            "feature_mean": [
+                -7.147644257206116
+            ],
+            "feature_scale": [
+                0.6666566510478769
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9931687368172563
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 0.0001657048221369479,
+            "intercept": -0.028915483928296522,
+            "coefficients": [
+                0.18882925108761436,
+                0.10624131013453192
+            ],
+            "feature_mean": [
+                -10.447949544160116,
+                -7.147644257206116
+            ],
+            "feature_scale": [
+                2.4807390977759147,
+                0.6666566510478769
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 7,
+            "training_objective": 0.971131459740063
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 0.0001657048221369479,
+            "intercept": -0.028618441184374198,
+            "coefficients": [
+                0.16569062093997858,
+                0.09414702791472182,
+                -0.0010267113506783586,
+                -0.014962103983192672
+            ],
+            "feature_mean": [
+                -10.447949544160116,
+                -7.147644257206116,
+                -7.018643675059069,
+                -6.94812420051031
+            ],
+            "feature_scale": [
+                2.4807390977759147,
+                0.6666566510478769,
+                0.49158787691323697,
+                0.37810567315580007
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 11,
+            "training_objective": 0.9750357555744019
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 0.0001657048221369479,
+            "intercept": -0.04196449546500646,
+            "coefficients": [
+                0.1598356519876893,
+                0.08799161851905946,
+                -0.0027411472795552103,
+                -0.018295610239828355,
+                0.12430569707792456,
+                0.15819088056323624
+            ],
+            "feature_mean": [
+                -10.447949544160116,
+                -7.147644257206116,
+                -7.018643675059069,
+                -6.94812420051031,
+                0.6122448979591837,
+                0.23469387755102042
+            ],
+            "feature_scale": [
+                2.4807390977759147,
+                0.6666566510478769,
+                0.49158787691323697,
+                0.37810567315580007,
+                0.48723821984952337,
+                0.42380733994479974
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 14,
+            "training_objective": 0.9654463811943346
+        }
+    },
+    "United Kingdom": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 8.301004053629185e-05,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 8.301004053629185e-05,
+            "intercept": -0.06975940055529901,
+            "coefficients": [
+                0.3030743810849072
+            ],
+            "feature_mean": [
+                -11.107284126487023
+            ],
+            "feature_scale": [
+                2.4729108799752764
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9394260063637965
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 8.301004053629185e-05,
+            "intercept": -0.017922126074426392,
+            "coefficients": [
+                0.174894636833281
+            ],
+            "feature_mean": [
+                -7.588755854103828
+            ],
+            "feature_scale": [
+                0.599170789041596
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.982108462172983
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 8.301004053629185e-05,
+            "intercept": -0.08232759029921853,
+            "coefficients": [
+                0.2936885388972879,
+                0.12995709786878049
+            ],
+            "feature_mean": [
+                -11.107284126487023,
+                -7.588755854103828
+            ],
+            "feature_scale": [
+                2.4729108799752764,
+                0.599170789041596
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 7,
+            "training_objective": 0.9279865853368101
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 8.301004053629185e-05,
+            "intercept": -0.08540144242882879,
+            "coefficients": [
+                0.2897856515786241,
+                0.09064552729379631,
+                0.0033165595206841435,
+                0.08078437239434726
+            ],
+            "feature_mean": [
+                -11.107284126487023,
+                -7.588755854103828,
+                -7.486411169170411,
+                -7.4354960666449355
+            ],
+            "feature_scale": [
+                2.4729108799752764,
+                0.599170789041596,
+                0.4499853756234285,
+                0.34008480502456
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 11,
+            "training_objective": 0.9244714794487742
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 8.301004053629185e-05,
+            "intercept": -0.10512065714115962,
+            "coefficients": [
+                0.2750991894214201,
+                0.07458505171515412,
+                0.0330726907610103,
+                0.013941194692461021,
+                0.1799743701502882,
+                0.0
+            ],
+            "feature_mean": [
+                -11.107284126487023,
+                -7.588755854103828,
+                -7.486411169170411,
+                -7.4354960666449355,
+                0.30392156862745096,
+                0.0
+            ],
+            "feature_scale": [
+                2.4729108799752764,
+                0.599170789041596,
+                0.4499853756234285,
+                0.34008480502456,
+                0.459949180617251,
+                1.0
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 12,
+            "training_objective": 0.9063713538513092
+        }
+    },
+    "United States": {
+        "Pooled": {
+            "features": [],
+            "target_scale": 8.381155663057226e-05,
+            "intercept": 0.0,
+            "coefficients": [],
+            "feature_mean": [],
+            "feature_scale": [],
+            "penalty": 0.0,
+            "optimizer_success": true
+        },
+        "ReturnShock": {
+            "features": [
+                "log_return_shock"
+            ],
+            "target_scale": 8.381155663057226e-05,
+            "intercept": -0.03655018631573411,
+            "coefficients": [
+                0.23379552902463485
+            ],
+            "feature_mean": [
+                -11.38093494453112
+            ],
+            "feature_scale": [
+                2.6398976964548293
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 6,
+            "training_objective": 0.9635044726636667
+        },
+        "Wasserstein": {
+            "features": [
+                "log_w2_distance"
+            ],
+            "target_scale": 8.381155663057226e-05,
+            "intercept": -0.04149278867407586,
+            "coefficients": [
+                0.12469432533988364
+            ],
+            "feature_mean": [
+                -7.5210119429079985
+            ],
+            "feature_scale": [
+                0.6698785110033562
+            ],
+            "penalty": 1.0,
+            "optimizer_success": true,
+            "optimizer_iterations": 5,
+            "training_objective": 0.9740558834694495
+        },
+        "ReturnShock_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance"
+            ],
+            "target_scale": 8.381155663057226e-05,
+            "intercept": -0.09559662675963511,
+            "coefficients": [
+                0.19481453212611086,
+                0.2676877354605894
+            ],
+            "feature_mean": [
+                -11.38093494453112,
+                -7.5210119429079985
+            ],
+            "feature_scale": [
+                2.6398976964548293,
+                0.6698785110033562
+            ],
+            "penalty": 0.1,
+            "optimizer_success": true,
+            "optimizer_iterations": 7,
+            "training_objective": 0.9153643199325419
+        },
+        "Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6"
+            ],
+            "target_scale": 8.381155663057226e-05,
+            "intercept": -0.10173258655469271,
+            "coefficients": [
+                0.2216334488901767,
+                0.2434660852288077,
+                0.17996234647956288,
+                -0.13728764102983226
+            ],
+            "feature_mean": [
+                -11.38093494453112,
+                -7.5210119429079985,
+                -7.4237371219671795,
+                -7.359834585403758
+            ],
+            "feature_scale": [
+                2.6398976964548293,
+                0.6698785110033562,
+                0.5423268674673719,
+                0.4244231034224203
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 13,
+            "training_objective": 0.8984270435828577
+        },
+        "Regime_Multiscale_W2": {
+            "features": [
+                "log_return_shock",
+                "log_w2_distance",
+                "log_w2_mean_3",
+                "log_w2_mean_6",
+                "regime_1",
+                "regime_2"
+            ],
+            "target_scale": 8.381155663057226e-05,
+            "intercept": -0.10180014796533937,
+            "coefficients": [
+                0.22167065560048782,
+                0.24189560880864772,
+                0.18349779903263316,
+                -0.14284709028382916,
+                0.01221949567038396,
+                0.0
+            ],
+            "feature_mean": [
+                -11.38093494453112,
+                -7.5210119429079985,
+                -7.4237371219671795,
+                -7.359834585403758,
+                0.25742574257425743,
+                0.0
+            ],
+            "feature_scale": [
+                2.6398976964548293,
+                0.6698785110033562,
+                0.5423268674673719,
+                0.4244231034224203,
+                0.43721588447167553,
+                1.0
+            ],
+            "penalty": 0.001,
+            "optimizer_success": true,
+            "optimizer_iterations": 13,
+            "training_objective": 0.8983616993121171
+        }
+    }
+}

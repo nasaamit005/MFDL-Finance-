@@ -1,0 +1,72 @@
+{
+    "section": "8.6",
+    "title": "Wasserstein-Based Volatility Forecasting",
+    "execution_timestamp_utc": "2026-12-21T17:04:39.627754+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "scipy_version": "1.16.3",
+    "random_seed": 42,
+    "number_of_markets": 8,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "embedding_dimensions": 256,
+    "forecast_horizon": 1,
+    "forecast_target": "Squared return",
+    "selection_criterion": "Validation QLIKE",
+    "estimation_method": "Regularized QLIKE",
+    "validation_fraction": 0.25,
+    "regularization_grid": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+    ],
+    "distance_windows": [
+        3,
+        6
+    ],
+    "model_specifications": {
+        "Pooled": [],
+        "ReturnShock": [
+            "log_return_shock"
+        ],
+        "Wasserstein": [
+            "log_w2_distance"
+        ],
+        "ReturnShock_W2": [
+            "log_return_shock",
+            "log_w2_distance"
+        ],
+        "Multiscale_W2": [
+            "log_return_shock",
+            "log_w2_distance",
+            "log_w2_mean_3",
+            "log_w2_mean_6"
+        ],
+        "Regime_Multiscale_W2": [
+            "log_return_shock",
+            "log_w2_distance",
+            "log_w2_mean_3",
+            "log_w2_mean_6",
+            "regime_1",
+            "regime_2"
+        ]
+    },
+    "number_of_forecasts": 71040,
+    "benchmark_comparison_available": true,
+    "all_checks_passed": true,
+    "input_embedding_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz",
+    "input_panel_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_01/tables/integrated_volatility_modelling_panel.csv",
+    "input_benchmark_path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_08_05/tables/regime_conditioned_one_step_forecasts.csv"
+}

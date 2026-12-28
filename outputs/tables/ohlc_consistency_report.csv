@@ -1,0 +1,9 @@
+country,market,ticker,ohlc_available,complete_ohlc_observations,high_below_open,high_below_close,low_above_open,low_above_close,high_below_low,total_ohlc_violations
+United States,S&P 500,^GSPC,True,4024,0,0,0,0,0,0
+United Kingdom,FTSE 100,^FTSE,True,4039,0,0,0,0,0,0
+Germany,DAX,^GDAXI,True,4059,0,0,0,0,0,0
+Japan,Nikkei 225,^N225,True,3913,0,0,0,0,0,0
+India,NIFTY 50,^NSEI,True,3929,0,0,0,0,0,0
+China,Shanghai Composite,000001.SS,True,3882,0,0,0,0,0,0
+Australia,S&P/ASX 200,^AXJO,True,4037,0,0,0,0,0,0
+Brazil,IBOVESPA,^BVSP,True,3965,0,0,0,0,0,0

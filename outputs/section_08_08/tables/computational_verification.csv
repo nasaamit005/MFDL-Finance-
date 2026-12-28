@@ -1,0 +1,45 @@
+check,passed
+Section 8.7 forecast artifact located.,True
+Forecast schema validated.,True
+Forecast identifiers are unique.,True
+Forecast chronology validated.,True
+Forecasts and realized targets are finite.,True
+Forecast second moments are strictly positive.,True
+Realized squared-return targets are nonnegative.,True
+All three estimation strategies are available.,True
+All four forecasting model families are available.,True
+All model-strategy combinations share target dates.,True
+Forecast origins are matched across models.,True
+Realized targets are matched across models.,True
+All forecast losses are finite.,True
+Aggregate performance includes every market.,True
+Australia/qlike_loss: complete matched sample.,True
+Australia/mse_loss: complete matched sample.,True
+Australia/mae_loss: complete matched sample.,True
+Brazil/qlike_loss: complete matched sample.,True
+Brazil/mse_loss: complete matched sample.,True
+Brazil/mae_loss: complete matched sample.,True
+China/qlike_loss: complete matched sample.,True
+China/mse_loss: complete matched sample.,True
+China/mae_loss: complete matched sample.,True
+Germany/qlike_loss: complete matched sample.,True
+Germany/mse_loss: complete matched sample.,True
+Germany/mae_loss: complete matched sample.,True
+India/qlike_loss: complete matched sample.,True
+India/mse_loss: complete matched sample.,True
+India/mae_loss: complete matched sample.,True
+Japan/qlike_loss: complete matched sample.,True
+Japan/mse_loss: complete matched sample.,True
+Japan/mae_loss: complete matched sample.,True
+United Kingdom/qlike_loss: complete matched sample.,True
+United Kingdom/mse_loss: complete matched sample.,True
+United Kingdom/mae_loss: complete matched sample.,True
+United States/qlike_loss: complete matched sample.,True
+United States/mse_loss: complete matched sample.,True
+United States/mae_loss: complete matched sample.,True
+Predictive accuracy tests generated.,True
+Bootstrap confidence intervals generated.,True
+Bootstrap confidence intervals are ordered.,True
+Feature comparisons have sufficient observations.,True
+Valid test p-values lie between zero and one.,True
+All model-strategy combinations evaluated.,True

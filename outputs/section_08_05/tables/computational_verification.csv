@@ -1,0 +1,98 @@
+check,passed
+Section 8.1 panel located.,True
+Required panel columns validated.,True
+Market-date observations are unique.,True
+Return observations are finite.,True
+Distributional regime identifiers validated.,True
+Forecast origins strictly precede target dates.,True
+Calibration and evaluation samples available.,True
+Australia: sufficient calibration observations.,True
+Australia: evaluation observations available.,True
+Australia: chronological separation verified.,True
+Brazil: sufficient calibration observations.,True
+Brazil: evaluation observations available.,True
+Brazil: chronological separation verified.,True
+China: sufficient calibration observations.,True
+China: evaluation observations available.,True
+China: chronological separation verified.,True
+Germany: sufficient calibration observations.,True
+Germany: evaluation observations available.,True
+Germany: chronological separation verified.,True
+India: sufficient calibration observations.,True
+India: evaluation observations available.,True
+India: chronological separation verified.,True
+Japan: sufficient calibration observations.,True
+Japan: evaluation observations available.,True
+Japan: chronological separation verified.,True
+United Kingdom: sufficient calibration observations.,True
+United Kingdom: evaluation observations available.,True
+United Kingdom: chronological separation verified.,True
+United States: sufficient calibration observations.,True
+United States: evaluation observations available.,True
+United States: chronological separation verified.,True
+Australia: calibration validation subset available.,True
+Australia: internal chronological split verified.,True
+Brazil: calibration validation subset available.,True
+Brazil: internal chronological split verified.,True
+China: calibration validation subset available.,True
+China: internal chronological split verified.,True
+Germany: calibration validation subset available.,True
+Germany: internal chronological split verified.,True
+India: calibration validation subset available.,True
+India: internal chronological split verified.,True
+Japan: calibration validation subset available.,True
+Japan: internal chronological split verified.,True
+United Kingdom: calibration validation subset available.,True
+United Kingdom: internal chronological split verified.,True
+United States: calibration validation subset available.,True
+United States: internal chronological split verified.,True
+All regime-conditioned forecasts are finite.,True
+All forecast second moments are positive.,True
+Forecast market-model-date keys are unique.,True
+Section 8.4 benchmark schema validated.,True
+GARCH benchmark forecast keys are unique.,True
+Australia/Pooled: matched targets verified.,True
+Australia/RegimeDynamic: matched targets verified.,True
+Australia/RegimeEWMA: matched targets verified.,True
+Australia/RegimeMean: matched targets verified.,True
+Australia/RegimeShrinkage: matched targets verified.,True
+Brazil/Pooled: matched targets verified.,True
+Brazil/RegimeDynamic: matched targets verified.,True
+Brazil/RegimeEWMA: matched targets verified.,True
+Brazil/RegimeMean: matched targets verified.,True
+Brazil/RegimeShrinkage: matched targets verified.,True
+China/Pooled: matched targets verified.,True
+China/RegimeDynamic: matched targets verified.,True
+China/RegimeEWMA: matched targets verified.,True
+China/RegimeMean: matched targets verified.,True
+China/RegimeShrinkage: matched targets verified.,True
+Germany/Pooled: matched targets verified.,True
+Germany/RegimeDynamic: matched targets verified.,True
+Germany/RegimeEWMA: matched targets verified.,True
+Germany/RegimeMean: matched targets verified.,True
+Germany/RegimeShrinkage: matched targets verified.,True
+India/Pooled: matched targets verified.,True
+India/RegimeDynamic: matched targets verified.,True
+India/RegimeEWMA: matched targets verified.,True
+India/RegimeMean: matched targets verified.,True
+India/RegimeShrinkage: matched targets verified.,True
+Japan/Pooled: matched targets verified.,True
+Japan/RegimeDynamic: matched targets verified.,True
+Japan/RegimeEWMA: matched targets verified.,True
+Japan/RegimeMean: matched targets verified.,True
+Japan/RegimeShrinkage: matched targets verified.,True
+United Kingdom/Pooled: matched targets verified.,True
+United Kingdom/RegimeDynamic: matched targets verified.,True
+United Kingdom/RegimeEWMA: matched targets verified.,True
+United Kingdom/RegimeMean: matched targets verified.,True
+United Kingdom/RegimeShrinkage: matched targets verified.,True
+United States/Pooled: matched targets verified.,True
+United States/RegimeDynamic: matched targets verified.,True
+United States/RegimeEWMA: matched targets verified.,True
+United States/RegimeMean: matched targets verified.,True
+United States/RegimeShrinkage: matched targets verified.,True
+All markets have regime-conditioned forecasts.,True
+All five model families evaluated.,True
+Forecast chronology validated.,True
+Exactly one model selected per market.,True
+All forecast evaluation losses are finite.,True

@@ -1,0 +1,97 @@
+specification,excluded_market,remaining_markets,mean_qlike_difference
+Multiscale_W2__Expanding,Australia,7,-0.033448910012618197
+Multiscale_W2__Expanding,Brazil,7,-0.03828128825720117
+Multiscale_W2__Expanding,China,7,-0.030336865187026035
+Multiscale_W2__Expanding,Germany,7,-0.029900660602225466
+Multiscale_W2__Expanding,India,7,-0.037344319621250524
+Multiscale_W2__Expanding,Japan,7,-0.034899506745958826
+Multiscale_W2__Expanding,United Kingdom,7,-0.024297532258809516
+Multiscale_W2__Expanding,United States,7,-0.012483264797119809
+Multiscale_W2__Fixed,Australia,7,-0.05817309735715069
+Multiscale_W2__Fixed,Brazil,7,-0.060084498897601514
+Multiscale_W2__Fixed,China,7,-0.057584426516134206
+Multiscale_W2__Fixed,Germany,7,-0.053237897238353274
+Multiscale_W2__Fixed,India,7,-0.05059068999786336
+Multiscale_W2__Fixed,Japan,7,-0.060461212347398305
+Multiscale_W2__Fixed,United Kingdom,7,-0.048790258847610346
+Multiscale_W2__Fixed,United States,7,-0.03725955916069612
+Multiscale_W2__Rolling,Australia,7,0.22234842330428087
+Multiscale_W2__Rolling,Brazil,7,0.24083624426261213
+Multiscale_W2__Rolling,China,7,0.25204353597497126
+Multiscale_W2__Rolling,Germany,7,0.2358388998954295
+Multiscale_W2__Rolling,India,7,0.1762538851797554
+Multiscale_W2__Rolling,Japan,7,0.22087479318617756
+Multiscale_W2__Rolling,United Kingdom,7,0.22209133519404212
+Multiscale_W2__Rolling,United States,7,0.1816929366634707
+Regime_Multiscale_W2__Expanding,Australia,7,-0.012573547227337199
+Regime_Multiscale_W2__Expanding,Brazil,7,-0.01681626285774548
+Regime_Multiscale_W2__Expanding,China,7,-0.0059593913578146794
+Regime_Multiscale_W2__Expanding,Germany,7,-0.013031301510045041
+Regime_Multiscale_W2__Expanding,India,7,-0.02185025597400119
+Regime_Multiscale_W2__Expanding,Japan,7,-0.015763853796377347
+Regime_Multiscale_W2__Expanding,United Kingdom,7,-0.005488184270946661
+Regime_Multiscale_W2__Expanding,United States,7,0.007707260341903118
+Regime_Multiscale_W2__Fixed,Australia,7,-0.02937511303012005
+Regime_Multiscale_W2__Fixed,Brazil,7,-0.029698828802932602
+Regime_Multiscale_W2__Fixed,China,7,-0.02442772508034225
+Regime_Multiscale_W2__Fixed,Germany,7,-0.03172212133795923
+Regime_Multiscale_W2__Fixed,India,7,-0.028308661557124384
+Regime_Multiscale_W2__Fixed,Japan,7,-0.03246660821253083
+Regime_Multiscale_W2__Fixed,United Kingdom,7,-0.027584598240550356
+Regime_Multiscale_W2__Fixed,United States,7,-0.006576661051352366
+Regime_Multiscale_W2__Rolling,Australia,7,0.40557551189479213
+Regime_Multiscale_W2__Rolling,Brazil,7,0.42877785044521605
+Regime_Multiscale_W2__Rolling,China,7,0.43931979014506617
+Regime_Multiscale_W2__Rolling,Germany,7,0.3944704241846842
+Regime_Multiscale_W2__Rolling,India,7,0.35698804417985286
+Regime_Multiscale_W2__Rolling,Japan,7,0.39975335876946083
+Regime_Multiscale_W2__Rolling,United Kingdom,7,0.40954359739420443
+Regime_Multiscale_W2__Rolling,United States,7,0.23653028261855852
+ReturnShock_W2__Expanding,Australia,7,-0.040060029409144375
+ReturnShock_W2__Expanding,Brazil,7,-0.050082770619559645
+ReturnShock_W2__Expanding,China,7,-0.04138162991430822
+ReturnShock_W2__Expanding,Germany,7,-0.04187721024633514
+ReturnShock_W2__Expanding,India,7,-0.048622279050399494
+ReturnShock_W2__Expanding,Japan,7,-0.046976211763128974
+ReturnShock_W2__Expanding,United Kingdom,7,-0.03715091080180206
+ReturnShock_W2__Expanding,United States,7,-0.02571909180962693
+ReturnShock_W2__Fixed,Australia,7,-0.0472074008497998
+ReturnShock_W2__Fixed,Brazil,7,-0.05889251238947235
+ReturnShock_W2__Fixed,China,7,-0.05480699497693082
+ReturnShock_W2__Fixed,Germany,7,-0.05006830618922997
+ReturnShock_W2__Fixed,India,7,-0.0539677784355164
+ReturnShock_W2__Fixed,Japan,7,-0.05757359441117606
+ReturnShock_W2__Fixed,United Kingdom,7,-0.048322729113960454
+ReturnShock_W2__Fixed,United States,7,-0.04048398286662331
+ReturnShock_W2__Rolling,Australia,7,0.1081076784268341
+ReturnShock_W2__Rolling,Brazil,7,0.12520532866490225
+ReturnShock_W2__Rolling,China,7,0.1337637173676313
+ReturnShock_W2__Rolling,Germany,7,0.06351091297991752
+ReturnShock_W2__Rolling,India,7,0.1294181076293953
+ReturnShock_W2__Rolling,Japan,7,0.10411250906207885
+ReturnShock_W2__Rolling,United Kingdom,7,0.11018731865326993
+ReturnShock_W2__Rolling,United States,7,0.1281167866112217
+ReturnShock__Expanding,Australia,7,-0.020086603159129166
+ReturnShock__Expanding,Brazil,7,-0.016531511251669455
+ReturnShock__Expanding,China,7,-0.014609570029387595
+ReturnShock__Expanding,Germany,7,-0.02035315525249943
+ReturnShock__Expanding,India,7,-0.01657454494797734
+ReturnShock__Expanding,Japan,7,-0.018966137826670275
+ReturnShock__Expanding,United Kingdom,7,-0.020108825474393553
+ReturnShock__Expanding,United States,7,-0.00490053255310942
+ReturnShock__Fixed,Australia,7,0.0
+ReturnShock__Fixed,Brazil,7,0.0
+ReturnShock__Fixed,China,7,0.0
+ReturnShock__Fixed,Germany,7,0.0
+ReturnShock__Fixed,India,7,0.0
+ReturnShock__Fixed,Japan,7,0.0
+ReturnShock__Fixed,United Kingdom,7,0.0
+ReturnShock__Fixed,United States,7,0.0
+ReturnShock__Rolling,Australia,7,0.03445522796424313
+ReturnShock__Rolling,Brazil,7,0.06249264949698536
+ReturnShock__Rolling,China,7,0.06509008000453674
+ReturnShock__Rolling,Germany,7,0.04224842089120922
+ReturnShock__Rolling,India,7,0.0557695393093885
+ReturnShock__Rolling,Japan,7,0.04302546233919102
+ReturnShock__Rolling,United Kingdom,7,0.04067954358079413
+ReturnShock__Rolling,United States,7,0.07181351655172488

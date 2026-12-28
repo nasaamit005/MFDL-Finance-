@@ -1,0 +1,13 @@
+check,passed
+All four methods present,True
+Chronological separation,True
+All threshold specifications evaluated,True
+"Alarm rates within [0, 1]",True
+"Agreement rates within [0, 1]",True
+"Bootstrap alarm rates within [0, 1]",True
+Threshold confidence intervals ordered,True
+Alarm confidence intervals ordered,True
+Bootstrap replication counts correct,True
+Primary specification agreement,True
+Threshold monotonicity,True
+Alarm count monotonicity,True

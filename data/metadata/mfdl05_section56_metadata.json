@@ -1,0 +1,34 @@
+{
+  "section": "5.6",
+  "method": "Exact empirical W2 barycenter profiling",
+  "timestamp_utc": "2026-12-21T09:29:49.698552+00:00",
+  "number_of_markets": 8,
+  "number_of_clusters": 2,
+  "cluster_members": {
+    "1": [
+      "Australia",
+      "India",
+      "United Kingdom",
+      "United States"
+    ],
+    "2": [
+      "Brazil",
+      "China",
+      "Germany",
+      "Japan"
+    ]
+  },
+  "observations": 31832,
+  "trading_days_per_year": 252,
+  "tail_probabilities": [
+    0.05,
+    0.01
+  ],
+  "total_dispersion": 3.0083288655341024e-05,
+  "within_dispersion": 1.0859993750540431e-05,
+  "between_dispersion": 1.9223294904800587e-05,
+  "explained_dispersion_fraction": 0.639002441689089,
+  "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+  "assignment_sha256": "afade6cfc057183a4a0e18ff6df5b88c2383e57c33a8fe0b43ca259307167c3b",
+  "validation": "passed"
+}

@@ -1,0 +1,12 @@
+check,passed
+all_observations_accounted_for,True
+positive_spell_durations,True
+valid_survival_probabilities,True
+valid_hazard_probabilities,True
+valid_persistence_probabilities,True
+valid_confidence_intervals,True
+monotone_survival,True
+transition_accounting,True
+left_censored_excluded,True
+valid_rmst_bounds,True
+kaplan_meier_unit_test,True

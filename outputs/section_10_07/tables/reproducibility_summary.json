@@ -1,0 +1,83 @@
+{
+    "section": "10.7",
+    "title": "Computational Reproducibility and Reliability",
+    "execution_timestamp_utc": "2026-12-23T09:55:43.524046+00:00",
+    "overall_status": "PASS",
+    "validation_checks": 11,
+    "passed_checks": 11,
+    "failed_checks": 0,
+    "random_seed": 42,
+    "random_seed_reproducible": true,
+    "random_sequence_maximum_difference": 0.0,
+    "source_datasets": {
+        "risk_panel_observations": 31832,
+        "risk_panel_markets": 8,
+        "forecast_observations": 250,
+        "forecast_models": [
+            "Historical Benchmark",
+            "Logistic Regression",
+            "Random Forest",
+            "Gradient Boosting"
+        ],
+        "input_files_hashed": 2
+    },
+    "deterministic_consistency": {
+        "operations_tested": 4,
+        "operations_matching": 4
+    },
+    "artifact_integrity": {
+        "files_inventoried": 1533,
+        "files_hashed_successfully": 1533,
+        "hash_errors": 0,
+        "total_artifact_size_bytes": 2063388195,
+        "hash_algorithm": "sha256"
+    },
+    "previous_chapter_10_sections": [
+        {
+            "section": "section_10_01",
+            "directory_exists": true,
+            "file_count": 10,
+            "has_generated_outputs": true
+        },
+        {
+            "section": "section_10_02",
+            "directory_exists": true,
+            "file_count": 8,
+            "has_generated_outputs": true
+        },
+        {
+            "section": "section_10_03",
+            "directory_exists": true,
+            "file_count": 18,
+            "has_generated_outputs": true
+        },
+        {
+            "section": "section_10_04",
+            "directory_exists": true,
+            "file_count": 14,
+            "has_generated_outputs": true
+        },
+        {
+            "section": "section_10_05",
+            "directory_exists": true,
+            "file_count": 13,
+            "has_generated_outputs": true
+        },
+        {
+            "section": "section_10_06",
+            "directory_exists": true,
+            "file_count": 10,
+            "has_generated_outputs": true
+        }
+    ],
+    "git_information": {
+        "git_available": false,
+        "commit": null,
+        "branch": null
+    },
+    "output_directories": {
+        "tables": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_07/tables",
+        "figures": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_07/figures",
+        "models": "/content/drive/MyDrive/MFDL-Finance/outputs/section_10_07/models"
+    }
+}

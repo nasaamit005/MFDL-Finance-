@@ -1,0 +1,39 @@
+{
+    "section": "9.20",
+    "title": "Advanced Vine Copula Modelling and High-Dimensional Financial Systemic Risk",
+    "markets": [
+        "Germany",
+        "United Kingdom",
+        "Australia",
+        "United States",
+        "Brazil",
+        "India",
+        "Japan",
+        "China"
+    ],
+    "dimension": 8,
+    "window": 750,
+    "oos_days": 250,
+    "refit_frequency": 20,
+    "truncation_level": 2,
+    "systemic_k": 4,
+    "models": [
+        "Gaussian",
+        "StudentT",
+        "R_Vine_Full",
+        "R_Vine_Truncated"
+    ],
+    "simulation_count": 20000,
+    "final_simulation_count": 50000,
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "distress_quantile": 0.95,
+    "seed": 920,
+    "marginal_model": "Empirical distribution",
+    "selection_criterion": "BIC",
+    "portfolio": "Equal weighted",
+    "pyvinecopulib_version": "1.0.1",
+    "final_fit_seconds": 5.422812881000937
+}

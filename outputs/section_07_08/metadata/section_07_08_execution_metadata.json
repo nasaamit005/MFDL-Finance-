@@ -1,0 +1,24 @@
+{
+    "section": "7.8",
+    "execution_timestamp_utc": "2026-12-21T16:20:52.111076+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "number_of_markets": 8,
+    "number_of_embeddings": 1425,
+    "quantile_dimensions": 256,
+    "benchmark_methods": [
+        "Wasserstein",
+        "Mean",
+        "Volatility",
+        "Joint_Moments"
+    ],
+    "benchmark_observations": 5668,
+    "synthetic_scenarios": 7,
+    "alpha": 0.05,
+    "all_verification_checks_passed": true,
+    "input_artifacts": [
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz",
+        "/content/drive/MyDrive/MFDL-Finance/outputs/section_06_02/tables/all_change_scores.csv"
+    ]
+}

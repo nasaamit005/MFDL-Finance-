@@ -1,0 +1,43 @@
+market,sample,regime,n_runs,mean_observed_duration,median_observed_duration,max_observed_duration,boundary_runs
+Australia,calibration,0,3,28.0,36.0,40,1
+Australia,calibration,1,2,12.0,12.0,12,0
+Australia,evaluation,0,3,18.333333333333332,17.0,36,1
+Australia,evaluation,1,2,2.5,2.5,3,0
+Australia,evaluation,2,1,12.0,12.0,12,0
+Brazil,calibration,1,4,17.0,17.0,33,1
+Brazil,calibration,2,3,12.333333333333334,13.0,13,0
+Brazil,evaluation,0,1,22.0,22.0,22,0
+Brazil,evaluation,1,2,17.5,17.5,33,1
+Brazil,evaluation,2,1,14.0,14.0,14,0
+China,calibration,0,2,11.5,11.5,18,0
+China,calibration,1,4,15.75,10.5,39,1
+China,calibration,2,1,17.0,17.0,17,0
+China,evaluation,0,3,9.666666666666666,9.0,18,0
+China,evaluation,1,3,13.333333333333334,12.0,18,1
+Germany,calibration,0,4,12.25,13.5,20,0
+Germany,calibration,1,6,6.5,6.5,13,1
+Germany,calibration,2,2,10.0,10.0,12,0
+Germany,evaluation,0,3,8.666666666666666,4.0,20,1
+Germany,evaluation,1,4,8.75,8.0,18,0
+Germany,evaluation,2,1,12.0,12.0,12,0
+India,calibration,0,3,19.666666666666668,11.0,40,0
+India,calibration,1,3,15.333333333333334,12.0,22,1
+India,evaluation,0,3,13.333333333333334,5.0,34,1
+India,evaluation,1,3,6.0,5.0,12,0
+India,evaluation,2,1,12.0,12.0,12,0
+Japan,calibration,0,1,15.0,15.0,15,0
+Japan,calibration,1,5,12.6,14.0,24,1
+Japan,calibration,2,3,8.666666666666666,11.0,12,0
+Japan,evaluation,0,2,3.0,3.0,4,1
+Japan,evaluation,1,4,11.25,6.0,30,0
+Japan,evaluation,2,2,9.5,9.5,10,0
+United Kingdom,calibration,0,3,24.333333333333332,34.0,36,0
+United Kingdom,calibration,1,3,11.666666666666666,14.0,17,1
+United Kingdom,evaluation,0,3,15.666666666666666,10.0,35,1
+United Kingdom,evaluation,1,3,4.666666666666667,5.0,8,0
+United Kingdom,evaluation,2,1,11.0,11.0,11,0
+United States,calibration,0,5,15.4,5.0,39,0
+United States,calibration,1,5,6.0,4.0,14,1
+United States,evaluation,0,3,9.666666666666666,10.0,17,1
+United States,evaluation,1,5,5.6,7.0,9,0
+United States,evaluation,2,2,7.5,7.5,12,0

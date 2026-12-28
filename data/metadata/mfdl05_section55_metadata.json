@@ -1,0 +1,32 @@
+{
+  "section": "5.5",
+  "seed": 42,
+  "markets": [
+    "Australia",
+    "Brazil",
+    "China",
+    "Germany",
+    "India",
+    "Japan",
+    "United Kingdom",
+    "United States"
+  ],
+  "embedding_rank": 7,
+  "candidate_k": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "reference_replications": 100,
+  "stability_replications": 100,
+  "subsample_size": 7,
+  "initialisations": 30,
+  "selected_k": 2,
+  "gap_one_se_selected_k": 1,
+  "selection_method": "Equal-weight mean validation rank",
+  "reference_null": "Uniform PCA bounding box",
+  "timestamp_utc": "2026-12-21T09:26:31.138763+00:00",
+  "validation": "passed"
+}

@@ -1,0 +1,19 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.1",
+    "method": "Rolling empirical Wasserstein framework",
+    "window": 252,
+    "stride": 21,
+    "quantile_grid_size": 256,
+    "quantile_estimator": "Empirical generalized inverse",
+    "distance": "Wasserstein-2 midpoint approximation",
+    "n_observations": 31832,
+    "n_markets": 8,
+    "n_windows": 1425,
+    "input_file": "/content/drive/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_cleaned_returns.csv",
+    "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+    "return_column": "Log_Return",
+    "temporal_alignment": "Right-aligned",
+    "missing_value_imputation": false,
+    "runtime_seconds": 14.147
+}

@@ -1,0 +1,39 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_04",
+    "section": "4.7",
+    "title": "Temporal Evolution of Financial Return Distributions",
+    "timestamp_utc": "2026-12-20T18:23:57.632856+00:00",
+    "rolling_window": 126,
+    "step": 21,
+    "markets": [
+        "Australia",
+        "Brazil",
+        "China",
+        "Germany",
+        "India",
+        "Japan",
+        "United Kingdom",
+        "United States"
+    ],
+    "rolling_observations": 1473,
+    "outputs": [
+        "outputs/tables/mfdl04_section47_rolling_distribution_statistics.csv",
+        "outputs/tables/mfdl04_section47_distributional_evolution_summary.csv",
+        "outputs/figures/mfdl04_section47_volatility.png",
+        "outputs/figures/mfdl04_section47_skewness.png",
+        "outputs/figures/mfdl04_section47_kurtosis.png",
+        "outputs/figures/mfdl04_section47_wasserstein1.png",
+        "outputs/figures/interactive/mfdl04_section47_volatility.html",
+        "outputs/figures/interactive/mfdl04_section47_skewness.html",
+        "outputs/figures/interactive/mfdl04_section47_excess_kurtosis.html",
+        "outputs/figures/interactive/mfdl04_section47_wasserstein_1_change.html"
+    ],
+    "validation": {
+        "finite_returns": true,
+        "rolling_results_generated": true,
+        "all_markets_included": true,
+        "all_outputs_exist": true
+    },
+    "status": "COMPLETED"
+}

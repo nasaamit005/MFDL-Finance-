@@ -1,0 +1,353 @@
+market,confidence_level,metric,model,mean_loss,MCS_member,n_common_dates,loss_rank
+Australia,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.8512504428075176,True,1327,1.0
+Australia,0.95,Joint_VaR_ES,Regime_Unconditional,-3.850792539005174,True,1327,2.0
+Australia,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.8505847557573936,True,1327,3.0
+Australia,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.8505847557573936,True,1327,3.0
+Australia,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.8505847557573936,True,1327,3.0
+Australia,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.8504952717362415,True,1327,6.0
+Australia,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.8504422781303025,False,1327,7.0
+Australia,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.8364241866026974,True,1327,8.0
+Australia,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0010765312762646558,True,1327,1.0
+Australia,0.95,Quantile_Loss,EVT-GPD_u0.925,0.0010767606830989467,True,1327,2.0
+Australia,0.95,Quantile_Loss,Regime_Unconditional,0.0010780277321218675,True,1327,3.0
+Australia,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.001078154165280513,True,1327,4.0
+Australia,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.001078154165280513,True,1327,4.0
+Australia,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.001078154165280513,True,1327,4.0
+Australia,0.95,Quantile_Loss,EVT-GPD_u0.95,0.0010782238808386677,True,1327,7.0
+Australia,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0010924292951810285,True,1327,8.0
+Australia,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.839688569709313,True,1495,1.0
+Australia,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.8270202669446896,True,1495,2.0
+Australia,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.8270202669446896,True,1495,2.0
+Australia,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.8270202669446896,True,1495,2.0
+Australia,0.99,Joint_VaR_ES,Regime_Unconditional,-2.824256214191909,True,1495,5.0
+Australia,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.7148419051844126,True,1495,6.0
+Australia,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.7119383367475116,True,1495,7.0
+Australia,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.707284093871593,False,1495,8.0
+Australia,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0005276691674958484,True,1495,1.0
+Australia,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0005276691674958484,True,1495,1.0
+Australia,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0005276691674958484,True,1495,1.0
+Australia,0.99,Quantile_Loss,Regime_Unconditional,0.0005283604862260586,True,1495,4.0
+Australia,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0005304693369587449,True,1495,5.0
+Australia,0.99,Quantile_Loss,EVT-GPD_u0.95,0.000535598975639464,True,1495,6.0
+Australia,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0005364364358462657,True,1495,7.0
+Australia,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0005394837338863352,False,1495,8.0
+Australia,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.407746558398255,True,1495,1.0
+Australia,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.407746558398255,True,1495,1.0
+Australia,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.407746558398255,True,1495,1.0
+Australia,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.129000333867325,True,1495,4.0
+Australia,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-2.1276514442426464,True,1495,5.0
+Australia,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.1270758876519027,True,1495,6.0
+Australia,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.0003625950471131446,True,1495,1.0
+Australia,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.0003625950471131446,True,1495,1.0
+Australia,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.0003625950471131446,True,1495,1.0
+Australia,0.995,Quantile_Loss,EVT-GPD_u0.925,0.00038116401417873937,True,1495,4.0
+Australia,0.995,Quantile_Loss,EVT-GPD_u0.95,0.0003818790023466569,True,1495,5.0
+Australia,0.995,Quantile_Loss,EVT-GPD_u0.9,0.00038228187701817005,True,1495,6.0
+Brazil,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.304147238065612,True,1318,1.0
+Brazil,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.2614223482454268,True,1318,2.0
+Brazil,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.2614223482454268,True,1318,2.0
+Brazil,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.2614223482454268,True,1318,2.0
+Brazil,0.95,Joint_VaR_ES,Regime_Unconditional,-3.2612905778566303,True,1318,5.0
+Brazil,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.2540288735642946,True,1318,6.0
+Brazil,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.2536091783987144,True,1318,7.0
+Brazil,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.249812764126271,True,1318,8.0
+Brazil,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0018376635276574616,True,1318,1.0
+Brazil,0.95,Quantile_Loss,EVT-GPD_u0.9,0.001888074146816393,False,1318,2.0
+Brazil,0.95,Quantile_Loss,EVT-GPD_u0.925,0.0018883626771613556,False,1318,3.0
+Brazil,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.0018906954297017052,False,1318,4.0
+Brazil,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.0018906954297017052,False,1318,4.0
+Brazil,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.0018906954297017052,False,1318,4.0
+Brazil,0.95,Quantile_Loss,Regime_Unconditional,0.0018908314207279446,False,1318,7.0
+Brazil,0.95,Quantile_Loss,EVT-GPD_u0.95,0.0018927997229738936,False,1318,8.0
+Brazil,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.446475431473919,True,1486,1.0
+Brazil,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.446475431473919,True,1486,1.0
+Brazil,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.446475431473919,True,1486,1.0
+Brazil,0.99,Joint_VaR_ES,Regime_Unconditional,-2.441561157479937,True,1486,4.0
+Brazil,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.395501629066146,True,1486,5.0
+Brazil,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.3930335629463166,True,1486,6.0
+Brazil,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.3919329446939597,True,1486,7.0
+Brazil,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.386799112474572,True,1486,8.0
+Brazil,0.99,Quantile_Loss,Regime_Unconditional,0.0007718539284527729,True,1486,1.0
+Brazil,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0007720192896652424,True,1486,2.0
+Brazil,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0007720192896652424,True,1486,2.0
+Brazil,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0007720192896652424,True,1486,2.0
+Brazil,0.99,Quantile_Loss,EVT-GPD_u0.95,0.0007781685236071086,True,1486,5.0
+Brazil,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0007790968386998875,True,1486,6.0
+Brazil,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0007792978247482555,True,1486,7.0
+Brazil,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0007817738086974764,True,1486,8.0
+Brazil,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-1.9756881296147366,True,1486,1.0
+Brazil,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-1.9756881296147366,True,1486,1.0
+Brazil,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-1.9756881296147366,True,1486,1.0
+Brazil,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-1.862396486329251,True,1486,4.0
+Brazil,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-1.858452882637385,True,1486,5.0
+Brazil,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-1.8461237494002103,True,1486,6.0
+Brazil,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.0005567867435936855,True,1486,1.0
+Brazil,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.0005567867435936855,True,1486,1.0
+Brazil,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.0005567867435936855,True,1486,1.0
+Brazil,0.995,Quantile_Loss,EVT-GPD_u0.9,0.0005594165567520127,True,1486,4.0
+Brazil,0.995,Quantile_Loss,EVT-GPD_u0.925,0.0005594799121589022,True,1486,5.0
+Brazil,0.995,Quantile_Loss,EVT-GPD_u0.95,0.0005621409334595874,True,1486,6.0
+China,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.716609608068782,True,1277,1.0
+China,0.95,Joint_VaR_ES,Regime_Unconditional,-3.653148380399898,False,1277,2.0
+China,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.652504708062977,False,1277,3.0
+China,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.652504708062977,False,1277,3.0
+China,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.652504708062977,False,1277,3.0
+China,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.650175179011328,False,1277,6.0
+China,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.6422449789473474,False,1277,7.0
+China,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.6414554172324594,False,1277,8.0
+China,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0012136126817074693,True,1277,1.0
+China,0.95,Quantile_Loss,Regime_Unconditional,0.0012517822077038258,False,1277,2.0
+China,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.0012522805902875603,False,1277,3.0
+China,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.0012522805902875603,False,1277,3.0
+China,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.0012522805902875603,False,1277,3.0
+China,0.95,Quantile_Loss,EVT-GPD_u0.95,0.0012533195985984257,False,1277,6.0
+China,0.95,Quantile_Loss,EVT-GPD_u0.925,0.00126341426445384,False,1277,7.0
+China,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0012635934764453813,False,1277,8.0
+China,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-3.0916477912644362,True,1445,1.0
+China,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.976572459648184,True,1445,2.0
+China,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.975271532448541,True,1445,3.0
+China,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.972778396915637,False,1445,4.0
+China,0.99,Joint_VaR_ES,Regime_Unconditional,-2.970868783271089,False,1445,5.0
+China,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.9661214715985036,False,1445,6.0
+China,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.9661214715985036,False,1445,6.0
+China,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.9661214715985036,False,1445,6.0
+China,0.99,Quantile_Loss,Regime_RegimeConditioned,0.00045067163000291885,True,1445,1.0
+China,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0004961117587611833,False,1445,2.0
+China,0.99,Quantile_Loss,EVT-GPD_u0.9,0.00049729090715496,False,1445,3.0
+China,0.99,Quantile_Loss,EVT-GPD_u0.95,0.0005016858958561584,False,1445,4.0
+China,0.99,Quantile_Loss,Regime_Unconditional,0.0005050895353328366,False,1445,5.0
+China,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0005073707357091038,False,1445,6.0
+China,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0005073707357091038,False,1445,6.0
+China,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0005073707357091038,False,1445,6.0
+China,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-2.75316583072487,True,1445,1.0
+China,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.739033960676511,False,1445,2.0
+China,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.7303346803079482,False,1445,3.0
+China,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.7150614562788093,False,1445,4.0
+China,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.7150614562788093,False,1445,4.0
+China,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.7150614562788093,False,1445,4.0
+China,0.995,Quantile_Loss,EVT-GPD_u0.9,0.00031357247834012546,True,1445,1.0
+China,0.995,Quantile_Loss,EVT-GPD_u0.925,0.0003139347022731256,False,1445,2.0
+China,0.995,Quantile_Loss,EVT-GPD_u0.95,0.0003141108613526806,False,1445,3.0
+China,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.00033035869510624096,False,1445,4.0
+China,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.00033035869510624096,False,1445,4.0
+China,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.00033035869510624096,False,1445,4.0
+Germany,0.95,Joint_VaR_ES,Regime_Unconditional,-3.537074418743201,True,1349,1.0
+Germany,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.536866099770326,True,1349,2.0
+Germany,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.536866099770326,True,1349,2.0
+Germany,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.536866099770326,True,1349,2.0
+Germany,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.5357977730889627,False,1349,5.0
+Germany,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.5346793023240104,True,1349,6.0
+Germany,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.5339560691875276,False,1349,7.0
+Germany,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.5334532039669413,False,1349,8.0
+Germany,0.95,Quantile_Loss,Regime_Unconditional,0.001486211805900147,True,1349,1.0
+Germany,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.0014864607174026516,True,1349,2.0
+Germany,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.0014864607174026516,True,1349,2.0
+Germany,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.0014864607174026516,True,1349,2.0
+Germany,0.95,Quantile_Loss,EVT-GPD_u0.95,0.001487143969035214,False,1349,5.0
+Germany,0.95,Quantile_Loss,EVT-GPD_u0.925,0.0014902021243795261,False,1349,6.0
+Germany,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0014905621001774297,False,1349,7.0
+Germany,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0014922468019822625,True,1349,8.0
+Germany,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.861891722505371,True,1517,1.0
+Germany,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.859988688321608,True,1517,2.0
+Germany,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.859988688321608,True,1517,2.0
+Germany,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.859988688321608,True,1517,2.0
+Germany,0.99,Joint_VaR_ES,Regime_Unconditional,-2.858464471791667,True,1517,5.0
+Germany,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.856296600917441,True,1517,6.0
+Germany,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.8535891946519207,True,1517,7.0
+Germany,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.8209589063475704,True,1517,8.0
+Germany,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0005520501526211477,True,1517,1.0
+Germany,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0005543872805935556,True,1517,2.0
+Germany,0.99,Quantile_Loss,EVT-GPD_u0.95,0.0005559053247251784,True,1517,3.0
+Germany,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0005593985534953866,True,1517,4.0
+Germany,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0005593985534953866,True,1517,4.0
+Germany,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0005593985534953866,True,1517,4.0
+Germany,0.99,Quantile_Loss,Regime_Unconditional,0.0005600247941981959,True,1517,7.0
+Germany,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0005749707091074037,True,1517,8.0
+Germany,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.6634464526038943,True,1517,1.0
+Germany,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.6634464526038943,True,1517,1.0
+Germany,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.6634464526038943,True,1517,1.0
+Germany,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.6267392663900178,True,1517,4.0
+Germany,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.6261691481123552,True,1517,5.0
+Germany,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-2.6249431957421896,False,1517,6.0
+Germany,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.0003362676189398681,True,1517,1.0
+Germany,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.0003362676189398681,True,1517,1.0
+Germany,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.0003362676189398681,True,1517,1.0
+Germany,0.995,Quantile_Loss,EVT-GPD_u0.9,0.0003369127903714086,True,1517,4.0
+Germany,0.995,Quantile_Loss,EVT-GPD_u0.925,0.0003370258122445236,True,1517,5.0
+Germany,0.995,Quantile_Loss,EVT-GPD_u0.95,0.00033827533301633057,False,1517,6.0
+India,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.5164522787528156,True,1282,1.0
+India,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.513994357105337,True,1282,2.0
+India,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.513994357105337,True,1282,2.0
+India,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.513994357105337,True,1282,2.0
+India,0.95,Joint_VaR_ES,Regime_Unconditional,-3.5139331567767256,True,1282,5.0
+India,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.499357602606002,True,1282,6.0
+India,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.4992155992717513,True,1282,7.0
+India,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.497143326450802,True,1282,8.0
+India,0.95,Quantile_Loss,Regime_RegimeConditioned,0.001457317274350858,True,1282,1.0
+India,0.95,Quantile_Loss,Regime_Unconditional,0.0014630554542596386,True,1282,2.0
+India,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.001463259634155393,True,1282,3.0
+India,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.001463259634155393,True,1282,3.0
+India,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.001463259634155393,True,1282,3.0
+India,0.95,Quantile_Loss,EVT-GPD_u0.925,0.001463339310456597,True,1282,6.0
+India,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0014633499956372192,True,1282,7.0
+India,0.95,Quantile_Loss,EVT-GPD_u0.95,0.001465207628793904,True,1282,8.0
+India,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.6906960127269026,True,1450,1.0
+India,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.64182660066639,True,1450,2.0
+India,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.64182660066639,True,1450,2.0
+India,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.64182660066639,True,1450,2.0
+India,0.99,Joint_VaR_ES,Regime_Unconditional,-2.6382670583363277,True,1450,5.0
+India,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.5905523631431904,True,1450,6.0
+India,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.589682701332438,True,1450,7.0
+India,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.5762091855276643,True,1450,8.0
+India,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0006001918378402843,True,1450,1.0
+India,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0006006987738029733,True,1450,2.0
+India,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0006021539490582966,True,1450,3.0
+India,0.99,Quantile_Loss,EVT-GPD_u0.95,0.0006022852811308889,True,1450,4.0
+India,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0006059783590420816,True,1450,5.0
+India,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0006059783590420816,True,1450,5.0
+India,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0006059783590420816,True,1450,5.0
+India,0.99,Quantile_Loss,Regime_Unconditional,0.0006069433808001473,True,1450,8.0
+India,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.168795465569405,True,1450,1.0
+India,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.168795465569405,True,1450,1.0
+India,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.168795465569405,True,1450,1.0
+India,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.004630468363776,True,1450,4.0
+India,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.0046254906199144,True,1450,5.0
+India,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-1.986356758927795,True,1450,6.0
+India,0.995,Quantile_Loss,EVT-GPD_u0.925,0.0004249256979545204,True,1450,1.0
+India,0.995,Quantile_Loss,EVT-GPD_u0.9,0.0004251155880470961,True,1450,2.0
+India,0.995,Quantile_Loss,EVT-GPD_u0.95,0.00042654101245962226,True,1450,3.0
+India,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.0004276333146886619,True,1450,4.0
+India,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.0004276333146886619,True,1450,4.0
+India,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.0004276333146886619,True,1450,4.0
+Japan,0.95,Joint_VaR_ES,Regime_Unconditional,-3.422809751383733,True,1287,1.0
+Japan,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.4228082759780465,True,1287,2.0
+Japan,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.4228082759780465,True,1287,2.0
+Japan,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.4228082759780465,True,1287,2.0
+Japan,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.4200882769157044,False,1287,5.0
+Japan,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.4190723056396792,True,1287,6.0
+Japan,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.4190335619195213,True,1287,7.0
+Japan,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.404295671782612,True,1287,8.0
+Japan,0.95,Quantile_Loss,Regime_Unconditional,0.0016462818632333985,True,1287,1.0
+Japan,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.0016464397041780444,True,1287,2.0
+Japan,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.0016464397041780444,True,1287,2.0
+Japan,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.0016464397041780444,True,1287,2.0
+Japan,0.95,Quantile_Loss,EVT-GPD_u0.95,0.0016481752456281734,True,1287,5.0
+Japan,0.95,Quantile_Loss,EVT-GPD_u0.925,0.0016494834535609442,True,1287,6.0
+Japan,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0016496506961138663,True,1287,7.0
+Japan,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0016651077744705902,True,1287,8.0
+Japan,0.99,Joint_VaR_ES,Regime_Unconditional,-2.8936880615057428,True,1455,1.0
+Japan,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.892448664330468,True,1455,2.0
+Japan,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.892448664330468,True,1455,2.0
+Japan,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.892448664330468,True,1455,2.0
+Japan,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.8883986601622684,True,1455,5.0
+Japan,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.887714636579676,True,1455,6.0
+Japan,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.887629472435845,True,1455,7.0
+Japan,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.8808399197399117,True,1455,8.0
+Japan,0.99,Quantile_Loss,Regime_Unconditional,0.0005552448154555207,True,1455,1.0
+Japan,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0005555285457235267,True,1455,2.0
+Japan,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0005558964769792189,True,1455,3.0
+Japan,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0005558964769792189,True,1455,3.0
+Japan,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0005558964769792189,True,1455,3.0
+Japan,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0005561580477303257,True,1455,6.0
+Japan,0.99,Quantile_Loss,EVT-GPD_u0.925,0.000556514261619268,True,1455,7.0
+Japan,0.99,Quantile_Loss,EVT-GPD_u0.95,0.0005572968078506739,True,1455,8.0
+Japan,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.6699833700442204,True,1455,1.0
+Japan,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.6699833700442204,True,1455,1.0
+Japan,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.6699833700442204,True,1455,1.0
+Japan,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-2.6616321529993043,True,1455,4.0
+Japan,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.6556294667447924,True,1455,5.0
+Japan,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.6538432850347173,True,1455,6.0
+Japan,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.00034477651174026044,True,1455,1.0
+Japan,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.00034477651174026044,True,1455,1.0
+Japan,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.00034477651174026044,True,1455,1.0
+Japan,0.995,Quantile_Loss,EVT-GPD_u0.9,0.00034710160771423126,True,1455,4.0
+Japan,0.995,Quantile_Loss,EVT-GPD_u0.925,0.00034714382064843875,True,1455,5.0
+Japan,0.995,Quantile_Loss,EVT-GPD_u0.95,0.0003472940944683702,True,1455,6.0
+United Kingdom,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.733448124052252,True,1329,1.0
+United Kingdom,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.7322929378031,True,1329,2.0
+United Kingdom,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.7322929378031,True,1329,2.0
+United Kingdom,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.7322929378031,True,1329,2.0
+United Kingdom,0.95,Joint_VaR_ES,Regime_Unconditional,-3.7322546264392935,True,1329,5.0
+United Kingdom,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.730673957471279,False,1329,6.0
+United Kingdom,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.7302332912155323,True,1329,7.0
+United Kingdom,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.730219522107403,True,1329,8.0
+United Kingdom,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0012162340761529133,True,1329,1.0
+United Kingdom,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.0012170525833458,True,1329,2.0
+United Kingdom,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.0012170525833458,True,1329,2.0
+United Kingdom,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.0012170525833458,True,1329,2.0
+United Kingdom,0.95,Quantile_Loss,Regime_Unconditional,0.0012170607757857439,True,1329,5.0
+United Kingdom,0.95,Quantile_Loss,EVT-GPD_u0.95,0.001217831929357865,True,1329,6.0
+United Kingdom,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0012182247515312831,True,1329,7.0
+United Kingdom,0.95,Quantile_Loss,EVT-GPD_u0.925,0.0012182459118373606,True,1329,8.0
+United Kingdom,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.8541395270591248,True,1497,1.0
+United Kingdom,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.8541395270591248,True,1497,1.0
+United Kingdom,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.8541395270591248,True,1497,1.0
+United Kingdom,0.99,Joint_VaR_ES,Regime_Unconditional,-2.850800468597847,True,1497,4.0
+United Kingdom,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.847407401899763,True,1497,5.0
+United Kingdom,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.8242068749042213,True,1497,6.0
+United Kingdom,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.8168362485901945,True,1497,7.0
+United Kingdom,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.811753980325756,True,1497,8.0
+United Kingdom,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0005287625655374713,True,1497,1.0
+United Kingdom,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0005287625655374713,True,1497,1.0
+United Kingdom,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0005287625655374713,True,1497,1.0
+United Kingdom,0.99,Quantile_Loss,EVT-GPD_u0.95,0.000529338513861997,True,1497,4.0
+United Kingdom,0.99,Quantile_Loss,Regime_Unconditional,0.0005296863444734047,True,1497,5.0
+United Kingdom,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0005313857220368609,True,1497,6.0
+United Kingdom,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0005322781456162779,True,1497,7.0
+United Kingdom,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0005340845908114596,True,1497,8.0
+United Kingdom,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.5840898344971337,True,1497,1.0
+United Kingdom,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.5840898344971337,True,1497,1.0
+United Kingdom,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.5840898344971337,True,1497,1.0
+United Kingdom,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-2.505359576602421,True,1497,4.0
+United Kingdom,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.5028565582964095,True,1497,5.0
+United Kingdom,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.4975925426177183,True,1497,6.0
+United Kingdom,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.00032883671659627954,True,1497,1.0
+United Kingdom,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.00032883671659627954,True,1497,1.0
+United Kingdom,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.00032883671659627954,True,1497,1.0
+United Kingdom,0.995,Quantile_Loss,EVT-GPD_u0.95,0.00033428724309053404,True,1497,4.0
+United Kingdom,0.995,Quantile_Loss,EVT-GPD_u0.925,0.0003358301283398686,True,1497,5.0
+United Kingdom,0.995,Quantile_Loss,EVT-GPD_u0.9,0.0003368575954898237,True,1497,6.0
+United States,0.95,Joint_VaR_ES,Regime_Unconditional,-3.678066970901099,True,1335,1.0
+United States,0.95,Joint_VaR_ES,Empirical-Historical_u0.9,-3.6780002758850494,True,1335,2.0
+United States,0.95,Joint_VaR_ES,Empirical-Historical_u0.925,-3.6780002758850494,True,1335,2.0
+United States,0.95,Joint_VaR_ES,Empirical-Historical_u0.95,-3.6780002758850494,True,1335,2.0
+United States,0.95,Joint_VaR_ES,EVT-GPD_u0.95,-3.677014004899281,False,1335,5.0
+United States,0.95,Joint_VaR_ES,EVT-GPD_u0.9,-3.6754089299082304,False,1335,6.0
+United States,0.95,Joint_VaR_ES,EVT-GPD_u0.925,-3.6749617442552385,False,1335,7.0
+United States,0.95,Joint_VaR_ES,Regime_RegimeConditioned,-3.659560091750523,True,1335,8.0
+United States,0.95,Quantile_Loss,Regime_Unconditional,0.0012965545774633702,True,1335,1.0
+United States,0.95,Quantile_Loss,Empirical-Historical_u0.9,0.0012966378734087136,True,1335,2.0
+United States,0.95,Quantile_Loss,Empirical-Historical_u0.925,0.0012966378734087136,True,1335,2.0
+United States,0.95,Quantile_Loss,Empirical-Historical_u0.95,0.0012966378734087136,True,1335,2.0
+United States,0.95,Quantile_Loss,EVT-GPD_u0.95,0.0012974487047117925,False,1335,5.0
+United States,0.95,Quantile_Loss,EVT-GPD_u0.9,0.0012994003885663983,False,1335,6.0
+United States,0.95,Quantile_Loss,EVT-GPD_u0.925,0.0013003539078422562,False,1335,7.0
+United States,0.95,Quantile_Loss,Regime_RegimeConditioned,0.0013156579503449594,True,1335,8.0
+United States,0.99,Joint_VaR_ES,Empirical-Historical_u0.9,-2.6850948712675478,True,1503,1.0
+United States,0.99,Joint_VaR_ES,Empirical-Historical_u0.925,-2.6850948712675478,True,1503,1.0
+United States,0.99,Joint_VaR_ES,Empirical-Historical_u0.95,-2.6850948712675478,True,1503,1.0
+United States,0.99,Joint_VaR_ES,Regime_Unconditional,-2.680878441590046,True,1503,4.0
+United States,0.99,Joint_VaR_ES,EVT-GPD_u0.9,-2.6378881105450103,True,1503,5.0
+United States,0.99,Joint_VaR_ES,EVT-GPD_u0.925,-2.632487281741565,True,1503,6.0
+United States,0.99,Joint_VaR_ES,EVT-GPD_u0.95,-2.6251081346027014,False,1503,7.0
+United States,0.99,Joint_VaR_ES,Regime_RegimeConditioned,-2.6077643491933005,True,1503,8.0
+United States,0.99,Quantile_Loss,Empirical-Historical_u0.9,0.0006204628200227509,True,1503,1.0
+United States,0.99,Quantile_Loss,Empirical-Historical_u0.925,0.0006204628200227509,True,1503,1.0
+United States,0.99,Quantile_Loss,Empirical-Historical_u0.95,0.0006204628200227509,True,1503,1.0
+United States,0.99,Quantile_Loss,Regime_Unconditional,0.0006215620320348763,True,1503,4.0
+United States,0.99,Quantile_Loss,EVT-GPD_u0.9,0.0006266138997799621,True,1503,5.0
+United States,0.99,Quantile_Loss,EVT-GPD_u0.925,0.0006286074481876436,True,1503,6.0
+United States,0.99,Quantile_Loss,EVT-GPD_u0.95,0.0006318799994110844,True,1503,7.0
+United States,0.99,Quantile_Loss,Regime_RegimeConditioned,0.0006393253791725899,True,1503,8.0
+United States,0.995,Joint_VaR_ES,Empirical-Historical_u0.9,-2.3395595798770192,True,1503,1.0
+United States,0.995,Joint_VaR_ES,Empirical-Historical_u0.925,-2.3395595798770192,True,1503,1.0
+United States,0.995,Joint_VaR_ES,Empirical-Historical_u0.95,-2.3395595798770192,True,1503,1.0
+United States,0.995,Joint_VaR_ES,EVT-GPD_u0.925,-2.259814149823439,True,1503,4.0
+United States,0.995,Joint_VaR_ES,EVT-GPD_u0.9,-2.259738584450823,True,1503,5.0
+United States,0.995,Joint_VaR_ES,EVT-GPD_u0.95,-2.2593995396031064,True,1503,6.0
+United States,0.995,Quantile_Loss,Empirical-Historical_u0.9,0.0004086962290789504,True,1503,1.0
+United States,0.995,Quantile_Loss,Empirical-Historical_u0.925,0.0004086962290789504,True,1503,1.0
+United States,0.995,Quantile_Loss,Empirical-Historical_u0.95,0.0004086962290789504,True,1503,1.0
+United States,0.995,Quantile_Loss,EVT-GPD_u0.9,0.0004149611899379943,True,1503,4.0
+United States,0.995,Quantile_Loss,EVT-GPD_u0.925,0.0004160132306457595,True,1503,5.0
+United States,0.995,Quantile_Loss,EVT-GPD_u0.95,0.0004172010840387736,True,1503,6.0

@@ -1,0 +1,43 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.5",
+    "title": "Distributional Regime Transition Modelling",
+    "execution_utc": "2026-12-21T09:52:25.796758+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "random_seed": 42,
+    "number_of_regimes": 3,
+    "dirichlet_alpha": 0.5,
+    "rolling_stride": 21,
+    "transition_horizons": [
+        1,
+        2,
+        3,
+        6,
+        12
+    ],
+    "kmeans_initialisations": 50,
+    "calibration_windows": 856,
+    "evaluation_windows": 569,
+    "number_of_markets": 8,
+    "calibration_policy": "Pooled calibration-only Wasserstein KMeans with equal total market weights.",
+    "state_ordering": "Ascending quantile barycenter dispersion.",
+    "transition_estimator": "Empirical MLE and symmetric Dirichlet regularized transition probabilities.",
+    "stationary_distribution": "Unique stationary distribution of strictly positive regularized matrix.",
+    "limitations": [
+        "Rolling windows overlap.",
+        "First-order Markov property is not guaranteed.",
+        "Time homogeneity is a modelling assumption.",
+        "Regime labels are distributional clusters.",
+        "Stationary distributions are model-implied.",
+        "Regularization affects sparse transition rows.",
+        "Calibration cutoffs may differ by market.",
+        "Pooled calibration is not a synchronized real-time global forecasting experiment."
+    ],
+    "input_checksums": {
+        "outputs/section_06_01/embeddings/rolling_wasserstein_embeddings.npz": "d48b6587007bf04fbdf8c05c750b112382ece8302b4832a09a8e3e3bf822e8bd",
+        "outputs/section_06_01/tables/rolling_distribution_statistics.csv": "9e5cfe7cf5be0d7345ac776ebc8adafc1f76578889d245b83eda1d14a3071f3a",
+        "outputs/section_06_02/tables/threshold_calibration.csv": "da8d2d3ec0e1f6f1f10966273cbd2f10e075e319635016b84dc8ac828af95f98"
+    }
+}

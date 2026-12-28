@@ -1,0 +1,18 @@
+MFDL-Finance: Financial Data Source Governance
+
+Candidate provider:
+Yahoo Finance
+
+Python interface:
+yfinance
+
+Important:
+- yfinance is community-maintained.
+- It is not an official Yahoo Finance API.
+- Data availability is not guaranteed.
+- Provider terms and licensing must be reviewed.
+- Candidate ticker symbols require verification.
+- Original downloaded observations must be preserved.
+- Data quality must be assessed before analytical use.
+
+No financial observations were downloaded by Section 3.2.

@@ -1,0 +1,119 @@
+market,sample,regime,run_length_windows,left_boundary_censored,right_boundary_censored
+Australia,calibration,0,9,True,False
+Australia,calibration,1,12,False,False
+Australia,calibration,0,36,False,False
+Australia,calibration,1,12,False,False
+Australia,calibration,0,40,False,True
+Australia,evaluation,0,2,True,False
+Australia,evaluation,2,12,False,False
+Australia,evaluation,1,2,False,False
+Australia,evaluation,0,17,False,False
+Australia,evaluation,1,3,False,False
+Australia,evaluation,0,36,False,True
+Brazil,calibration,1,10,True,False
+Brazil,calibration,2,11,False,False
+Brazil,calibration,1,25,False,False
+Brazil,calibration,2,13,False,False
+Brazil,calibration,1,1,False,False
+Brazil,calibration,2,13,False,False
+Brazil,calibration,1,33,False,True
+Brazil,evaluation,1,2,True,False
+Brazil,evaluation,2,14,False,False
+Brazil,evaluation,1,33,False,False
+Brazil,evaluation,0,22,False,True
+China,calibration,1,40,True,False
+China,calibration,0,5,False,False
+China,calibration,1,6,False,False
+China,calibration,2,17,False,False
+China,calibration,1,3,False,False
+China,calibration,0,18,False,False
+China,calibration,1,15,False,True
+China,evaluation,1,18,True,False
+China,evaluation,0,9,False,False
+China,evaluation,1,10,False,False
+China,evaluation,0,18,False,False
+China,evaluation,1,12,False,False
+China,evaluation,0,2,False,True
+Germany,calibration,1,6,True,False
+Germany,calibration,0,2,False,False
+Germany,calibration,1,2,False,False
+Germany,calibration,2,12,False,False
+Germany,calibration,1,10,False,False
+Germany,calibration,0,16,False,False
+Germany,calibration,1,13,False,False
+Germany,calibration,2,8,False,False
+Germany,calibration,1,8,False,False
+Germany,calibration,0,20,False,False
+Germany,calibration,1,1,False,False
+Germany,calibration,0,11,False,True
+Germany,evaluation,0,2,True,False
+Germany,evaluation,1,1,False,False
+Germany,evaluation,2,12,False,False
+Germany,evaluation,1,7,False,False
+Germany,evaluation,0,4,False,False
+Germany,evaluation,1,18,False,False
+Germany,evaluation,0,20,False,False
+Germany,evaluation,1,9,False,True
+India,calibration,1,23,True,False
+India,calibration,0,8,False,False
+India,calibration,1,12,False,False
+India,calibration,0,11,False,False
+India,calibration,1,12,False,False
+India,calibration,0,40,False,True
+India,evaluation,0,1,True,False
+India,evaluation,1,1,False,False
+India,evaluation,2,12,False,False
+India,evaluation,1,5,False,False
+India,evaluation,0,5,False,False
+India,evaluation,1,12,False,False
+India,evaluation,0,34,False,True
+Japan,calibration,1,2,True,False
+Japan,calibration,2,3,False,False
+Japan,calibration,1,24,False,False
+Japan,calibration,2,11,False,False
+Japan,calibration,1,20,False,False
+Japan,calibration,2,12,False,False
+Japan,calibration,1,4,False,False
+Japan,calibration,0,15,False,False
+Japan,calibration,1,14,False,True
+Japan,evaluation,0,2,True,False
+Japan,evaluation,1,3,False,False
+Japan,evaluation,2,9,False,False
+Japan,evaluation,1,30,False,False
+Japan,evaluation,0,4,False,False
+Japan,evaluation,1,7,False,False
+Japan,evaluation,2,10,False,False
+Japan,evaluation,1,5,False,True
+United Kingdom,calibration,1,5,True,False
+United Kingdom,calibration,0,3,False,False
+United Kingdom,calibration,1,14,False,False
+United Kingdom,calibration,0,34,False,False
+United Kingdom,calibration,1,17,False,False
+United Kingdom,calibration,0,36,False,True
+United Kingdom,evaluation,0,2,True,False
+United Kingdom,evaluation,1,1,False,False
+United Kingdom,evaluation,2,11,False,False
+United Kingdom,evaluation,1,5,False,False
+United Kingdom,evaluation,0,10,False,False
+United Kingdom,evaluation,1,8,False,False
+United Kingdom,evaluation,0,35,False,True
+United States,calibration,1,5,True,False
+United States,calibration,0,3,False,False
+United States,calibration,1,14,False,False
+United States,calibration,0,39,False,False
+United States,calibration,1,7,False,False
+United States,calibration,0,28,False,False
+United States,calibration,1,3,False,False
+United States,calibration,0,5,False,False
+United States,calibration,1,2,False,False
+United States,calibration,0,2,False,True
+United States,evaluation,0,2,True,False
+United States,evaluation,1,1,False,False
+United States,evaluation,2,12,False,False
+United States,evaluation,1,3,False,False
+United States,evaluation,0,10,False,False
+United States,evaluation,1,7,False,False
+United States,evaluation,2,3,False,False
+United States,evaluation,1,8,False,False
+United States,evaluation,0,17,False,False
+United States,evaluation,1,9,False,True

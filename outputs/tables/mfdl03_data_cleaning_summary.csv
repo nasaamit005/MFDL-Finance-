@@ -1,0 +1,9 @@
+Country,Original_Observations,Cleaned_Observations,Removed_Invalid_Observations,Extreme_Observations_Retained,Interpolation_Applied,Forward_Filling_Applied,Cleaning_Status
+Australia,4035,4035,0,172,False,False,PASS
+Brazil,3963,3963,0,123,False,False,PASS
+China,3880,3880,0,245,False,False,PASS
+Germany,4057,4057,0,246,False,False,PASS
+India,3927,3927,0,158,False,False,PASS
+Japan,3911,3911,0,147,False,False,PASS
+United Kingdom,4037,4037,0,218,False,False,PASS
+United States,4022,4022,0,272,False,False,PASS

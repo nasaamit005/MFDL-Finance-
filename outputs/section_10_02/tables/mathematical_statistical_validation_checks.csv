@@ -1,0 +1,10 @@
+validation_test,status,details,value
+Integrated financial risk panel availability,PASS,31832 observations loaded.,
+Systemic risk forecast availability,PASS,250 observations loaded.,
+Project numerical integrity,PASS,736 CSV files inspected; 0 inspection warnings.,
+Probability forecast schema,PASS,All required forecast columns successfully mapped to the original Section 9.24 dataset.,
+Binary outcome integrity,PASS,250 valid observations; 8 positive events and 242 negative events.,
+Probability forecast bounds,PASS,Evaluated probabilities must satisfy 0 <= p <= 1.,
+Probability forecast scoring,PASS,4 of 4 probability forecast models evaluated.,
+Financial time-series diagnostics,PASS,Diagnostics generated for 8 market groups.,
+VaR and Expected Shortfall coherence,NOT_APPLICABLE,No compatible VaR and Expected Shortfall column pairs identified in the inspected files.,

@@ -1,0 +1,161 @@
+market,method,alpha,joint_alarms,union_alarms,jaccard_similarity,overall_agreement,added_alarms,removed_alarms
+Australia,Joint_Moments,0.01,2,6,0.3333333333333333,0.9444444444444444,0,4
+Australia,Joint_Moments,0.025,5,6,0.8333333333333334,0.9861111111111112,0,1
+Australia,Joint_Moments,0.05,6,6,1.0,1.0,0,0
+Australia,Joint_Moments,0.075,6,6,1.0,1.0,0,0
+Australia,Joint_Moments,0.1,6,6,1.0,1.0,0,0
+Australia,Mean,0.01,0,10,0.0,0.8611111111111112,0,10
+Australia,Mean,0.025,7,10,0.7,0.9583333333333334,0,3
+Australia,Mean,0.05,10,10,1.0,1.0,0,0
+Australia,Mean,0.075,10,10,1.0,1.0,0,0
+Australia,Mean,0.1,10,15,0.6666666666666666,0.9305555555555556,5,0
+Australia,Volatility,0.01,2,6,0.3333333333333333,0.9444444444444444,0,4
+Australia,Volatility,0.025,6,6,1.0,1.0,0,0
+Australia,Volatility,0.05,6,6,1.0,1.0,0,0
+Australia,Volatility,0.075,6,6,1.0,1.0,0,0
+Australia,Volatility,0.1,6,7,0.8571428571428571,0.9861111111111112,1,0
+Australia,Wasserstein,0.01,5,8,0.625,0.9583333333333334,0,3
+Australia,Wasserstein,0.025,5,8,0.625,0.9583333333333334,0,3
+Australia,Wasserstein,0.05,8,8,1.0,1.0,0,0
+Australia,Wasserstein,0.075,8,11,0.7272727272727273,0.9583333333333334,3,0
+Australia,Wasserstein,0.1,8,11,0.7272727272727273,0.9583333333333334,3,0
+Brazil,Joint_Moments,0.01,4,5,0.8,0.9859154929577465,0,1
+Brazil,Joint_Moments,0.025,4,5,0.8,0.9859154929577465,0,1
+Brazil,Joint_Moments,0.05,5,5,1.0,1.0,0,0
+Brazil,Joint_Moments,0.075,5,5,1.0,1.0,0,0
+Brazil,Joint_Moments,0.1,5,6,0.8333333333333334,0.9859154929577465,1,0
+Brazil,Mean,0.01,2,4,0.5,0.971830985915493,0,2
+Brazil,Mean,0.025,2,4,0.5,0.971830985915493,0,2
+Brazil,Mean,0.05,4,4,1.0,1.0,0,0
+Brazil,Mean,0.075,4,7,0.5714285714285714,0.9577464788732394,3,0
+Brazil,Mean,0.1,4,8,0.5,0.9436619718309859,4,0
+Brazil,Volatility,0.01,4,5,0.8,0.9859154929577465,0,1
+Brazil,Volatility,0.025,5,5,1.0,1.0,0,0
+Brazil,Volatility,0.05,5,5,1.0,1.0,0,0
+Brazil,Volatility,0.075,5,5,1.0,1.0,0,0
+Brazil,Volatility,0.1,5,7,0.7142857142857143,0.971830985915493,2,0
+Brazil,Wasserstein,0.01,4,4,1.0,1.0,0,0
+Brazil,Wasserstein,0.025,4,4,1.0,1.0,0,0
+Brazil,Wasserstein,0.05,4,4,1.0,1.0,0,0
+Brazil,Wasserstein,0.075,4,6,0.6666666666666666,0.971830985915493,2,0
+Brazil,Wasserstein,0.1,4,6,0.6666666666666666,0.971830985915493,2,0
+China,Joint_Moments,0.01,1,2,0.5,0.9855072463768116,0,1
+China,Joint_Moments,0.025,2,2,1.0,1.0,0,0
+China,Joint_Moments,0.05,2,2,1.0,1.0,0,0
+China,Joint_Moments,0.075,2,2,1.0,1.0,0,0
+China,Joint_Moments,0.1,2,2,1.0,1.0,0,0
+China,Mean,0.01,0,2,0.0,0.9710144927536232,0,2
+China,Mean,0.025,1,2,0.5,0.9855072463768116,0,1
+China,Mean,0.05,2,2,1.0,1.0,0,0
+China,Mean,0.075,2,2,1.0,1.0,0,0
+China,Mean,0.1,2,3,0.6666666666666666,0.9855072463768116,1,0
+China,Volatility,0.01,1,2,0.5,0.9855072463768116,0,1
+China,Volatility,0.025,2,2,1.0,1.0,0,0
+China,Volatility,0.05,2,2,1.0,1.0,0,0
+China,Volatility,0.075,2,2,1.0,1.0,0,0
+China,Volatility,0.1,2,2,1.0,1.0,0,0
+China,Wasserstein,0.01,2,2,1.0,1.0,0,0
+China,Wasserstein,0.025,2,2,1.0,1.0,0,0
+China,Wasserstein,0.05,2,2,1.0,1.0,0,0
+China,Wasserstein,0.075,2,2,1.0,1.0,0,0
+China,Wasserstein,0.1,2,4,0.5,0.9710144927536232,2,0
+Germany,Joint_Moments,0.01,5,8,0.625,0.958904109589041,0,3
+Germany,Joint_Moments,0.025,7,8,0.875,0.9863013698630136,0,1
+Germany,Joint_Moments,0.05,8,8,1.0,1.0,0,0
+Germany,Joint_Moments,0.075,8,8,1.0,1.0,0,0
+Germany,Joint_Moments,0.1,8,11,0.7272727272727273,0.958904109589041,3,0
+Germany,Mean,0.01,2,3,0.6666666666666666,0.9863013698630136,0,1
+Germany,Mean,0.025,2,3,0.6666666666666666,0.9863013698630136,0,1
+Germany,Mean,0.05,3,3,1.0,1.0,0,0
+Germany,Mean,0.075,3,5,0.6,0.9726027397260274,2,0
+Germany,Mean,0.1,3,6,0.5,0.958904109589041,3,0
+Germany,Volatility,0.01,5,8,0.625,0.958904109589041,0,3
+Germany,Volatility,0.025,7,8,0.875,0.9863013698630136,0,1
+Germany,Volatility,0.05,8,8,1.0,1.0,0,0
+Germany,Volatility,0.075,8,10,0.8,0.9726027397260274,2,0
+Germany,Volatility,0.1,8,11,0.7272727272727273,0.958904109589041,3,0
+Germany,Wasserstein,0.01,5,7,0.7142857142857143,0.9726027397260274,0,2
+Germany,Wasserstein,0.025,6,7,0.8571428571428571,0.9863013698630136,0,1
+Germany,Wasserstein,0.05,7,7,1.0,1.0,0,0
+Germany,Wasserstein,0.075,7,9,0.7777777777777778,0.9726027397260274,2,0
+Germany,Wasserstein,0.1,7,11,0.6363636363636364,0.9452054794520548,4,0
+India,Joint_Moments,0.01,5,8,0.625,0.9571428571428572,0,3
+India,Joint_Moments,0.025,7,8,0.875,0.9857142857142858,0,1
+India,Joint_Moments,0.05,8,8,1.0,1.0,0,0
+India,Joint_Moments,0.075,8,9,0.8888888888888888,0.9857142857142858,1,0
+India,Joint_Moments,0.1,8,9,0.8888888888888888,0.9857142857142858,1,0
+India,Mean,0.01,4,7,0.5714285714285714,0.9571428571428572,0,3
+India,Mean,0.025,5,7,0.7142857142857143,0.9714285714285714,0,2
+India,Mean,0.05,7,7,1.0,1.0,0,0
+India,Mean,0.075,7,7,1.0,1.0,0,0
+India,Mean,0.1,7,9,0.7777777777777778,0.9714285714285714,2,0
+India,Volatility,0.01,5,8,0.625,0.9571428571428572,0,3
+India,Volatility,0.025,8,8,1.0,1.0,0,0
+India,Volatility,0.05,8,8,1.0,1.0,0,0
+India,Volatility,0.075,8,10,0.8,0.9714285714285714,2,0
+India,Volatility,0.1,8,10,0.8,0.9714285714285714,2,0
+India,Wasserstein,0.01,6,10,0.6,0.9428571428571428,0,4
+India,Wasserstein,0.025,6,10,0.6,0.9428571428571428,0,4
+India,Wasserstein,0.05,10,10,1.0,1.0,0,0
+India,Wasserstein,0.075,10,10,1.0,1.0,0,0
+India,Wasserstein,0.1,10,10,1.0,1.0,0,0
+Japan,Joint_Moments,0.01,3,7,0.42857142857142855,0.9428571428571428,0,4
+Japan,Joint_Moments,0.025,7,7,1.0,1.0,0,0
+Japan,Joint_Moments,0.05,7,7,1.0,1.0,0,0
+Japan,Joint_Moments,0.075,7,7,1.0,1.0,0,0
+Japan,Joint_Moments,0.1,7,8,0.875,0.9857142857142858,1,0
+Japan,Mean,0.01,3,4,0.75,0.9857142857142858,0,1
+Japan,Mean,0.025,3,4,0.75,0.9857142857142858,0,1
+Japan,Mean,0.05,4,4,1.0,1.0,0,0
+Japan,Mean,0.075,4,5,0.8,0.9857142857142858,1,0
+Japan,Mean,0.1,4,7,0.5714285714285714,0.9571428571428572,3,0
+Japan,Volatility,0.01,3,7,0.42857142857142855,0.9428571428571428,0,4
+Japan,Volatility,0.025,7,7,1.0,1.0,0,0
+Japan,Volatility,0.05,7,7,1.0,1.0,0,0
+Japan,Volatility,0.075,7,7,1.0,1.0,0,0
+Japan,Volatility,0.1,7,8,0.875,0.9857142857142858,1,0
+Japan,Wasserstein,0.01,1,7,0.14285714285714285,0.9142857142857143,0,6
+Japan,Wasserstein,0.025,5,7,0.7142857142857143,0.9714285714285714,0,2
+Japan,Wasserstein,0.05,7,7,1.0,1.0,0,0
+Japan,Wasserstein,0.075,7,7,1.0,1.0,0,0
+Japan,Wasserstein,0.1,7,7,1.0,1.0,0,0
+United Kingdom,Joint_Moments,0.01,3,6,0.5,0.9583333333333334,0,3
+United Kingdom,Joint_Moments,0.025,4,6,0.6666666666666666,0.9722222222222222,0,2
+United Kingdom,Joint_Moments,0.05,6,6,1.0,1.0,0,0
+United Kingdom,Joint_Moments,0.075,6,6,1.0,1.0,0,0
+United Kingdom,Joint_Moments,0.1,6,10,0.6,0.9444444444444444,4,0
+United Kingdom,Mean,0.01,2,3,0.6666666666666666,0.9861111111111112,0,1
+United Kingdom,Mean,0.025,2,3,0.6666666666666666,0.9861111111111112,0,1
+United Kingdom,Mean,0.05,3,3,1.0,1.0,0,0
+United Kingdom,Mean,0.075,3,3,1.0,1.0,0,0
+United Kingdom,Mean,0.1,3,4,0.75,0.9861111111111112,1,0
+United Kingdom,Volatility,0.01,3,6,0.5,0.9583333333333334,0,3
+United Kingdom,Volatility,0.025,4,6,0.6666666666666666,0.9722222222222222,0,2
+United Kingdom,Volatility,0.05,6,6,1.0,1.0,0,0
+United Kingdom,Volatility,0.075,6,6,1.0,1.0,0,0
+United Kingdom,Volatility,0.1,6,9,0.6666666666666666,0.9583333333333334,3,0
+United Kingdom,Wasserstein,0.01,5,6,0.8333333333333334,0.9861111111111112,0,1
+United Kingdom,Wasserstein,0.025,5,6,0.8333333333333334,0.9861111111111112,0,1
+United Kingdom,Wasserstein,0.05,6,6,1.0,1.0,0,0
+United Kingdom,Wasserstein,0.075,6,8,0.75,0.9722222222222222,2,0
+United Kingdom,Wasserstein,0.1,6,11,0.5454545454545454,0.9305555555555556,5,0
+United States,Joint_Moments,0.01,4,7,0.5714285714285714,0.9583333333333334,0,3
+United States,Joint_Moments,0.025,5,7,0.7142857142857143,0.9722222222222222,0,2
+United States,Joint_Moments,0.05,7,7,1.0,1.0,0,0
+United States,Joint_Moments,0.075,7,8,0.875,0.9861111111111112,1,0
+United States,Joint_Moments,0.1,7,8,0.875,0.9861111111111112,1,0
+United States,Mean,0.01,2,7,0.2857142857142857,0.9305555555555556,0,5
+United States,Mean,0.025,5,7,0.7142857142857143,0.9722222222222222,0,2
+United States,Mean,0.05,7,7,1.0,1.0,0,0
+United States,Mean,0.075,7,10,0.7,0.9583333333333334,3,0
+United States,Mean,0.1,7,14,0.5,0.9027777777777778,7,0
+United States,Volatility,0.01,4,7,0.5714285714285714,0.9583333333333334,0,3
+United States,Volatility,0.025,5,7,0.7142857142857143,0.9722222222222222,0,2
+United States,Volatility,0.05,7,7,1.0,1.0,0,0
+United States,Volatility,0.075,7,8,0.875,0.9861111111111112,1,0
+United States,Volatility,0.1,7,8,0.875,0.9861111111111112,1,0
+United States,Wasserstein,0.01,4,9,0.4444444444444444,0.9305555555555556,0,5
+United States,Wasserstein,0.025,7,9,0.7777777777777778,0.9722222222222222,0,2
+United States,Wasserstein,0.05,9,9,1.0,1.0,0,0
+United States,Wasserstein,0.075,9,12,0.75,0.9583333333333334,3,0
+United States,Wasserstein,0.1,9,12,0.75,0.9583333333333334,3,0

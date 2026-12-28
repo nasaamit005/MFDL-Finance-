@@ -1,0 +1,11 @@
+check,passed
+Positive control limits,True
+False alarm probabilities bounded,True
+Detection power bounded,True
+Nonnegative detection delays,True
+Simulation outcome accounting,True
+Conditional power accounting,True
+All markets calibrated,True
+All shift scenarios evaluated,True
+Historical monitoring accounting,True
+Chronological separation,True

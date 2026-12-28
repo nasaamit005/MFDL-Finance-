@@ -1,0 +1,42 @@
+{
+    "project": "MFDL-Finance",
+    "notebook": "MFDL_04",
+    "section": "4.5",
+    "title": "Tail Risk and Extreme Return Behaviour",
+    "execution_timestamp_utc": "2026-12-20T18:15:16.638031+00:00",
+    "input_file": "/content/gdrive_mfdl/MyDrive/MFDL-Finance/data/processed/mfdl03_all_markets_cleaned_returns.csv",
+    "input_sha256": "36fec589cfbd180f1a24759121f91d3eb726589a034847fbaae5458c40413bd4",
+    "observations": 31832,
+    "number_of_markets": 8,
+    "date_start": "2010-01-06",
+    "date_end": "2025-12-31",
+    "confidence_levels": [
+        0.95,
+        0.99
+    ],
+    "loss_definition": "negative daily log return",
+    "historical_es_convention": "Mean of losses greater than or equal to historical VaR",
+    "gaussian_benchmark": "Normal distribution with empirical loss mean and sample standard deviation",
+    "validation": {
+        "finite_returns": true,
+        "finite_losses": true,
+        "unique_market_dates": true,
+        "finite_risk_estimates": true,
+        "expected_outputs_exist": true
+    },
+    "output_files": [
+        "outputs/tables/mfdl04_section45_historical_gaussian_var_es.csv",
+        "outputs/tables/mfdl04_section45_tail_exceedance_diagnostics.csv",
+        "outputs/tables/mfdl04_section45_cross_market_risk_rankings.csv",
+        "outputs/figures/mfdl04_451_var_comparison.png",
+        "outputs/figures/mfdl04_452_es_comparison.png",
+        "outputs/figures/mfdl04_453_loss_distributions.png",
+        "outputs/figures/mfdl04_454_es_difference.png",
+        "outputs/figures/interactive/mfdl04_455_var_comparison.html",
+        "outputs/figures/interactive/mfdl04_456_es_comparison.html",
+        "outputs/figures/interactive/mfdl04_457_var_es_relationship.html",
+        "outputs/figures/interactive/mfdl04_458_tail_exceedances.html",
+        "outputs/figures/interactive/mfdl04_459_es_rankings.html"
+    ],
+    "status": "COMPLETED"
+}

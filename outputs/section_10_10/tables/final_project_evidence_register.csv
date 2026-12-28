@@ -1,0 +1,24 @@
+evidence_area,evidence_source,evidence_status,evidence_detail
+Section 10_01 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=10
+Section 10_02 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=8
+Section 10_03 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=18
+Section 10_04 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=14
+Section 10_05 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=13
+Section 10_06 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=10
+Section 10_07 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=7
+Section 10_08 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=16
+Section 10_09 output directory,Current repository inspection,PASS,ARTIFACTS AVAILABLE; nonempty files=8
+Section 10.1 execution,Previously supplied execution report,USER-REPORTED PASS,Project integration and validation completed; no validation warnings reported.
+Section 10.2 execution,Previously supplied execution report,USER-REPORTED PASS,9 checks; 8 passed; 0 warnings; 0 failed; 736 numerical files inspected; 4 forecast models evaluated; 8 market diagnostics generated.
+Section 10.3 execution,Previously supplied execution report,USER-REPORTED PASS,"Forecast and cross-market performance tables, figures, and integrated performance summary generated."
+Section 10.4 execution,Previously supplied execution report,USER-REPORTED PASS,"Cross-model benchmarking, pairwise statistical comparisons, bootstrap uncertainty assessment, rankings, skill scores, figures, and summary generated."
+Section 10.5 execution,Previously supplied execution report,USER-REPORTED PASS,11 checks passed; 0 warnings; 0 failures; 250 common forecast observations; 8 event observations; 36 threshold combinations; 24 temporal subsample evaluations; 8 markets assessed.
+Section 10.6 execution,Previously supplied execution report,USER-REPORTED PASS,"Computational benchmarking, scalability analysis, memory measurements, forecast evaluation efficiency, environment documentation, figures, and summary generated."
+Section 10.7 execution,Previously supplied execution report,USER-REPORTED PASS,"Input integrity, random-seed reproducibility, deterministic consistency, environment documentation, artifact fingerprints, and reproducibility manifests reported as completed."
+Section 10.8 execution,Previously supplied execution report,USER-REPORTED PASS,"Integrated evidence register, forecast performance, cross-market risk profile, robustness, computational and reproducibility evidence, findings, limitations, figures, and machine-readable summary generated."
+Section 10.9 execution,Previously supplied execution report,USER-REPORTED PASS,"Project documentation, repository structure, notebook and dataset catalogues, source and output catalogues, environment documentation, validation, and integrated summary generated."
+docs/section_10_09/PROJECT_README.md,Current repository inspection,PASS,exists=True; size_bytes=110968
+docs/section_10_09/REPOSITORY_STRUCTURE.md,Current repository inspection,PASS,exists=True; size_bytes=108110
+docs/section_10_09/DATA_AND_NOTEBOOK_CATALOGUE.md,Current repository inspection,PASS,exists=True; size_bytes=45461
+docs/section_10_09/SOURCE_AND_OUTPUT_CATALOGUE.md,Current repository inspection,PASS,exists=True; size_bytes=9575
+docs/section_10_09/computational_environment.json,Current repository inspection,PASS,exists=True; size_bytes=982

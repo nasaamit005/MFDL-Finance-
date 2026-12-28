@@ -1,0 +1,289 @@
+market,model,actual_regime,predicted_regime,count
+Australia,Market_Markov,0,0,53
+Australia,Market_Markov,0,1,2
+Australia,Market_Markov,0,2,0
+Australia,Market_Markov,1,0,2
+Australia,Market_Markov,1,1,3
+Australia,Market_Markov,1,2,0
+Australia,Market_Markov,2,0,12
+Australia,Market_Markov,2,1,0
+Australia,Market_Markov,2,2,0
+Australia,Persistence,0,0,53
+Australia,Persistence,0,1,2
+Australia,Persistence,0,2,0
+Australia,Persistence,1,0,1
+Australia,Persistence,1,1,3
+Australia,Persistence,1,2,1
+Australia,Persistence,2,0,1
+Australia,Persistence,2,1,0
+Australia,Persistence,2,2,11
+Australia,Pooled_Markov,0,0,53
+Australia,Pooled_Markov,0,1,2
+Australia,Pooled_Markov,0,2,0
+Australia,Pooled_Markov,1,0,1
+Australia,Pooled_Markov,1,1,3
+Australia,Pooled_Markov,1,2,1
+Australia,Pooled_Markov,2,0,1
+Australia,Pooled_Markov,2,1,0
+Australia,Pooled_Markov,2,2,11
+Australia,Unconditional,0,0,55
+Australia,Unconditional,0,1,0
+Australia,Unconditional,0,2,0
+Australia,Unconditional,1,0,5
+Australia,Unconditional,1,1,0
+Australia,Unconditional,1,2,0
+Australia,Unconditional,2,0,12
+Australia,Unconditional,2,1,0
+Australia,Unconditional,2,2,0
+Brazil,Market_Markov,0,0,21
+Brazil,Market_Markov,0,1,1
+Brazil,Market_Markov,0,2,0
+Brazil,Market_Markov,1,0,0
+Brazil,Market_Markov,1,1,34
+Brazil,Market_Markov,1,2,1
+Brazil,Market_Markov,2,0,0
+Brazil,Market_Markov,2,1,1
+Brazil,Market_Markov,2,2,13
+Brazil,Persistence,0,0,21
+Brazil,Persistence,0,1,1
+Brazil,Persistence,0,2,0
+Brazil,Persistence,1,0,0
+Brazil,Persistence,1,1,34
+Brazil,Persistence,1,2,1
+Brazil,Persistence,2,0,0
+Brazil,Persistence,2,1,1
+Brazil,Persistence,2,2,13
+Brazil,Pooled_Markov,0,0,21
+Brazil,Pooled_Markov,0,1,1
+Brazil,Pooled_Markov,0,2,0
+Brazil,Pooled_Markov,1,0,0
+Brazil,Pooled_Markov,1,1,34
+Brazil,Pooled_Markov,1,2,1
+Brazil,Pooled_Markov,2,0,0
+Brazil,Pooled_Markov,2,1,1
+Brazil,Pooled_Markov,2,2,13
+Brazil,Unconditional,0,0,0
+Brazil,Unconditional,0,1,22
+Brazil,Unconditional,0,2,0
+Brazil,Unconditional,1,0,0
+Brazil,Unconditional,1,1,35
+Brazil,Unconditional,1,2,0
+Brazil,Unconditional,2,0,0
+Brazil,Unconditional,2,1,14
+Brazil,Unconditional,2,2,0
+China,Market_Markov,0,0,26
+China,Market_Markov,0,1,3
+China,Market_Markov,0,2,0
+China,Market_Markov,1,0,2
+China,Market_Markov,1,1,38
+China,Market_Markov,1,2,0
+China,Market_Markov,2,0,0
+China,Market_Markov,2,1,0
+China,Market_Markov,2,2,0
+China,Persistence,0,0,26
+China,Persistence,0,1,3
+China,Persistence,0,2,0
+China,Persistence,1,0,2
+China,Persistence,1,1,38
+China,Persistence,1,2,0
+China,Persistence,2,0,0
+China,Persistence,2,1,0
+China,Persistence,2,2,0
+China,Pooled_Markov,0,0,26
+China,Pooled_Markov,0,1,3
+China,Pooled_Markov,0,2,0
+China,Pooled_Markov,1,0,2
+China,Pooled_Markov,1,1,38
+China,Pooled_Markov,1,2,0
+China,Pooled_Markov,2,0,0
+China,Pooled_Markov,2,1,0
+China,Pooled_Markov,2,2,0
+China,Unconditional,0,0,0
+China,Unconditional,0,1,29
+China,Unconditional,0,2,0
+China,Unconditional,1,0,0
+China,Unconditional,1,1,40
+China,Unconditional,1,2,0
+China,Unconditional,2,0,0
+China,Unconditional,2,1,0
+China,Unconditional,2,2,0
+Germany,Market_Markov,0,0,24
+Germany,Market_Markov,0,1,2
+Germany,Market_Markov,0,2,0
+Germany,Market_Markov,1,0,3
+Germany,Market_Markov,1,1,31
+Germany,Market_Markov,1,2,1
+Germany,Market_Markov,2,0,0
+Germany,Market_Markov,2,1,1
+Germany,Market_Markov,2,2,11
+Germany,Persistence,0,0,24
+Germany,Persistence,0,1,2
+Germany,Persistence,0,2,0
+Germany,Persistence,1,0,3
+Germany,Persistence,1,1,31
+Germany,Persistence,1,2,1
+Germany,Persistence,2,0,0
+Germany,Persistence,2,1,1
+Germany,Persistence,2,2,11
+Germany,Pooled_Markov,0,0,24
+Germany,Pooled_Markov,0,1,2
+Germany,Pooled_Markov,0,2,0
+Germany,Pooled_Markov,1,0,3
+Germany,Pooled_Markov,1,1,31
+Germany,Pooled_Markov,1,2,1
+Germany,Pooled_Markov,2,0,0
+Germany,Pooled_Markov,2,1,1
+Germany,Pooled_Markov,2,2,11
+Germany,Unconditional,0,0,26
+Germany,Unconditional,0,1,0
+Germany,Unconditional,0,2,0
+Germany,Unconditional,1,0,35
+Germany,Unconditional,1,1,0
+Germany,Unconditional,1,2,0
+Germany,Unconditional,2,0,12
+Germany,Unconditional,2,1,0
+Germany,Unconditional,2,2,0
+India,Market_Markov,0,0,38
+India,Market_Markov,0,1,2
+India,Market_Markov,0,2,0
+India,Market_Markov,1,0,3
+India,Market_Markov,1,1,15
+India,Market_Markov,1,2,0
+India,Market_Markov,2,0,11
+India,Market_Markov,2,1,1
+India,Market_Markov,2,2,0
+India,Persistence,0,0,38
+India,Persistence,0,1,2
+India,Persistence,0,2,0
+India,Persistence,1,0,2
+India,Persistence,1,1,15
+India,Persistence,1,2,1
+India,Persistence,2,0,0
+India,Persistence,2,1,1
+India,Persistence,2,2,11
+India,Pooled_Markov,0,0,38
+India,Pooled_Markov,0,1,2
+India,Pooled_Markov,0,2,0
+India,Pooled_Markov,1,0,2
+India,Pooled_Markov,1,1,15
+India,Pooled_Markov,1,2,1
+India,Pooled_Markov,2,0,0
+India,Pooled_Markov,2,1,1
+India,Pooled_Markov,2,2,11
+India,Unconditional,0,0,40
+India,Unconditional,0,1,0
+India,Unconditional,0,2,0
+India,Unconditional,1,0,18
+India,Unconditional,1,1,0
+India,Unconditional,1,2,0
+India,Unconditional,2,0,12
+India,Unconditional,2,1,0
+India,Unconditional,2,2,0
+Japan,Market_Markov,0,0,4
+Japan,Market_Markov,0,1,2
+Japan,Market_Markov,0,2,0
+Japan,Market_Markov,1,0,2
+Japan,Market_Markov,1,1,41
+Japan,Market_Markov,1,2,2
+Japan,Market_Markov,2,0,0
+Japan,Market_Markov,2,1,2
+Japan,Market_Markov,2,2,17
+Japan,Persistence,0,0,4
+Japan,Persistence,0,1,2
+Japan,Persistence,0,2,0
+Japan,Persistence,1,0,2
+Japan,Persistence,1,1,41
+Japan,Persistence,1,2,2
+Japan,Persistence,2,0,0
+Japan,Persistence,2,1,2
+Japan,Persistence,2,2,17
+Japan,Pooled_Markov,0,0,4
+Japan,Pooled_Markov,0,1,2
+Japan,Pooled_Markov,0,2,0
+Japan,Pooled_Markov,1,0,2
+Japan,Pooled_Markov,1,1,41
+Japan,Pooled_Markov,1,2,2
+Japan,Pooled_Markov,2,0,0
+Japan,Pooled_Markov,2,1,2
+Japan,Pooled_Markov,2,2,17
+Japan,Unconditional,0,0,0
+Japan,Unconditional,0,1,6
+Japan,Unconditional,0,2,0
+Japan,Unconditional,1,0,0
+Japan,Unconditional,1,1,45
+Japan,Unconditional,1,2,0
+Japan,Unconditional,2,0,0
+Japan,Unconditional,2,1,19
+Japan,Unconditional,2,2,0
+United Kingdom,Market_Markov,0,0,45
+United Kingdom,Market_Markov,0,1,2
+United Kingdom,Market_Markov,0,2,0
+United Kingdom,Market_Markov,1,0,3
+United Kingdom,Market_Markov,1,1,11
+United Kingdom,Market_Markov,1,2,0
+United Kingdom,Market_Markov,2,0,10
+United Kingdom,Market_Markov,2,1,1
+United Kingdom,Market_Markov,2,2,0
+United Kingdom,Persistence,0,0,45
+United Kingdom,Persistence,0,1,2
+United Kingdom,Persistence,0,2,0
+United Kingdom,Persistence,1,0,2
+United Kingdom,Persistence,1,1,11
+United Kingdom,Persistence,1,2,1
+United Kingdom,Persistence,2,0,0
+United Kingdom,Persistence,2,1,1
+United Kingdom,Persistence,2,2,10
+United Kingdom,Pooled_Markov,0,0,45
+United Kingdom,Pooled_Markov,0,1,2
+United Kingdom,Pooled_Markov,0,2,0
+United Kingdom,Pooled_Markov,1,0,2
+United Kingdom,Pooled_Markov,1,1,11
+United Kingdom,Pooled_Markov,1,2,1
+United Kingdom,Pooled_Markov,2,0,0
+United Kingdom,Pooled_Markov,2,1,1
+United Kingdom,Pooled_Markov,2,2,10
+United Kingdom,Unconditional,0,0,47
+United Kingdom,Unconditional,0,1,0
+United Kingdom,Unconditional,0,2,0
+United Kingdom,Unconditional,1,0,14
+United Kingdom,Unconditional,1,1,0
+United Kingdom,Unconditional,1,2,0
+United Kingdom,Unconditional,2,0,11
+United Kingdom,Unconditional,2,1,0
+United Kingdom,Unconditional,2,2,0
+United States,Market_Markov,0,0,27
+United States,Market_Markov,0,1,2
+United States,Market_Markov,0,2,0
+United States,Market_Markov,1,0,5
+United States,Market_Markov,1,1,23
+United States,Market_Markov,1,2,0
+United States,Market_Markov,2,0,13
+United States,Market_Markov,2,1,2
+United States,Market_Markov,2,2,0
+United States,Persistence,0,0,27
+United States,Persistence,0,1,2
+United States,Persistence,0,2,0
+United States,Persistence,1,0,3
+United States,Persistence,1,1,23
+United States,Persistence,1,2,2
+United States,Persistence,2,0,0
+United States,Persistence,2,1,2
+United States,Persistence,2,2,13
+United States,Pooled_Markov,0,0,27
+United States,Pooled_Markov,0,1,2
+United States,Pooled_Markov,0,2,0
+United States,Pooled_Markov,1,0,3
+United States,Pooled_Markov,1,1,23
+United States,Pooled_Markov,1,2,2
+United States,Pooled_Markov,2,0,0
+United States,Pooled_Markov,2,1,2
+United States,Pooled_Markov,2,2,13
+United States,Unconditional,0,0,29
+United States,Unconditional,0,1,0
+United States,Unconditional,0,2,0
+United States,Unconditional,1,0,28
+United States,Unconditional,1,1,0
+United States,Unconditional,1,2,0
+United States,Unconditional,2,0,15
+United States,Unconditional,2,1,0
+United States,Unconditional,2,2,0

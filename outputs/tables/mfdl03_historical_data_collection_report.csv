@@ -1,0 +1,9 @@
+country,market,ticker,provider,frequency,requested_start,requested_end_exclusive,download_timestamp_utc,status,observations,first_date,last_date,available_fields,missing_values,raw_file,error
+United States,S&P 500,^GSPC,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.684182+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/GSPC_daily_2010_2025.csv,
+United Kingdom,FTSE 100,^FTSE,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.871799+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/FTSE_daily_2010_2025.csv,
+Germany,DAX,^GDAXI,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.872765+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/GDAXI_daily_2010_2025.csv,
+Japan,Nikkei 225,^N225,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.873186+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/N225_daily_2010_2025.csv,
+India,NIFTY 50,^NSEI,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.873530+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/NSEI_daily_2010_2025.csv,
+China,Shanghai Composite,000001.SS,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.873909+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/000001_SS_daily_2010_2025.csv,
+Australia,S&P/ASX 200,^AXJO,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.874290+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/AXJO_daily_2010_2025.csv,
+Brazil,IBOVESPA,^BVSP,Yahoo Finance,1d,2010-01-01,2026-01-01,2026-12-20T12:32:17.874644+00:00,skipped_existing_file,0,,,,,/content/drive/MyDrive/MFDL-Finance/data/raw/BVSP_daily_2010_2025.csv,

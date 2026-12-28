@@ -1,0 +1,22 @@
+{
+    "project": "MFDL-Finance",
+    "section": "6.4",
+    "method": "Moving block bootstrap",
+    "bootstrap_replications": 999,
+    "nominal_alpha": 0.05,
+    "monitoring_horizon": 12,
+    "primary_block_length": 12,
+    "block_length_sensitivity": [
+        6,
+        12,
+        24
+    ],
+    "random_seed": 42,
+    "calibration": "Section 6.2 calibration scores only",
+    "threshold": "Bootstrap maximum-score quantile",
+    "input_sha256": "072d644f16947d1177489f94ad3681ea76491fc817ff5e906a1871c077af6eda",
+    "n_markets": 8,
+    "cross_market_error_control": false,
+    "interpretation": "Approximate horizon-level calibration under a stationary historical score reference model.",
+    "runtime_seconds": 7.308
+}

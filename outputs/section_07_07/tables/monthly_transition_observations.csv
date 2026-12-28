@@ -1,0 +1,1378 @@
+sample,month,market,transition,n_transitions,n_opportunities
+calibration,2011-01,Germany,0,0,1
+calibration,2011-02,Australia,0,0,1
+calibration,2011-02,Brazil,0,0,1
+calibration,2011-02,China,0,0,1
+calibration,2011-02,Germany,0,0,1
+calibration,2011-02,India,0,0,1
+calibration,2011-02,Japan,0,0,1
+calibration,2011-02,United Kingdom,0,0,1
+calibration,2011-02,United States,0,0,1
+calibration,2011-03,Australia,0,0,1
+calibration,2011-03,Brazil,0,0,1
+calibration,2011-03,China,0,0,1
+calibration,2011-03,Germany,0,0,1
+calibration,2011-03,India,0,0,1
+calibration,2011-03,Japan,1,1,1
+calibration,2011-03,United Kingdom,0,0,1
+calibration,2011-03,United States,0,0,1
+calibration,2011-04,Australia,0,0,1
+calibration,2011-04,Brazil,0,0,1
+calibration,2011-04,China,0,0,1
+calibration,2011-04,Germany,0,0,1
+calibration,2011-04,India,0,0,1
+calibration,2011-04,Japan,0,0,1
+calibration,2011-04,United Kingdom,0,0,1
+calibration,2011-04,United States,0,0,1
+calibration,2011-05,Australia,0,0,1
+calibration,2011-05,Brazil,0,0,1
+calibration,2011-05,China,0,0,1
+calibration,2011-05,Germany,0,0,1
+calibration,2011-05,India,0,0,1
+calibration,2011-05,Japan,0,0,1
+calibration,2011-05,United Kingdom,0,0,1
+calibration,2011-05,United States,0,0,1
+calibration,2011-06,Australia,0,0,1
+calibration,2011-06,Brazil,0,0,1
+calibration,2011-06,China,0,0,1
+calibration,2011-06,Germany,1,1,1
+calibration,2011-06,India,0,0,1
+calibration,2011-06,Japan,1,1,1
+calibration,2011-06,United Kingdom,1,1,1
+calibration,2011-06,United States,1,1,1
+calibration,2011-07,Australia,0,0,1
+calibration,2011-07,Brazil,0,0,1
+calibration,2011-07,China,0,0,1
+calibration,2011-07,Germany,0,0,1
+calibration,2011-07,India,0,0,1
+calibration,2011-07,Japan,0,0,1
+calibration,2011-07,United Kingdom,0,0,1
+calibration,2011-07,United States,0,0,1
+calibration,2011-08,Australia,0,0,1
+calibration,2011-08,Brazil,0,0,1
+calibration,2011-08,China,0,0,1
+calibration,2011-08,Germany,1,1,1
+calibration,2011-08,India,0,0,1
+calibration,2011-08,Japan,0,0,1
+calibration,2011-08,United Kingdom,0,0,1
+calibration,2011-08,United States,0,0,1
+calibration,2011-09,Australia,0,0,1
+calibration,2011-09,Brazil,0,0,1
+calibration,2011-09,China,0,0,1
+calibration,2011-09,Germany,0,0,1
+calibration,2011-09,India,0,0,1
+calibration,2011-09,Japan,0,0,1
+calibration,2011-09,United Kingdom,1,1,1
+calibration,2011-09,United States,1,1,1
+calibration,2011-10,Australia,1,1,1
+calibration,2011-10,Brazil,0,0,1
+calibration,2011-10,Germany,1,1,1
+calibration,2011-10,India,0,0,1
+calibration,2011-10,Japan,0,0,1
+calibration,2011-10,United Kingdom,0,0,1
+calibration,2011-10,United States,0,0,1
+calibration,2011-11,Australia,0,0,1
+calibration,2011-11,Brazil,1,1,1
+calibration,2011-11,China,0,0,1
+calibration,2011-11,Germany,0,0,1
+calibration,2011-11,India,0,0,1
+calibration,2011-11,Japan,0,0,1
+calibration,2011-11,United Kingdom,0,0,1
+calibration,2011-11,United States,0,0,1
+calibration,2011-12,Australia,0,0,1
+calibration,2011-12,Brazil,0,0,1
+calibration,2011-12,China,0,0,2
+calibration,2011-12,Germany,0,0,1
+calibration,2011-12,India,0,0,1
+calibration,2011-12,Japan,0,0,1
+calibration,2011-12,United Kingdom,0,0,1
+calibration,2011-12,United States,0,0,1
+calibration,2012-01,Australia,0,0,1
+calibration,2012-01,Brazil,0,0,1
+calibration,2012-01,Germany,0,0,1
+calibration,2012-01,India,0,0,1
+calibration,2012-01,Japan,0,0,1
+calibration,2012-01,United Kingdom,0,0,1
+calibration,2012-01,United States,0,0,1
+calibration,2012-02,Australia,0,0,1
+calibration,2012-02,Brazil,0,0,1
+calibration,2012-02,China,0,0,1
+calibration,2012-02,Germany,0,0,1
+calibration,2012-02,India,0,0,1
+calibration,2012-02,Japan,0,0,1
+calibration,2012-02,United Kingdom,0,0,1
+calibration,2012-02,United States,0,0,1
+calibration,2012-03,Australia,0,0,1
+calibration,2012-03,Brazil,0,0,1
+calibration,2012-03,China,0,0,1
+calibration,2012-03,Germany,0,0,1
+calibration,2012-03,India,0,0,1
+calibration,2012-03,Japan,0,0,1
+calibration,2012-03,United Kingdom,0,0,1
+calibration,2012-03,United States,0,0,1
+calibration,2012-04,Australia,0,0,1
+calibration,2012-04,Brazil,0,0,1
+calibration,2012-04,China,0,0,1
+calibration,2012-04,Germany,0,0,1
+calibration,2012-04,India,0,0,1
+calibration,2012-04,Japan,0,0,1
+calibration,2012-04,United Kingdom,0,0,1
+calibration,2012-04,United States,0,0,1
+calibration,2012-05,Australia,0,0,1
+calibration,2012-05,Brazil,0,0,1
+calibration,2012-05,China,0,0,1
+calibration,2012-05,Germany,0,0,1
+calibration,2012-05,India,0,0,1
+calibration,2012-05,Japan,0,0,1
+calibration,2012-05,United Kingdom,0,0,1
+calibration,2012-05,United States,0,0,1
+calibration,2012-06,Australia,0,0,1
+calibration,2012-06,Brazil,0,0,1
+calibration,2012-06,China,0,0,1
+calibration,2012-06,Germany,0,0,1
+calibration,2012-06,India,0,0,1
+calibration,2012-06,Japan,0,0,1
+calibration,2012-06,United Kingdom,0,0,1
+calibration,2012-06,United States,0,0,1
+calibration,2012-07,Australia,0,0,1
+calibration,2012-07,Brazil,0,0,1
+calibration,2012-07,China,0,0,1
+calibration,2012-07,Germany,0,0,1
+calibration,2012-07,India,0,0,1
+calibration,2012-07,Japan,0,0,1
+calibration,2012-07,United Kingdom,0,0,1
+calibration,2012-07,United States,0,0,1
+calibration,2012-08,Australia,0,0,1
+calibration,2012-08,Brazil,0,0,1
+calibration,2012-08,China,0,0,1
+calibration,2012-08,Germany,0,0,1
+calibration,2012-08,India,0,0,1
+calibration,2012-08,Japan,0,0,1
+calibration,2012-08,United Kingdom,0,0,1
+calibration,2012-08,United States,0,0,1
+calibration,2012-09,Australia,0,0,1
+calibration,2012-09,Brazil,0,0,1
+calibration,2012-09,China,0,0,1
+calibration,2012-09,Germany,0,0,1
+calibration,2012-09,India,0,0,1
+calibration,2012-09,Japan,0,0,1
+calibration,2012-09,United Kingdom,0,0,1
+calibration,2012-09,United States,0,0,1
+calibration,2012-10,Australia,1,1,1
+calibration,2012-10,Brazil,1,1,1
+calibration,2012-10,China,0,0,1
+calibration,2012-10,Germany,1,1,1
+calibration,2012-10,India,0,0,1
+calibration,2012-10,Japan,0,0,1
+calibration,2012-10,United Kingdom,0,0,1
+calibration,2012-10,United States,0,0,1
+calibration,2012-11,Australia,0,0,1
+calibration,2012-11,Brazil,0,0,1
+calibration,2012-11,China,0,0,1
+calibration,2012-11,Germany,0,0,1
+calibration,2012-11,Japan,0,0,1
+calibration,2012-11,United Kingdom,1,1,1
+calibration,2012-11,United States,1,1,1
+calibration,2012-12,Australia,0,0,1
+calibration,2012-12,Brazil,0,0,1
+calibration,2012-12,China,0,0,1
+calibration,2012-12,Germany,0,0,1
+calibration,2012-12,India,0,0,1
+calibration,2012-12,United Kingdom,0,0,1
+calibration,2012-12,United States,0,0,1
+calibration,2013-01,Australia,0,0,1
+calibration,2013-01,Brazil,0,0,1
+calibration,2013-01,China,0,0,1
+calibration,2013-01,Germany,0,0,1
+calibration,2013-01,India,1,1,1
+calibration,2013-01,Japan,0,0,1
+calibration,2013-01,United Kingdom,0,0,1
+calibration,2013-01,United States,0,0,1
+calibration,2013-02,Australia,0,0,1
+calibration,2013-02,Brazil,0,0,1
+calibration,2013-02,China,0,0,1
+calibration,2013-02,Germany,0,0,1
+calibration,2013-02,India,0,0,1
+calibration,2013-02,Japan,0,0,1
+calibration,2013-02,United Kingdom,0,0,1
+calibration,2013-02,United States,0,0,1
+calibration,2013-03,Australia,0,0,1
+calibration,2013-03,China,0,0,1
+calibration,2013-03,Germany,0,0,1
+calibration,2013-03,India,0,0,1
+calibration,2013-03,Japan,0,0,1
+calibration,2013-03,United Kingdom,0,0,1
+calibration,2013-03,United States,0,0,1
+calibration,2013-04,Australia,0,0,1
+calibration,2013-04,Brazil,0,0,2
+calibration,2013-04,China,0,0,1
+calibration,2013-04,Germany,0,0,1
+calibration,2013-04,India,0,0,1
+calibration,2013-04,Japan,0,0,1
+calibration,2013-04,United Kingdom,0,0,1
+calibration,2013-04,United States,0,0,1
+calibration,2013-05,Australia,0,0,1
+calibration,2013-05,Brazil,0,0,1
+calibration,2013-05,China,0,0,1
+calibration,2013-05,Germany,0,0,1
+calibration,2013-05,India,0,0,1
+calibration,2013-05,Japan,0,0,1
+calibration,2013-05,United Kingdom,0,0,1
+calibration,2013-05,United States,0,0,1
+calibration,2013-06,Australia,0,0,1
+calibration,2013-06,Germany,0,0,1
+calibration,2013-06,India,0,0,1
+calibration,2013-06,Japan,0,0,1
+calibration,2013-06,United Kingdom,0,0,1
+calibration,2013-06,United States,0,0,1
+calibration,2013-07,Australia,0,0,1
+calibration,2013-07,Brazil,0,0,2
+calibration,2013-07,China,0,0,2
+calibration,2013-07,Germany,0,0,1
+calibration,2013-07,India,0,0,1
+calibration,2013-07,Japan,1,1,1
+calibration,2013-07,United Kingdom,0,0,1
+calibration,2013-07,United States,0,0,1
+calibration,2013-08,Australia,0,0,1
+calibration,2013-08,Brazil,0,0,1
+calibration,2013-08,China,0,0,1
+calibration,2013-08,Germany,1,1,1
+calibration,2013-08,India,0,0,1
+calibration,2013-08,Japan,0,0,1
+calibration,2013-08,United Kingdom,0,0,1
+calibration,2013-08,United States,0,0,1
+calibration,2013-09,Australia,0,0,1
+calibration,2013-09,Brazil,0,0,1
+calibration,2013-09,China,0,0,1
+calibration,2013-09,Germany,0,0,1
+calibration,2013-09,India,1,1,1
+calibration,2013-09,Japan,0,0,1
+calibration,2013-09,United Kingdom,0,0,1
+calibration,2013-09,United States,0,0,1
+calibration,2013-10,Australia,0,0,1
+calibration,2013-10,Brazil,0,0,1
+calibration,2013-10,Germany,0,0,1
+calibration,2013-10,India,0,0,1
+calibration,2013-10,Japan,0,0,1
+calibration,2013-10,United Kingdom,0,0,1
+calibration,2013-10,United States,0,0,1
+calibration,2013-11,Australia,0,0,1
+calibration,2013-11,Brazil,0,0,1
+calibration,2013-11,China,0,0,1
+calibration,2013-11,Germany,0,0,1
+calibration,2013-11,India,0,0,1
+calibration,2013-11,Japan,0,0,1
+calibration,2013-11,United Kingdom,0,0,1
+calibration,2013-11,United States,0,0,1
+calibration,2013-12,Australia,0,0,1
+calibration,2013-12,China,0,0,1
+calibration,2013-12,Germany,0,0,1
+calibration,2013-12,India,0,0,1
+calibration,2013-12,Japan,0,0,1
+calibration,2013-12,United Kingdom,0,0,1
+calibration,2013-12,United States,0,0,1
+calibration,2014-01,Australia,0,0,1
+calibration,2014-01,Brazil,0,0,2
+calibration,2014-01,China,0,0,1
+calibration,2014-01,Germany,0,0,1
+calibration,2014-01,India,0,0,1
+calibration,2014-01,Japan,0,0,1
+calibration,2014-01,United Kingdom,0,0,1
+calibration,2014-01,United States,0,0,1
+calibration,2014-02,Australia,0,0,1
+calibration,2014-02,China,0,0,1
+calibration,2014-02,Germany,0,0,1
+calibration,2014-02,India,0,0,1
+calibration,2014-02,Japan,0,0,1
+calibration,2014-02,United Kingdom,0,0,1
+calibration,2014-02,United States,0,0,1
+calibration,2014-03,Australia,0,0,1
+calibration,2014-03,Brazil,0,0,1
+calibration,2014-03,China,0,0,1
+calibration,2014-03,Germany,0,0,1
+calibration,2014-03,India,0,0,1
+calibration,2014-03,Japan,0,0,1
+calibration,2014-03,United Kingdom,0,0,1
+calibration,2014-03,United States,0,0,1
+calibration,2014-04,Australia,0,0,1
+calibration,2014-04,Brazil,0,0,1
+calibration,2014-04,China,0,0,1
+calibration,2014-04,Germany,0,0,1
+calibration,2014-04,India,0,0,1
+calibration,2014-04,Japan,0,0,1
+calibration,2014-04,United Kingdom,0,0,1
+calibration,2014-04,United States,0,0,1
+calibration,2014-05,Australia,0,0,1
+calibration,2014-05,Brazil,0,0,1
+calibration,2014-05,China,0,0,1
+calibration,2014-05,Germany,0,0,1
+calibration,2014-05,India,0,0,1
+calibration,2014-05,Japan,0,0,1
+calibration,2014-05,United Kingdom,0,0,1
+calibration,2014-05,United States,0,0,1
+calibration,2014-06,Australia,0,0,1
+calibration,2014-06,Brazil,0,0,1
+calibration,2014-06,China,0,0,1
+calibration,2014-06,Germany,0,0,1
+calibration,2014-06,India,0,0,1
+calibration,2014-06,Japan,1,1,1
+calibration,2014-06,United Kingdom,0,0,1
+calibration,2014-06,United States,0,0,1
+calibration,2014-07,Australia,0,0,1
+calibration,2014-07,Brazil,0,0,1
+calibration,2014-07,China,1,1,1
+calibration,2014-07,Germany,0,0,1
+calibration,2014-07,India,0,0,1
+calibration,2014-07,Japan,0,0,1
+calibration,2014-07,United Kingdom,0,0,1
+calibration,2014-07,United States,0,0,1
+calibration,2014-08,Australia,0,0,1
+calibration,2014-08,Brazil,0,0,1
+calibration,2014-08,China,0,0,1
+calibration,2014-08,Germany,0,0,1
+calibration,2014-08,India,0,0,1
+calibration,2014-08,Japan,0,0,1
+calibration,2014-08,United Kingdom,0,0,1
+calibration,2014-08,United States,0,0,1
+calibration,2014-09,Australia,0,0,1
+calibration,2014-09,Brazil,0,0,1
+calibration,2014-09,China,0,0,1
+calibration,2014-09,Germany,0,0,1
+calibration,2014-09,India,1,1,1
+calibration,2014-09,Japan,0,0,1
+calibration,2014-09,United Kingdom,0,0,1
+calibration,2014-09,United States,0,0,1
+calibration,2014-10,Australia,0,0,1
+calibration,2014-10,Brazil,0,0,1
+calibration,2014-10,China,0,0,1
+calibration,2014-10,Germany,0,0,1
+calibration,2014-10,India,0,0,1
+calibration,2014-10,Japan,0,0,1
+calibration,2014-10,United Kingdom,0,0,2
+calibration,2014-10,United States,0,0,1
+calibration,2014-11,Australia,0,0,1
+calibration,2014-11,Brazil,0,0,1
+calibration,2014-11,China,0,0,1
+calibration,2014-11,Germany,0,0,1
+calibration,2014-11,India,0,0,1
+calibration,2014-11,Japan,0,0,1
+calibration,2014-11,United States,0,0,1
+calibration,2014-12,Australia,0,0,1
+calibration,2014-12,Brazil,1,1,1
+calibration,2014-12,China,1,1,1
+calibration,2014-12,Germany,1,1,1
+calibration,2014-12,India,0,0,1
+calibration,2014-12,Japan,0,0,1
+calibration,2014-12,United Kingdom,0,0,1
+calibration,2014-12,United States,0,0,1
+calibration,2015-01,Australia,0,0,1
+calibration,2015-01,Brazil,0,0,1
+calibration,2015-01,China,0,0,1
+calibration,2015-01,Germany,0,0,1
+calibration,2015-01,India,0,0,1
+calibration,2015-01,Japan,0,0,1
+calibration,2015-01,United Kingdom,0,0,1
+calibration,2015-01,United States,0,0,1
+calibration,2015-02,Australia,0,0,1
+calibration,2015-02,Brazil,0,0,1
+calibration,2015-02,China,0,0,1
+calibration,2015-02,Germany,0,0,1
+calibration,2015-02,Japan,0,0,1
+calibration,2015-02,United Kingdom,0,0,1
+calibration,2015-02,United States,0,0,1
+calibration,2015-03,Australia,0,0,1
+calibration,2015-03,Brazil,0,0,1
+calibration,2015-03,China,0,0,1
+calibration,2015-03,Germany,0,0,1
+calibration,2015-03,India,0,0,1
+calibration,2015-03,Japan,0,0,1
+calibration,2015-03,United Kingdom,0,0,1
+calibration,2015-03,United States,0,0,1
+calibration,2015-04,Australia,0,0,1
+calibration,2015-04,Brazil,0,0,1
+calibration,2015-04,China,0,0,1
+calibration,2015-04,Germany,0,0,1
+calibration,2015-04,India,0,0,1
+calibration,2015-04,Japan,0,0,1
+calibration,2015-04,United Kingdom,0,0,1
+calibration,2015-04,United States,0,0,1
+calibration,2015-05,Australia,0,0,1
+calibration,2015-05,Brazil,0,0,1
+calibration,2015-05,China,0,0,1
+calibration,2015-05,Germany,0,0,1
+calibration,2015-05,India,0,0,1
+calibration,2015-05,United Kingdom,0,0,1
+calibration,2015-05,United States,0,0,1
+calibration,2015-06,Australia,0,0,1
+calibration,2015-06,Brazil,0,0,1
+calibration,2015-06,China,1,1,1
+calibration,2015-06,Germany,0,0,1
+calibration,2015-06,India,0,0,1
+calibration,2015-06,Japan,0,0,2
+calibration,2015-06,United Kingdom,0,0,1
+calibration,2015-06,United States,0,0,1
+calibration,2015-07,Australia,0,0,1
+calibration,2015-07,Brazil,0,0,1
+calibration,2015-07,China,0,0,1
+calibration,2015-07,Germany,0,0,1
+calibration,2015-07,India,0,0,1
+calibration,2015-07,Japan,0,0,1
+calibration,2015-07,United Kingdom,0,0,1
+calibration,2015-07,United States,0,0,1
+calibration,2015-08,Australia,0,0,1
+calibration,2015-08,Brazil,0,0,1
+calibration,2015-08,China,0,0,1
+calibration,2015-08,Germany,0,0,1
+calibration,2015-08,India,0,0,1
+calibration,2015-08,Japan,0,0,1
+calibration,2015-08,United Kingdom,0,0,1
+calibration,2015-08,United States,0,0,1
+calibration,2015-09,Australia,0,0,1
+calibration,2015-09,Brazil,0,0,1
+calibration,2015-09,China,0,0,1
+calibration,2015-09,Germany,0,0,1
+calibration,2015-09,India,1,1,1
+calibration,2015-09,United Kingdom,1,1,1
+calibration,2015-09,United States,0,0,1
+calibration,2015-10,Australia,1,1,1
+calibration,2015-10,Brazil,0,0,1
+calibration,2015-10,China,0,0,1
+calibration,2015-10,Germany,0,0,1
+calibration,2015-10,India,0,0,1
+calibration,2015-10,Japan,0,0,1
+calibration,2015-10,United Kingdom,0,0,2
+calibration,2015-10,United States,0,0,1
+calibration,2015-11,Australia,0,0,1
+calibration,2015-11,Brazil,0,0,1
+calibration,2015-11,China,0,0,1
+calibration,2015-11,Germany,0,0,1
+calibration,2015-11,India,0,0,1
+calibration,2015-11,Japan,0,0,1
+calibration,2015-11,United Kingdom,0,0,1
+calibration,2015-11,United States,0,0,1
+calibration,2015-12,Australia,0,0,1
+calibration,2015-12,Brazil,0,0,1
+calibration,2015-12,China,0,0,1
+calibration,2015-12,Germany,0,0,1
+calibration,2015-12,India,0,0,1
+calibration,2015-12,Japan,0,0,1
+calibration,2015-12,United Kingdom,0,0,1
+calibration,2015-12,United States,0,0,1
+calibration,2016-01,Australia,0,0,1
+calibration,2016-01,Brazil,1,1,1
+calibration,2016-01,China,0,0,1
+calibration,2016-01,Germany,1,1,1
+calibration,2016-01,India,0,0,1
+calibration,2016-01,Japan,0,0,1
+calibration,2016-01,United States,0,0,1
+calibration,2016-02,Australia,0,0,1
+calibration,2016-02,Brazil,1,1,1
+calibration,2016-02,Germany,0,0,1
+calibration,2016-02,India,0,0,1
+calibration,2016-02,Japan,0,0,1
+calibration,2016-02,United Kingdom,0,0,1
+calibration,2016-02,United States,1,1,1
+calibration,2016-03,Australia,0,0,1
+calibration,2016-03,Brazil,0,0,1
+calibration,2016-03,China,0,0,1
+calibration,2016-03,Germany,0,0,1
+calibration,2016-03,India,0,0,1
+calibration,2016-03,Japan,1,1,1
+calibration,2016-03,United Kingdom,0,0,1
+calibration,2016-03,United States,0,0,1
+calibration,2016-04,Australia,0,0,1
+calibration,2016-04,Brazil,0,0,1
+calibration,2016-04,China,0,0,1
+calibration,2016-04,Germany,0,0,1
+calibration,2016-04,India,0,0,1
+calibration,2016-04,Japan,0,0,1
+calibration,2016-04,United Kingdom,0,0,1
+calibration,2016-04,United States,0,0,1
+calibration,2016-05,Australia,0,0,1
+calibration,2016-05,Brazil,0,0,1
+calibration,2016-05,China,0,0,1
+calibration,2016-05,Germany,0,0,1
+calibration,2016-05,India,0,0,1
+calibration,2016-05,Japan,0,0,1
+calibration,2016-05,United Kingdom,0,0,1
+calibration,2016-05,United States,0,0,1
+calibration,2016-06,Australia,0,0,1
+calibration,2016-06,Brazil,0,0,1
+calibration,2016-06,China,0,0,1
+calibration,2016-06,Germany,0,0,1
+calibration,2016-06,India,0,0,1
+calibration,2016-06,Japan,0,0,1
+calibration,2016-06,United Kingdom,0,0,1
+calibration,2016-06,United States,0,0,1
+calibration,2016-07,Australia,0,0,1
+calibration,2016-07,Brazil,0,0,1
+calibration,2016-07,China,0,0,1
+calibration,2016-07,Germany,0,0,1
+calibration,2016-07,India,0,0,1
+calibration,2016-07,Japan,0,0,1
+calibration,2016-07,United Kingdom,0,0,1
+calibration,2016-07,United States,0,0,1
+calibration,2016-08,Australia,0,0,1
+calibration,2016-08,Brazil,0,0,1
+calibration,2016-08,China,0,0,1
+calibration,2016-08,Germany,0,0,1
+calibration,2016-08,India,0,0,1
+calibration,2016-08,Japan,0,0,1
+calibration,2016-08,United Kingdom,0,0,2
+calibration,2016-08,United States,0,0,1
+calibration,2016-09,Australia,0,0,1
+calibration,2016-09,Brazil,0,0,1
+calibration,2016-09,China,0,0,1
+calibration,2016-09,Germany,1,1,1
+calibration,2016-09,India,1,1,1
+calibration,2016-09,Japan,0,0,1
+calibration,2016-09,United Kingdom,0,0,1
+calibration,2016-09,United States,1,1,1
+calibration,2016-10,Australia,1,1,1
+calibration,2016-10,Brazil,0,0,1
+calibration,2016-10,China,0,0,1
+calibration,2016-10,Germany,0,0,1
+calibration,2016-10,India,0,0,1
+calibration,2016-10,Japan,0,0,1
+calibration,2016-10,United Kingdom,0,0,1
+calibration,2016-10,United States,0,0,1
+calibration,2016-11,Australia,0,0,1
+calibration,2016-11,Brazil,0,0,1
+calibration,2016-11,China,0,0,1
+calibration,2016-11,Germany,0,0,1
+calibration,2016-11,India,0,0,1
+calibration,2016-11,Japan,0,0,1
+calibration,2016-11,United Kingdom,0,0,1
+calibration,2016-11,United States,0,0,1
+calibration,2016-12,Australia,0,0,1
+calibration,2016-12,Brazil,0,0,1
+calibration,2016-12,China,1,1,1
+calibration,2016-12,Germany,0,0,1
+calibration,2016-12,India,0,0,1
+calibration,2016-12,Japan,0,0,1
+calibration,2016-12,United Kingdom,0,0,1
+calibration,2016-12,United States,0,0,1
+calibration,2017-01,Australia,0,0,1
+calibration,2017-01,Brazil,0,0,1
+calibration,2017-01,China,0,0,1
+calibration,2017-01,Germany,0,0,1
+calibration,2017-01,India,0,0,1
+calibration,2017-01,Japan,0,0,1
+calibration,2017-01,United Kingdom,1,1,1
+calibration,2017-01,United States,0,0,1
+calibration,2017-02,Australia,0,0,1
+calibration,2017-02,Brazil,0,0,1
+calibration,2017-02,China,0,0,1
+calibration,2017-02,Germany,0,0,1
+calibration,2017-02,India,0,0,1
+calibration,2017-02,Japan,0,0,1
+calibration,2017-02,United Kingdom,0,0,1
+calibration,2017-02,United States,0,0,1
+calibration,2017-03,Australia,0,0,1
+calibration,2017-03,Brazil,1,1,1
+calibration,2017-03,China,1,1,1
+calibration,2017-03,Germany,0,0,1
+calibration,2017-03,India,0,0,1
+calibration,2017-03,Japan,1,1,1
+calibration,2017-03,United Kingdom,0,0,1
+calibration,2017-03,United States,0,0,1
+calibration,2017-04,Australia,0,0,1
+calibration,2017-04,Brazil,0,0,1
+calibration,2017-04,China,0,0,1
+calibration,2017-04,Germany,0,0,1
+calibration,2017-04,India,0,0,1
+calibration,2017-04,Japan,0,0,1
+calibration,2017-04,United States,0,0,1
+calibration,2017-05,Australia,0,0,1
+calibration,2017-05,Brazil,0,0,1
+calibration,2017-05,China,0,0,1
+calibration,2017-05,Germany,1,1,1
+calibration,2017-05,India,0,0,1
+calibration,2017-05,Japan,0,0,1
+calibration,2017-05,United Kingdom,0,0,1
+calibration,2017-05,United States,0,0,1
+calibration,2017-06,Australia,0,0,1
+calibration,2017-06,Brazil,0,0,1
+calibration,2017-06,China,0,0,1
+calibration,2017-06,Germany,0,0,1
+calibration,2017-06,India,0,0,1
+calibration,2017-06,Japan,0,0,1
+calibration,2017-06,United Kingdom,0,0,2
+calibration,2017-06,United States,0,0,1
+calibration,2017-07,Australia,0,0,1
+calibration,2017-07,Brazil,0,0,1
+calibration,2017-07,China,0,0,1
+calibration,2017-07,Germany,0,0,1
+calibration,2017-07,India,0,0,1
+calibration,2017-07,Japan,1,1,1
+calibration,2017-07,United Kingdom,0,0,1
+calibration,2017-07,United States,0,0,1
+calibration,2017-08,Australia,0,0,1
+calibration,2017-08,Brazil,0,0,1
+calibration,2017-08,China,0,0,1
+calibration,2017-08,Germany,0,0,1
+calibration,2017-08,India,0,0,1
+calibration,2017-08,Japan,0,0,1
+calibration,2017-08,United Kingdom,0,0,1
+calibration,2017-08,United States,0,0,1
+calibration,2017-09,Australia,0,0,1
+calibration,2017-09,Brazil,0,0,1
+calibration,2017-09,China,0,0,1
+calibration,2017-09,Germany,0,0,1
+calibration,2017-09,India,0,0,1
+calibration,2017-09,Japan,0,0,1
+calibration,2017-09,United Kingdom,0,0,1
+calibration,2017-09,United States,0,0,1
+calibration,2017-10,Australia,0,0,1
+calibration,2017-10,Brazil,0,0,1
+calibration,2017-10,China,0,0,1
+calibration,2017-10,Germany,0,0,1
+calibration,2017-10,India,0,0,1
+calibration,2017-10,Japan,0,0,1
+calibration,2017-10,United Kingdom,0,0,1
+calibration,2017-10,United States,0,0,1
+calibration,2017-11,Australia,0,0,1
+calibration,2017-11,Brazil,0,0,1
+calibration,2017-11,China,0,0,1
+calibration,2017-11,Germany,0,0,1
+calibration,2017-11,India,0,0,1
+calibration,2017-11,Japan,0,0,1
+calibration,2017-11,United Kingdom,0,0,1
+calibration,2017-11,United States,0,0,1
+calibration,2017-12,Australia,0,0,1
+calibration,2017-12,Brazil,0,0,1
+calibration,2017-12,China,0,0,1
+calibration,2017-12,Germany,0,0,1
+calibration,2017-12,India,0,0,1
+calibration,2017-12,Japan,0,0,1
+calibration,2017-12,United Kingdom,0,0,1
+calibration,2017-12,United States,0,0,1
+calibration,2018-01,Australia,0,0,1
+calibration,2018-01,Brazil,0,0,1
+calibration,2018-01,China,0,0,1
+calibration,2018-01,Germany,0,0,1
+calibration,2018-01,India,0,0,1
+calibration,2018-01,Japan,0,0,1
+calibration,2018-01,United Kingdom,0,0,1
+calibration,2018-01,United States,0,0,1
+calibration,2018-02,Australia,0,0,1
+calibration,2018-02,China,0,0,1
+calibration,2018-02,Germany,0,0,1
+calibration,2018-02,India,0,0,1
+calibration,2018-02,Japan,0,0,1
+calibration,2018-02,United Kingdom,0,0,1
+calibration,2018-02,United States,0,0,1
+calibration,2018-03,Australia,0,0,1
+calibration,2018-03,Brazil,0,0,1
+calibration,2018-03,China,0,0,1
+calibration,2018-03,Germany,0,0,1
+calibration,2018-03,Japan,0,0,1
+calibration,2018-03,United Kingdom,0,0,1
+calibration,2018-03,United States,0,0,1
+calibration,2018-04,Australia,0,0,1
+calibration,2018-04,Brazil,0,0,1
+calibration,2018-04,China,0,0,1
+calibration,2018-04,Germany,0,0,1
+calibration,2018-04,India,0,0,1
+calibration,2018-04,Japan,0,0,1
+calibration,2018-04,United Kingdom,0,0,1
+calibration,2018-04,United States,0,0,1
+calibration,2018-05,Australia,0,0,1
+calibration,2018-05,Brazil,0,0,1
+calibration,2018-05,China,0,0,1
+calibration,2018-05,Germany,0,0,1
+calibration,2018-05,India,0,0,1
+calibration,2018-05,Japan,0,0,1
+calibration,2018-05,United Kingdom,0,0,1
+calibration,2018-05,United States,0,0,1
+calibration,2018-06,Australia,0,0,1
+calibration,2018-06,Brazil,0,0,1
+calibration,2018-06,China,0,0,1
+calibration,2018-06,Germany,0,0,1
+calibration,2018-06,India,0,0,1
+calibration,2018-06,Japan,0,0,1
+calibration,2018-06,United Kingdom,0,0,1
+calibration,2018-06,United States,0,0,1
+calibration,2018-07,Australia,0,0,1
+calibration,2018-07,Brazil,0,0,1
+calibration,2018-07,China,0,0,1
+calibration,2018-07,Germany,0,0,1
+calibration,2018-07,India,0,0,2
+calibration,2018-07,Japan,0,0,1
+calibration,2018-07,United Kingdom,0,0,1
+calibration,2018-07,United States,0,0,1
+calibration,2018-08,Australia,0,0,1
+calibration,2018-08,Brazil,0,0,2
+calibration,2018-08,China,0,0,1
+calibration,2018-08,Germany,0,0,1
+calibration,2018-08,India,0,0,1
+calibration,2018-08,Japan,0,0,1
+calibration,2018-08,United Kingdom,0,0,1
+calibration,2018-08,United States,0,0,1
+calibration,2018-09,Australia,0,0,1
+calibration,2018-09,China,1,1,1
+calibration,2018-09,Germany,0,0,1
+calibration,2018-09,Japan,0,0,1
+calibration,2018-09,United Kingdom,0,0,1
+calibration,2018-09,United States,0,0,1
+calibration,2018-10,Australia,0,0,1
+calibration,2018-10,Brazil,0,0,2
+calibration,2018-10,Germany,0,0,1
+calibration,2018-10,India,0,0,1
+calibration,2018-10,Japan,1,1,1
+calibration,2018-10,United Kingdom,0,0,1
+calibration,2018-10,United States,0,0,1
+calibration,2018-11,Australia,0,0,1
+calibration,2018-11,China,0,0,2
+calibration,2018-11,Germany,0,0,1
+calibration,2018-11,India,0,0,1
+calibration,2018-11,Japan,0,0,1
+calibration,2018-11,United Kingdom,0,0,1
+calibration,2018-11,United States,0,0,1
+calibration,2018-12,Australia,0,0,1
+calibration,2018-12,Brazil,0,0,1
+calibration,2018-12,Germany,0,0,1
+calibration,2018-12,India,0,0,1
+calibration,2018-12,Japan,0,0,1
+calibration,2018-12,United Kingdom,0,0,1
+calibration,2018-12,United States,0,0,1
+calibration,2019-01,Australia,0,0,1
+calibration,2019-01,Brazil,0,0,1
+calibration,2019-01,China,0,0,2
+calibration,2019-01,Germany,1,1,1
+calibration,2019-01,India,0,0,1
+calibration,2019-01,United Kingdom,0,0,1
+calibration,2019-01,United States,1,1,1
+calibration,2019-02,Australia,0,0,1
+calibration,2019-02,Brazil,0,0,1
+calibration,2019-02,Germany,1,1,1
+calibration,2019-02,India,0,0,1
+calibration,2019-02,Japan,0,0,1
+calibration,2019-02,United Kingdom,0,0,1
+calibration,2019-02,United States,0,0,1
+calibration,2019-03,Australia,0,0,1
+calibration,2019-03,Brazil,0,0,1
+calibration,2019-03,China,0,0,1
+calibration,2019-03,Germany,0,0,1
+calibration,2019-03,India,0,0,1
+calibration,2019-03,Japan,0,0,1
+calibration,2019-03,United Kingdom,0,0,1
+calibration,2019-03,United States,0,0,1
+calibration,2019-04,Australia,0,0,1
+calibration,2019-04,Brazil,0,0,1
+calibration,2019-04,China,0,0,1
+calibration,2019-04,Germany,0,0,1
+calibration,2019-04,India,0,0,1
+calibration,2019-04,Japan,0,0,1
+calibration,2019-04,United Kingdom,0,0,1
+calibration,2019-04,United States,1,1,1
+calibration,2019-05,Australia,0,0,1
+calibration,2019-05,Brazil,0,0,1
+calibration,2019-05,China,0,0,1
+calibration,2019-05,Germany,0,0,1
+calibration,2019-05,India,0,0,1
+calibration,2019-05,Japan,0,0,1
+calibration,2019-05,United Kingdom,0,0,1
+calibration,2019-05,United States,0,0,1
+calibration,2019-06,Australia,0,0,1
+calibration,2019-06,Brazil,0,0,1
+calibration,2019-06,China,0,0,1
+calibration,2019-06,Germany,0,0,1
+calibration,2019-06,India,0,0,1
+calibration,2019-06,Japan,0,0,1
+calibration,2019-06,United Kingdom,0,0,1
+calibration,2019-06,United States,0,0,1
+calibration,2019-07,Australia,0,0,1
+calibration,2019-07,Brazil,0,0,1
+calibration,2019-07,China,0,0,1
+calibration,2019-07,Germany,0,0,1
+calibration,2019-07,India,0,0,1
+calibration,2019-07,Japan,0,0,1
+calibration,2019-07,United Kingdom,0,0,1
+calibration,2019-07,United States,0,0,1
+calibration,2019-08,Australia,0,0,1
+calibration,2019-08,Brazil,0,0,1
+calibration,2019-08,China,0,0,1
+calibration,2019-08,Germany,0,0,1
+calibration,2019-08,India,0,0,1
+calibration,2019-08,Japan,0,0,1
+calibration,2019-08,United Kingdom,0,0,1
+calibration,2019-08,United States,0,0,1
+calibration,2019-09,Australia,0,0,1
+calibration,2019-09,Brazil,0,0,1
+calibration,2019-09,China,0,0,1
+calibration,2019-09,Germany,0,0,1
+calibration,2019-09,India,0,0,1
+calibration,2019-09,Japan,0,0,1
+calibration,2019-09,United Kingdom,0,0,1
+calibration,2019-09,United States,1,1,1
+calibration,2019-10,Australia,0,0,1
+calibration,2019-10,Brazil,0,0,1
+calibration,2019-10,China,0,0,1
+calibration,2019-10,Germany,0,0,1
+calibration,2019-10,India,0,0,1
+calibration,2019-10,Japan,0,0,1
+calibration,2019-10,United Kingdom,0,0,1
+calibration,2019-10,United States,0,0,1
+calibration,2019-11,Australia,0,0,1
+calibration,2019-11,Brazil,0,0,1
+calibration,2019-11,China,0,0,1
+calibration,2019-11,Germany,0,0,1
+calibration,2019-11,India,0,0,1
+calibration,2019-11,Japan,0,0,1
+calibration,2019-11,United Kingdom,0,0,1
+calibration,2019-11,United States,1,1,1
+calibration,2019-12,Australia,0,0,1
+calibration,2019-12,Brazil,0,0,1
+calibration,2019-12,China,0,0,1
+calibration,2019-12,Germany,0,0,1
+calibration,2019-12,India,0,0,1
+calibration,2019-12,Japan,0,0,1
+calibration,2019-12,United Kingdom,0,0,1
+calibration,2019-12,United States,0,0,1
+calibration,2020-01,Australia,0,0,1
+calibration,2020-01,India,0,0,1
+evaluation,2020-02,Brazil,0,0,1
+evaluation,2020-02,China,0,0,1
+evaluation,2020-02,Germany,0,0,1
+evaluation,2020-02,Japan,0,0,1
+evaluation,2020-02,United Kingdom,0,0,1
+evaluation,2020-02,United States,0,0,1
+evaluation,2020-03,Australia,0,0,1
+evaluation,2020-03,Brazil,1,1,1
+evaluation,2020-03,China,0,0,1
+evaluation,2020-03,Germany,1,1,1
+evaluation,2020-03,India,1,1,1
+evaluation,2020-03,Japan,1,1,1
+evaluation,2020-03,United Kingdom,1,1,1
+evaluation,2020-03,United States,1,1,1
+evaluation,2020-04,Australia,1,1,1
+evaluation,2020-04,Brazil,0,0,1
+evaluation,2020-04,China,0,0,1
+evaluation,2020-04,Germany,1,1,1
+evaluation,2020-04,India,1,1,1
+evaluation,2020-04,Japan,0,0,1
+evaluation,2020-04,United Kingdom,1,1,1
+evaluation,2020-04,United States,1,1,1
+evaluation,2020-05,Australia,0,0,1
+evaluation,2020-05,Brazil,0,0,1
+evaluation,2020-05,China,0,0,1
+evaluation,2020-05,Germany,0,0,1
+evaluation,2020-05,India,0,0,1
+evaluation,2020-05,Japan,0,0,1
+evaluation,2020-05,United Kingdom,0,0,1
+evaluation,2020-05,United States,0,0,1
+evaluation,2020-06,Australia,0,0,1
+evaluation,2020-06,Brazil,0,0,1
+evaluation,2020-06,China,0,0,1
+evaluation,2020-06,Germany,0,0,1
+evaluation,2020-06,India,0,0,1
+evaluation,2020-06,Japan,1,1,1
+evaluation,2020-06,United Kingdom,0,0,1
+evaluation,2020-06,United States,0,0,1
+evaluation,2020-07,Australia,0,0,1
+evaluation,2020-07,Brazil,0,0,1
+evaluation,2020-07,China,0,0,1
+evaluation,2020-07,Germany,0,0,1
+evaluation,2020-07,India,0,0,1
+evaluation,2020-07,Japan,0,0,1
+evaluation,2020-07,United Kingdom,0,0,1
+evaluation,2020-07,United States,0,0,1
+evaluation,2020-08,Australia,0,0,1
+evaluation,2020-08,Brazil,0,0,1
+evaluation,2020-08,China,0,0,1
+evaluation,2020-08,Germany,0,0,1
+evaluation,2020-08,India,0,0,1
+evaluation,2020-08,Japan,0,0,1
+evaluation,2020-08,United Kingdom,0,0,1
+evaluation,2020-08,United States,0,0,1
+evaluation,2020-09,Australia,0,0,1
+evaluation,2020-09,Brazil,0,0,1
+evaluation,2020-09,China,0,0,1
+evaluation,2020-09,Germany,0,0,1
+evaluation,2020-09,India,0,0,1
+evaluation,2020-09,Japan,0,0,1
+evaluation,2020-09,United Kingdom,0,0,1
+evaluation,2020-09,United States,0,0,1
+evaluation,2020-10,Australia,0,0,1
+evaluation,2020-10,Brazil,0,0,1
+evaluation,2020-10,Germany,0,0,1
+evaluation,2020-10,India,0,0,1
+evaluation,2020-10,Japan,0,0,1
+evaluation,2020-10,United Kingdom,0,0,1
+evaluation,2020-10,United States,0,0,1
+evaluation,2020-11,Australia,0,0,1
+evaluation,2020-11,Brazil,0,0,1
+evaluation,2020-11,China,0,0,1
+evaluation,2020-11,Germany,0,0,1
+evaluation,2020-11,India,0,0,1
+evaluation,2020-11,United Kingdom,0,0,1
+evaluation,2020-11,United States,0,0,1
+evaluation,2020-12,Australia,0,0,1
+evaluation,2020-12,Brazil,0,0,1
+evaluation,2020-12,China,0,0,2
+evaluation,2020-12,Germany,0,0,1
+evaluation,2020-12,India,0,0,1
+evaluation,2020-12,Japan,0,0,2
+evaluation,2020-12,United Kingdom,0,0,1
+evaluation,2020-12,United States,0,0,1
+evaluation,2021-01,Australia,0,0,1
+evaluation,2021-01,Brazil,0,0,1
+evaluation,2021-01,China,0,0,1
+evaluation,2021-01,Germany,0,0,1
+evaluation,2021-01,India,0,0,1
+evaluation,2021-01,United Kingdom,0,0,1
+evaluation,2021-01,United States,0,0,1
+evaluation,2021-02,Australia,0,0,1
+evaluation,2021-02,Brazil,0,0,1
+evaluation,2021-02,Germany,0,0,1
+evaluation,2021-02,India,0,0,1
+evaluation,2021-02,Japan,0,0,1
+evaluation,2021-02,United Kingdom,0,0,1
+evaluation,2021-02,United States,0,0,1
+evaluation,2021-03,Australia,0,0,1
+evaluation,2021-03,Brazil,0,0,1
+evaluation,2021-03,China,0,0,1
+evaluation,2021-03,Germany,0,0,1
+evaluation,2021-03,India,0,0,1
+evaluation,2021-03,Japan,0,0,1
+evaluation,2021-03,United Kingdom,1,1,1
+evaluation,2021-03,United States,0,0,1
+evaluation,2021-04,Australia,1,1,1
+evaluation,2021-04,Brazil,0,0,1
+evaluation,2021-04,China,0,0,1
+evaluation,2021-04,Germany,1,1,1
+evaluation,2021-04,Japan,1,1,1
+evaluation,2021-04,United Kingdom,0,0,1
+evaluation,2021-04,United States,1,1,1
+evaluation,2021-05,Australia,0,0,1
+evaluation,2021-05,Brazil,1,1,1
+evaluation,2021-05,China,0,0,1
+evaluation,2021-05,Germany,0,0,1
+evaluation,2021-05,India,1,1,1
+evaluation,2021-05,Japan,0,0,1
+evaluation,2021-05,United Kingdom,0,0,1
+evaluation,2021-05,United States,0,0,1
+evaluation,2021-06,Australia,1,1,1
+evaluation,2021-06,Brazil,0,0,1
+evaluation,2021-06,China,0,0,1
+evaluation,2021-06,Germany,0,0,1
+evaluation,2021-06,India,0,0,1
+evaluation,2021-06,Japan,0,0,1
+evaluation,2021-06,United Kingdom,0,0,1
+evaluation,2021-06,United States,0,0,1
+evaluation,2021-07,Australia,0,0,1
+evaluation,2021-07,Brazil,0,0,1
+evaluation,2021-07,China,0,0,1
+evaluation,2021-07,Germany,0,0,1
+evaluation,2021-07,India,0,0,1
+evaluation,2021-07,Japan,0,0,1
+evaluation,2021-07,United Kingdom,0,0,1
+evaluation,2021-07,United States,1,1,1
+evaluation,2021-08,Australia,0,0,1
+evaluation,2021-08,Brazil,0,0,1
+evaluation,2021-08,China,1,1,1
+evaluation,2021-08,Germany,0,0,1
+evaluation,2021-08,India,0,0,1
+evaluation,2021-08,Japan,0,0,1
+evaluation,2021-08,United Kingdom,1,1,1
+evaluation,2021-08,United States,0,0,1
+evaluation,2021-09,Australia,0,0,2
+evaluation,2021-09,Brazil,0,0,1
+evaluation,2021-09,China,0,0,1
+evaluation,2021-09,Germany,0,0,1
+evaluation,2021-09,India,0,0,1
+evaluation,2021-09,Japan,0,0,1
+evaluation,2021-09,United Kingdom,0,0,1
+evaluation,2021-09,United States,0,0,1
+evaluation,2021-10,Australia,0,0,1
+evaluation,2021-10,Brazil,0,0,1
+evaluation,2021-10,China,0,0,1
+evaluation,2021-10,Germany,0,0,1
+evaluation,2021-10,India,1,1,1
+evaluation,2021-10,Japan,0,0,1
+evaluation,2021-10,United Kingdom,0,0,1
+evaluation,2021-10,United States,0,0,1
+evaluation,2021-11,Australia,0,0,1
+evaluation,2021-11,Brazil,0,0,1
+evaluation,2021-11,China,0,0,1
+evaluation,2021-11,Germany,1,1,1
+evaluation,2021-11,India,0,0,1
+evaluation,2021-11,Japan,0,0,1
+evaluation,2021-11,United Kingdom,0,0,1
+evaluation,2021-11,United States,0,0,1
+evaluation,2021-12,Australia,0,0,1
+evaluation,2021-12,Brazil,0,0,1
+evaluation,2021-12,China,0,0,1
+evaluation,2021-12,Germany,0,0,1
+evaluation,2021-12,India,0,0,1
+evaluation,2021-12,Japan,0,0,1
+evaluation,2021-12,United Kingdom,0,0,1
+evaluation,2021-12,United States,0,0,1
+evaluation,2022-01,Brazil,0,0,1
+evaluation,2022-01,China,0,0,1
+evaluation,2022-01,Germany,0,0,1
+evaluation,2022-01,India,0,0,1
+evaluation,2022-01,Japan,0,0,1
+evaluation,2022-01,United Kingdom,0,0,1
+evaluation,2022-01,United States,0,0,1
+evaluation,2022-02,Australia,0,0,1
+evaluation,2022-02,Brazil,0,0,1
+evaluation,2022-02,China,0,0,1
+evaluation,2022-02,Germany,0,0,1
+evaluation,2022-02,India,0,0,1
+evaluation,2022-02,Japan,0,0,1
+evaluation,2022-02,United Kingdom,0,0,1
+evaluation,2022-02,United States,0,0,1
+evaluation,2022-03,Australia,0,0,2
+evaluation,2022-03,Brazil,0,0,1
+evaluation,2022-03,China,0,0,1
+evaluation,2022-03,Germany,1,1,1
+evaluation,2022-03,India,1,1,1
+evaluation,2022-03,Japan,0,0,1
+evaluation,2022-03,United Kingdom,0,0,1
+evaluation,2022-03,United States,0,0,1
+evaluation,2022-04,Brazil,0,0,1
+evaluation,2022-04,China,0,0,1
+evaluation,2022-04,Germany,0,0,1
+evaluation,2022-04,India,0,0,1
+evaluation,2022-04,Japan,0,0,1
+evaluation,2022-04,United Kingdom,0,0,1
+evaluation,2022-04,United States,0,0,1
+evaluation,2022-05,Australia,0,0,1
+evaluation,2022-05,Brazil,0,0,1
+evaluation,2022-05,China,1,1,1
+evaluation,2022-05,Germany,0,0,1
+evaluation,2022-05,India,0,0,1
+evaluation,2022-05,Japan,0,0,1
+evaluation,2022-05,United Kingdom,0,0,1
+evaluation,2022-05,United States,1,1,1
+evaluation,2022-06,Australia,0,0,1
+evaluation,2022-06,Brazil,0,0,1
+evaluation,2022-06,China,0,0,1
+evaluation,2022-06,Germany,0,0,1
+evaluation,2022-06,India,0,0,1
+evaluation,2022-06,Japan,0,0,1
+evaluation,2022-06,United Kingdom,1,1,1
+evaluation,2022-06,United States,0,0,1
+evaluation,2022-07,Australia,0,0,1
+evaluation,2022-07,Brazil,0,0,1
+evaluation,2022-07,China,0,0,1
+evaluation,2022-07,Germany,0,0,1
+evaluation,2022-07,India,0,0,1
+evaluation,2022-07,Japan,0,0,1
+evaluation,2022-07,United Kingdom,0,0,1
+evaluation,2022-07,United States,0,0,1
+evaluation,2022-08,Australia,0,0,2
+evaluation,2022-08,Brazil,0,0,1
+evaluation,2022-08,China,0,0,1
+evaluation,2022-08,Germany,0,0,1
+evaluation,2022-08,India,0,0,1
+evaluation,2022-08,Japan,0,0,1
+evaluation,2022-08,United Kingdom,0,0,1
+evaluation,2022-08,United States,0,0,1
+evaluation,2022-09,Australia,0,0,1
+evaluation,2022-09,Brazil,0,0,1
+evaluation,2022-09,China,0,0,1
+evaluation,2022-09,Germany,0,0,1
+evaluation,2022-09,India,0,0,1
+evaluation,2022-09,Japan,0,0,1
+evaluation,2022-09,United Kingdom,0,0,1
+evaluation,2022-09,United States,0,0,1
+evaluation,2022-10,Australia,1,1,1
+evaluation,2022-10,Brazil,0,0,1
+evaluation,2022-10,China,0,0,1
+evaluation,2022-10,Germany,0,0,1
+evaluation,2022-10,India,0,0,1
+evaluation,2022-10,Japan,0,0,1
+evaluation,2022-10,United Kingdom,0,0,1
+evaluation,2022-10,United States,0,0,1
+evaluation,2022-11,Australia,0,0,1
+evaluation,2022-11,Brazil,0,0,1
+evaluation,2022-11,China,0,0,1
+evaluation,2022-11,Germany,0,0,1
+evaluation,2022-11,India,0,0,1
+evaluation,2022-11,Japan,0,0,1
+evaluation,2022-11,United Kingdom,0,0,1
+evaluation,2022-11,United States,0,0,1
+evaluation,2022-12,Australia,0,0,1
+evaluation,2022-12,Brazil,0,0,1
+evaluation,2022-12,China,0,0,1
+evaluation,2022-12,Germany,0,0,1
+evaluation,2022-12,India,0,0,1
+evaluation,2022-12,Japan,0,0,1
+evaluation,2022-12,United Kingdom,0,0,1
+evaluation,2022-12,United States,1,1,1
+evaluation,2023-01,Brazil,0,0,1
+evaluation,2023-01,Germany,0,0,1
+evaluation,2023-01,India,0,0,1
+evaluation,2023-01,Japan,0,0,1
+evaluation,2023-01,United Kingdom,0,0,1
+evaluation,2023-01,United States,0,0,1
+evaluation,2023-02,Australia,1,1,1
+evaluation,2023-02,China,0,0,1
+evaluation,2023-02,Germany,0,0,1
+evaluation,2023-02,India,0,0,1
+evaluation,2023-02,Japan,0,0,1
+evaluation,2023-02,United Kingdom,1,1,1
+evaluation,2023-02,United States,0,0,1
+evaluation,2023-03,Australia,0,0,2
+evaluation,2023-03,Brazil,0,0,2
+evaluation,2023-03,China,0,0,1
+evaluation,2023-03,Germany,0,0,2
+evaluation,2023-03,India,1,1,1
+evaluation,2023-03,Japan,0,0,1
+evaluation,2023-03,United Kingdom,0,0,1
+evaluation,2023-03,United States,1,1,1
+evaluation,2023-04,China,1,1,1
+evaluation,2023-04,India,0,0,1
+evaluation,2023-04,Japan,0,0,1
+evaluation,2023-04,United Kingdom,0,0,1
+evaluation,2023-04,United States,0,0,1
+evaluation,2023-05,Australia,0,0,1
+evaluation,2023-05,Brazil,0,0,1
+evaluation,2023-05,China,0,0,1
+evaluation,2023-05,Germany,0,0,1
+evaluation,2023-05,India,0,0,1
+evaluation,2023-05,Japan,0,0,1
+evaluation,2023-05,United Kingdom,0,0,1
+evaluation,2023-05,United States,0,0,1
+evaluation,2023-06,Australia,0,0,1
+evaluation,2023-06,Brazil,0,0,1
+evaluation,2023-06,China,0,0,1
+evaluation,2023-06,Germany,0,0,1
+evaluation,2023-06,India,0,0,1
+evaluation,2023-06,Japan,0,0,1
+evaluation,2023-06,United Kingdom,0,0,1
+evaluation,2023-06,United States,0,0,1
+evaluation,2023-07,Australia,0,0,1
+evaluation,2023-07,Brazil,0,0,1
+evaluation,2023-07,China,0,0,1
+evaluation,2023-07,Germany,0,0,1
+evaluation,2023-07,India,0,0,1
+evaluation,2023-07,Japan,0,0,1
+evaluation,2023-07,United Kingdom,0,0,1
+evaluation,2023-07,United States,0,0,1
+evaluation,2023-08,Australia,0,0,2
+evaluation,2023-08,Brazil,0,0,2
+evaluation,2023-08,China,0,0,1
+evaluation,2023-08,Germany,1,1,2
+evaluation,2023-08,India,0,0,1
+evaluation,2023-08,Japan,0,0,1
+evaluation,2023-08,United Kingdom,0,0,1
+evaluation,2023-08,United States,0,0,1
+evaluation,2023-09,Australia,0,0,1
+evaluation,2023-09,Brazil,0,0,1
+evaluation,2023-09,China,0,0,1
+evaluation,2023-09,Germany,0,0,1
+evaluation,2023-09,India,0,0,1
+evaluation,2023-09,Japan,0,0,1
+evaluation,2023-09,United Kingdom,0,0,1
+evaluation,2023-09,United States,0,0,1
+evaluation,2023-10,Australia,0,0,1
+evaluation,2023-10,Brazil,0,0,1
+evaluation,2023-10,China,0,0,1
+evaluation,2023-10,Germany,0,0,1
+evaluation,2023-10,India,0,0,1
+evaluation,2023-10,Japan,1,1,1
+evaluation,2023-10,United Kingdom,0,0,1
+evaluation,2023-10,United States,0,0,1
+evaluation,2023-11,Australia,0,0,1
+evaluation,2023-11,China,0,0,1
+evaluation,2023-11,Germany,0,0,1
+evaluation,2023-11,India,0,0,1
+evaluation,2023-11,Japan,0,0,1
+evaluation,2023-11,United Kingdom,0,0,1
+evaluation,2023-11,United States,1,1,1
+evaluation,2023-12,Australia,0,0,1
+evaluation,2023-12,Brazil,0,0,1
+evaluation,2023-12,China,0,0,1
+evaluation,2023-12,Germany,0,0,1
+evaluation,2023-12,India,0,0,1
+evaluation,2023-12,Japan,0,0,1
+evaluation,2023-12,United Kingdom,0,0,1
+evaluation,2023-12,United States,0,0,1
+evaluation,2024-01,Australia,0,0,1
+evaluation,2024-01,Brazil,0,0,1
+evaluation,2024-01,China,0,0,1
+evaluation,2024-01,Germany,0,0,1
+evaluation,2024-01,India,0,0,1
+evaluation,2024-01,United Kingdom,0,0,1
+evaluation,2024-01,United States,0,0,1
+evaluation,2024-02,Australia,0,0,1
+evaluation,2024-02,Brazil,0,0,1
+evaluation,2024-02,China,0,0,1
+evaluation,2024-02,Germany,0,0,1
+evaluation,2024-02,India,0,0,1
+evaluation,2024-02,Japan,0,0,1
+evaluation,2024-02,United Kingdom,0,0,1
+evaluation,2024-02,United States,0,0,1
+evaluation,2024-03,Brazil,1,1,1
+evaluation,2024-03,China,0,0,1
+evaluation,2024-03,Germany,0,0,1
+evaluation,2024-03,India,0,0,1
+evaluation,2024-03,Japan,1,1,1
+evaluation,2024-03,United Kingdom,0,0,1
+evaluation,2024-03,United States,0,0,1
+evaluation,2024-04,Australia,0,0,1
+evaluation,2024-04,Brazil,0,0,1
+evaluation,2024-04,China,0,0,1
+evaluation,2024-04,Germany,0,0,1
+evaluation,2024-04,India,0,0,1
+evaluation,2024-04,Japan,0,0,1
+evaluation,2024-04,United Kingdom,0,0,1
+evaluation,2024-04,United States,0,0,1
+evaluation,2024-05,Australia,0,0,2
+evaluation,2024-05,Brazil,0,0,1
+evaluation,2024-05,China,0,0,1
+evaluation,2024-05,Germany,0,0,1
+evaluation,2024-05,India,0,0,1
+evaluation,2024-05,Japan,0,0,1
+evaluation,2024-05,United Kingdom,0,0,1
+evaluation,2024-05,United States,0,0,1
+evaluation,2024-06,Brazil,0,0,1
+evaluation,2024-06,China,0,0,1
+evaluation,2024-06,Germany,0,0,1
+evaluation,2024-06,India,0,0,1
+evaluation,2024-06,Japan,0,0,1
+evaluation,2024-06,United Kingdom,0,0,1
+evaluation,2024-06,United States,0,0,1
+evaluation,2024-07,Australia,0,0,2
+evaluation,2024-07,Brazil,0,0,1
+evaluation,2024-07,China,0,0,1
+evaluation,2024-07,Germany,0,0,1
+evaluation,2024-07,India,0,0,1
+evaluation,2024-07,Japan,0,0,1
+evaluation,2024-07,United Kingdom,0,0,1
+evaluation,2024-07,United States,0,0,1
+evaluation,2024-08,Australia,0,0,1
+evaluation,2024-08,Brazil,0,0,1
+evaluation,2024-08,China,0,0,1
+evaluation,2024-08,Germany,0,0,1
+evaluation,2024-08,India,0,0,1
+evaluation,2024-08,Japan,0,0,1
+evaluation,2024-08,United Kingdom,0,0,1
+evaluation,2024-08,United States,0,0,1
+evaluation,2024-09,Australia,0,0,1
+evaluation,2024-09,Brazil,0,0,1
+evaluation,2024-09,China,0,0,1
+evaluation,2024-09,Germany,0,0,1
+evaluation,2024-09,India,0,0,1
+evaluation,2024-09,Japan,0,0,1
+evaluation,2024-09,United Kingdom,0,0,1
+evaluation,2024-09,United States,0,0,1
+evaluation,2024-10,Australia,0,0,1
+evaluation,2024-10,Brazil,0,0,2
+evaluation,2024-10,China,1,1,1
+evaluation,2024-10,Germany,0,0,1
+evaluation,2024-10,India,0,0,1
+evaluation,2024-10,Japan,1,1,1
+evaluation,2024-10,United Kingdom,0,0,1
+evaluation,2024-10,United States,0,0,1
+evaluation,2024-11,Australia,0,0,1
+evaluation,2024-11,China,0,0,1
+evaluation,2024-11,Germany,0,0,1
+evaluation,2024-11,India,0,0,1
+evaluation,2024-11,Japan,0,0,1
+evaluation,2024-11,United Kingdom,0,0,1
+evaluation,2024-11,United States,0,0,1
+evaluation,2024-12,Australia,0,0,1
+evaluation,2024-12,Brazil,0,0,1
+evaluation,2024-12,China,0,0,1
+evaluation,2024-12,Germany,0,0,1
+evaluation,2024-12,India,0,0,1
+evaluation,2024-12,Japan,0,0,1
+evaluation,2024-12,United Kingdom,0,0,1
+evaluation,2024-12,United States,0,0,1
+evaluation,2025-01,Australia,0,0,1
+evaluation,2025-01,Brazil,0,0,1
+evaluation,2025-01,China,0,0,1
+evaluation,2025-01,Germany,0,0,1
+evaluation,2025-01,India,0,0,1
+evaluation,2025-01,Japan,0,0,1
+evaluation,2025-01,United Kingdom,0,0,1
+evaluation,2025-01,United States,0,0,1
+evaluation,2025-02,Australia,0,0,1
+evaluation,2025-02,Brazil,0,0,1
+evaluation,2025-02,Germany,0,0,1
+evaluation,2025-02,India,0,0,1
+evaluation,2025-02,Japan,0,0,1
+evaluation,2025-02,United Kingdom,0,0,1
+evaluation,2025-02,United States,0,0,1
+evaluation,2025-03,Australia,0,0,1
+evaluation,2025-03,Brazil,0,0,1
+evaluation,2025-03,China,0,0,1
+evaluation,2025-03,Germany,0,0,1
+evaluation,2025-03,India,0,0,1
+evaluation,2025-03,Japan,0,0,1
+evaluation,2025-03,United Kingdom,0,0,1
+evaluation,2025-03,United States,0,0,1
+evaluation,2025-04,Brazil,0,0,1
+evaluation,2025-04,China,0,0,1
+evaluation,2025-04,Germany,1,1,1
+evaluation,2025-04,India,0,0,1
+evaluation,2025-04,Japan,0,0,1
+evaluation,2025-04,United Kingdom,0,0,1
+evaluation,2025-04,United States,1,1,1
+evaluation,2025-05,Australia,0,0,2
+evaluation,2025-05,Brazil,0,0,1
+evaluation,2025-05,China,0,0,1
+evaluation,2025-05,Germany,0,0,1
+evaluation,2025-05,India,0,0,1
+evaluation,2025-05,Japan,0,0,1
+evaluation,2025-05,United Kingdom,0,0,1
+evaluation,2025-05,United States,0,0,1
+evaluation,2025-06,Brazil,0,0,1
+evaluation,2025-06,China,0,0,1
+evaluation,2025-06,Germany,0,0,1
+evaluation,2025-06,India,0,0,1
+evaluation,2025-06,Japan,0,0,1
+evaluation,2025-06,United Kingdom,0,0,1
+evaluation,2025-06,United States,0,0,1
+evaluation,2025-07,Australia,0,0,2
+evaluation,2025-07,Brazil,0,0,1
+evaluation,2025-07,China,0,0,1
+evaluation,2025-07,Germany,0,0,1
+evaluation,2025-07,India,0,0,1
+evaluation,2025-07,Japan,0,0,1
+evaluation,2025-07,United Kingdom,0,0,1
+evaluation,2025-07,United States,0,0,1
+evaluation,2025-08,Australia,0,0,1
+evaluation,2025-08,Brazil,0,0,1
+evaluation,2025-08,China,0,0,1
+evaluation,2025-08,Germany,0,0,1
+evaluation,2025-08,India,0,0,1
+evaluation,2025-08,Japan,1,1,1
+evaluation,2025-08,United Kingdom,0,0,1
+evaluation,2025-08,United States,0,0,1
+evaluation,2025-09,Australia,0,0,1
+evaluation,2025-09,Brazil,0,0,1
+evaluation,2025-09,China,0,0,1
+evaluation,2025-09,Germany,0,0,1
+evaluation,2025-09,India,0,0,1
+evaluation,2025-09,Japan,0,0,1
+evaluation,2025-09,United Kingdom,0,0,1
+evaluation,2025-09,United States,0,0,1
+evaluation,2025-10,Australia,0,0,1
+evaluation,2025-10,Brazil,0,0,1
+evaluation,2025-10,China,0,0,1
+evaluation,2025-10,Germany,0,0,1
+evaluation,2025-10,India,0,0,1
+evaluation,2025-10,Japan,0,0,1
+evaluation,2025-10,United Kingdom,0,0,1
+evaluation,2025-10,United States,0,0,1
+evaluation,2025-11,Australia,0,0,1
+evaluation,2025-11,Brazil,0,0,1
+evaluation,2025-11,China,1,1,1
+evaluation,2025-11,Germany,0,0,1
+evaluation,2025-11,Japan,0,0,1
+evaluation,2025-11,United Kingdom,0,0,1
+evaluation,2025-11,United States,0,0,1
+evaluation,2025-12,Australia,0,0,1
+evaluation,2025-12,Brazil,0,0,1
+evaluation,2025-12,China,0,0,1
+evaluation,2025-12,Germany,0,0,1
+evaluation,2025-12,India,0,0,2
+evaluation,2025-12,Japan,0,0,1
+evaluation,2025-12,United Kingdom,0,0,1
+evaluation,2025-12,United States,0,0,1

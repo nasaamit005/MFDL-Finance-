@@ -1,0 +1,39 @@
+{
+    "section": "7.10",
+    "execution_timestamp_utc": "2026-12-21T16:31:41.733492+00:00",
+    "python_version": "3.13.18",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "number_of_markets": 8,
+    "number_of_integrated_windows": 1417,
+    "number_of_evaluation_windows": 569,
+    "number_of_detection_events": 167,
+    "number_of_regime_runs": 118,
+    "number_of_benchmark_methods": 4,
+    "number_of_inventoried_artifacts": 229,
+    "number_of_verification_checks": 16,
+    "all_verification_checks_passed": true,
+    "required_input_artifacts": {
+        "regime_panel": {
+            "path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_07_01/tables/integrated_regime_detection_panel.csv",
+            "sha256": "52e100f1f06bbf3acdd04ebdbff2f7d140ac6fcaa4b5809d88f2863a1531f596"
+        },
+        "sequential_panel": {
+            "path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_07_04/tables/sequential_monitoring_panel.csv",
+            "sha256": "0d3c2bff3b22d5aabbb507b3db79f267a16d9d113958693511586f44ffc409e0"
+        },
+        "benchmark_panel": {
+            "path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_07_08/tables/benchmark_detection_panel.csv",
+            "sha256": "83525d2ffdfbda32cc7f0a1ccf1d5276341d29740a5551e647344bc550d639d0"
+        },
+        "benchmark_summary": {
+            "path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_07_08/tables/aggregate_benchmark_performance.csv",
+            "sha256": "cb6c998834ff35654948e8740e6dcc21af96419cdd81ab61144fc309803743e7"
+        },
+        "robustness_summary": {
+            "path": "/content/drive/MyDrive/MFDL-Finance/outputs/section_07_09/tables/method_robustness_summary.csv",
+            "sha256": "211b12f8b8b42b19587cbe3cbf783e14a8eaa4ca634d65cc916ad3b388564bb6"
+        }
+    },
+    "interpretation": "Integrated detector activity is not independently verified real-world detection accuracy."
+}

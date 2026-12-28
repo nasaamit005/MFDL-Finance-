@@ -1,0 +1,2 @@
+market_groups,total_loss_observations,mean_market_mean_loss,median_market_mean_loss,mean_market_volatility,mean_market_skewness,mean_market_excess_kurtosis,highest_market_mean_loss,highest_market_volatility,highest_market_var_95,highest_market_var_99
+8,31832,-0.000267603626702498,-0.0002774441785552342,0.01167784710020538,0.7044090329051227,10.140835180907533,China,Brazil,Brazil,China
